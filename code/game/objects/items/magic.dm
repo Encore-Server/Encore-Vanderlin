@@ -93,11 +93,14 @@
 
 /*	..................   AKAN Device (Fixed scrying ball)   ................... */
 /obj/structure/nocdevice
-	name = "LUNAR Device"
-	desc = "An intricate lunar observation machine, that allows its user to study the face of the Dark Wanderer in the sky, reflecting the true whereabouts of hidden beings..."
-	icon = 'icons/roguetown/misc/96x96.dmi'
-	icon_state = "nocdevice"
-	layer = 4.2
+	name = "great Etgard telescope"
+	desc = "A distinct feature of Etgard fixed for hundreds of years, a gift from the reaches of Milhun to the king Malryck. Starry nights reveal secrets of the universe when one harnesses this hopelessly intricate machine."
+	icon = 'icons/roguetown/misc/domotan/telescope.dmi'
+	icon_state = "telescope"
+	layer = 9
+	plane = -6
+	density = TRUE
+	pixel_x = -224
 	var/last_scry
 
 /obj/structure/nocdevice/attack_hand(mob/user)
@@ -107,7 +110,7 @@
 		if(world.time < last_scry + 30 SECONDS)
 			to_chat(user, "<span class='warning'>I peer into the sky but cannot focus the lens on the face of the Dark Wanderer. Maybe I should wait.</span>")
 			return
-		var/input = stripped_input(user, "Who are you looking for?", "Scrying Orb")
+		var/input = stripped_input(user, "Who are you looking for?", "EYE OF ETGARD")
 		if(!input)
 			return
 		if(!user.key)
