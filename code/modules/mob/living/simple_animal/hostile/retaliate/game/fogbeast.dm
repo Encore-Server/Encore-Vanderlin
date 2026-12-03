@@ -1,7 +1,7 @@
 GLOBAL_LIST_INIT(valid_honse_colors, list("White" = COLOR_WHITE, "Gray" = COLOR_GRAY, "Black" = COLOR_ALMOST_BLACK, "Brown" = COLOR_DARK_BROWN, "Chestnut" = COLOR_DARK_ORANGE))
 
 /mob/living/simple_animal/hostile/retaliate/honse
-	name = "honse mare"
+	name = "horse mare"
 	desc = "A distant cousin to the saiga, rarer, but more strongly valued. Extensively used in the Steppes of Noma as pack animals and combat mounts."
 	icon = 'icons/mob/monster/fogbeast.dmi'
 	icon_state = "fogbeast"
@@ -44,9 +44,11 @@ GLOBAL_LIST_INIT(valid_honse_colors, list("White" = COLOR_WHITE, "Gray" = COLOR_
 	base_strength = 12
 	base_endurance = 15
 	pixel_x = -8
+	SET_BASE_PIXEL(-8, 0)
 	attack_sound = list('sound/vo/mobs/saiga/attack (1).ogg','sound/vo/mobs/saiga/attack (2).ogg')
 	buckle_lying = 0
 	can_saddle = TRUE
+	can_buckle = TRUE
 	remains_type = /obj/effect/decal/remains/saiga
 	ai_controller = /datum/ai_controller/saiga
 	generate_genetics = TRUE
@@ -186,7 +188,7 @@ GLOBAL_LIST_INIT(valid_honse_colors, list("White" = COLOR_WHITE, "Gray" = COLOR_
 	icon = 'icons/mob/monster/fogbeast.dmi'
 
 /mob/living/simple_animal/hostile/retaliate/honse/male
-	name = "honse stallion"
+	name = "horse stallion"
 	gender = MALE
 
 /mob/living/simple_animal/hostile/retaliate/honse/male/tame
@@ -200,7 +202,7 @@ GLOBAL_LIST_INIT(valid_honse_colors, list("White" = COLOR_WHITE, "Gray" = COLOR_
 
 // FOAL
 /mob/living/simple_animal/hostile/retaliate/honse/kid
-	name = "honse filly"
+	name = "horse filly"
 	desc = "A young honse, likely to be running around with its mother."
 	icon = 'icons/mob/monster/fogbeast.dmi'
 	icon_state = "foggie"
@@ -229,7 +231,7 @@ GLOBAL_LIST_INIT(valid_honse_colors, list("White" = COLOR_WHITE, "Gray" = COLOR_
 	generate_genetics = FALSE
 
 /mob/living/simple_animal/hostile/retaliate/honse/kid/male
-	name = "honse colt"
+	name = "horse colt"
 	adult_growth = /mob/living/simple_animal/hostile/retaliate/honse/male
 
 // INTENT

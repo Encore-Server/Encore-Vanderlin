@@ -391,11 +391,11 @@
 	)
 	craftdiff = 2
 	skillcraft = /datum/attribute/skill/craft/blacksmithing
-	result_type = /turf/closed/wall/window/stained
+	result_type = /obj/structure/window/stained
 
 /datum/blueprint_recipe/wall/silver_window/alt
 	name = "Alternative Solid Silver Stained Glass Window"
-	result_type = /turf/closed/wall/window/stained/alt
+	result_type = /obj/structure/window/stained/silver/alt
 
 /datum/blueprint_recipe/wall/red_window
 	name = "Solid Red Stained Glass Window"
@@ -406,7 +406,7 @@
 	)
 	craftdiff = 2
 	skillcraft = /datum/attribute/skill/craft/blacksmithing
-	result_type = /turf/closed/wall/window/stained/red
+	result_type = /obj/structure/window/stained/envy
 
 /datum/blueprint_recipe/wall/yellow_window
 	name = "Solid Yellow Stained Glass Window"
@@ -417,7 +417,7 @@
 	)
 	craftdiff = 2
 	skillcraft = /datum/attribute/skill/craft/blacksmithing
-	result_type = /turf/closed/wall/window/stained/yellow
+	result_type = /obj/structure/window/stained/yellow
 
 
 /datum/blueprint_recipe/wall/stonewindow

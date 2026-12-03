@@ -1,0 +1,4 @@
+author: "furrycactus"
+delete-after: True
+changes:
+  - balance: "Reduces the stores of lifeblood potions in the Garrison."

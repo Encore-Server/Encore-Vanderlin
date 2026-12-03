@@ -1,0 +1,5 @@
+author: "crimsonFig"
+delete-after: True
+changes:
+  - rscadd: "added a cane sword relic (Temperance) to inquisitor spawn choice"
+  - bugfix: "fixed scabbards being eaten by the chunky inq loadout, now spawns on back"

@@ -63,3 +63,4 @@
 	background_track_night = null
 	first_time_text = "The Prismatic Bridge"
 	custom_area_sound = 'sound/misc/stings/prismatic_sting.ogg'
+	area_flags = VALID_TERRITORY | UNIQUE_AREA | NO_TELEPORT

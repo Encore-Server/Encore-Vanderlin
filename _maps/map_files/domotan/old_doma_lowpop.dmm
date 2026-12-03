@@ -179,9 +179,8 @@
 /obj/structure/fluff/railing/tall/retaining{
 	dir = 1
 	},
-/obj/effect/waterfall,
 /turf/open/water/ocean,
-/area/indoors/town/waterworks)
+/area/outdoors/town/plaza)
 "aaF" = (
 /obj/structure/ladder,
 /turf/open/floor/ruinedwood,
@@ -517,7 +516,8 @@
 /area/outdoors/town/plaza)
 "abE" = (
 /obj/structure/fluff/railing/border,
-/turf/closed/wall/mineral/stonebrick,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/blocks/stonered/tiny,
 /area/indoors/town/waterworks)
 "abF" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -9295,9 +9295,12 @@
 /turf/open/floor/blocks/stonered/tiny,
 /area/under/town/sewer)
 "eyw" = (
-/obj/machinery/light/fueled/torchholder/l,
-/turf/open/floor/blocks/stonered,
-/area/indoors/town/waterworks)
+/obj/structure/flora/ausbushes/reedbush,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/water/ocean,
+/area/outdoors/town/plaza)
 "eyy" = (
 /obj/structure/closet/crate/crafted_closet,
 /obj/effect/decal/cleanable/dirt/cobweb/cobweb2,
@@ -9815,8 +9818,8 @@
 /area/indoors/town/keep/throne)
 "ePd" = (
 /obj/effect/landmark/mapGenerator/domotan/field{
-	endTurfX = 125;
-	endTurfY = 130
+	endTurfX = 128;
+	endTurfY = 128
 	},
 /turf/closed/mineral/bedrock/cold,
 /area/under/cave)
@@ -21338,6 +21341,7 @@
 /obj/effect/landmark/start/yeoman{
 	dir = 4
 	},
+/obj/machinery/light/fueled/torchholder/l,
 /turf/open/floor/cobble/mossy,
 /area/outdoors/town/plaza)
 "lMS" = (
@@ -30176,7 +30180,6 @@
 /turf/closed/wall/mineral/stonebrick,
 /area/outdoors/town)
 "rbj" = (
-/obj/item/reagent_containers/glass/bottle/healthpot,
 /obj/structure/rack,
 /turf/open/floor/carpet/red,
 /area/indoors/town/keep/garrison)
@@ -31815,7 +31818,7 @@
 /turf/open/floor/ruinedwood/turned,
 /area/outdoors/town/roofs)
 "skc" = (
-/obj/structure/water_pipe,
+/obj/structure/boiler,
 /turf/open/floor/metal/alt,
 /area/under/cavewet)
 "ske" = (
@@ -32021,14 +32024,15 @@
 /turf/open/floor/tile/diamond/blue,
 /area/indoors/town/keep)
 "sqj" = (
-/obj/structure/closet/crate/chest/neu_iron,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
-/obj/item/reagent_containers/glass/bottle/healthpot/labelled,
+/obj/structure/closet/crate/chest/neu_iron{
+	name = "lifeblood chest"
+	},
+/obj/item/reagent_containers/glass/bottle/vial/healthpot,
+/obj/item/reagent_containers/glass/bottle/vial/healthpot,
+/obj/item/reagent_containers/glass/bottle/vial/healthpot,
+/obj/item/reagent_containers/glass/bottle/vial/healthpot,
+/obj/item/reagent_containers/glass/bottle/vial/healthpot,
+/obj/item/reagent_containers/glass/bottle/vial/healthpot,
 /turf/open/floor/cobble,
 /area/indoors/town/keep/garrison)
 "sqy" = (
@@ -32998,9 +33002,11 @@
 /turf/open/floor/sand,
 /area/under/cavewet)
 "sWg" = (
-/obj/structure/flora/grass/herb/rosa,
-/turf/open/floor/grass/healthy,
-/area/outdoors/town)
+/obj/structure/stairs/stone{
+	dir = 1
+	},
+/turf/open/water/ocean,
+/area/outdoors/town/plaza)
 "sWp" = (
 /obj/structure/fluff/walldeco/gear{
 	pixel_x = 2;
@@ -61267,7 +61273,7 @@ fht
 fht
 fht
 gsN
-jXV
+eyw
 gNJ
 nue
 nue
@@ -61531,7 +61537,7 @@ fht
 fht
 fht
 jtb
-aod
+sWg
 opr
 nue
 nue
@@ -61658,10 +61664,10 @@ aaM
 lMp
 lUi
 lUi
-eyw
+pZy
 jtb
 gtf
-jtb
+cuD
 jrl
 uYM
 uYM
@@ -74048,7 +74054,7 @@ aJX
 aJX
 aJX
 axr
-sWg
+rcS
 mZO
 fBx
 fBx
@@ -74453,7 +74459,7 @@ aJX
 aJX
 gTY
 aJX
-aJX
+lqe
 lqe
 lqe
 aao

@@ -13,7 +13,6 @@
 /turf/open/water/ocean/abyss,
 /area/under/cavewet)
 "fR" = (
-/obj/effect/spawner/map_spawner/loot/magic,
 /turf/open/floor/greenstone,
 /area/under/cavewet)
 "gb" = (
