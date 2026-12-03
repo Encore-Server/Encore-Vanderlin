@@ -245,3 +245,45 @@
 	name = "nortic standard"
 	desc = "The standard of the unified tribes of the Nortics, representing at least some sort of union of interests between them nearby."
 	icon_state = "nortmidst"
+
+/obj/structure/fluff/dock_cleat
+	name = "dock cleat"
+	desc = "A sturdy iron thing meant to tie ropes to and secure boats."
+	icon = 'icons/roguetown/misc/domotan/docks.dmi'
+	icon_state = "cleat"
+	density = FALSE
+	anchored = TRUE
+	max_integrity = 300
+	layer = 2.1
+
+/obj/structure/fluff/ship_anchor
+	name = "huge anchor"
+	desc = "A giant iron anchor."
+	icon = 'icons/roguetown/misc/domotan/docks.dmi'
+	icon_state = "anchor"
+	density = TRUE
+	anchored = TRUE
+	max_integrity = 10000
+	layer = 5
+
+/obj/structure/fluff/ship_anchor/chained
+	icon_state = "anchor_chained"
+
+/obj/effect/decal/borderfall/alt
+	icon = 'icons/roguetown/misc/domotan/docks.dmi'
+	icon_state = "platform"
+
+/obj/effect/decal/border
+	icon = 'icons/roguetown/misc/domotan/docks.dmi'
+	icon_state = "stick_border"
+
+/obj/effect/decal/border/plank
+	icon_state = "plank_border"
+
+/obj/structure/fluff/railing/net
+	name = "rope net railing"
+	desc = "A flimsy guard rail composed of tightly bound rope and timber."
+	icon = 'icons/roguetown/misc/domotan/docks.dmi'
+	icon_state = "net"
+	SET_BASE_PIXEL(0, 0)
+	max_integrity = 45

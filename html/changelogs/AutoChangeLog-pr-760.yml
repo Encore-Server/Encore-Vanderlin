@@ -1,0 +1,6 @@
+author: "Daggonneit"
+delete-after: True
+changes:
+  - balance: "Lowers raise undead skill cost from 12 to 6."
+  - bugfix: "Restores functionality of Quicksilver Poultice blood to immolate vampires."
+  - rscadd: "Powderflask purchase option in Inquisition Machina"

@@ -143,6 +143,7 @@
 	. += NAMEOF(src, icon)
 	. += NAMEOF(src, icon_state)
 	. += NAMEOF(src, name)
+	. += NAMEOF(src, desc)
 	. += NAMEOF(src, pixel_x)
 	. += NAMEOF(src, pixel_y)
 	. += NAMEOF(src, density)
@@ -289,6 +290,8 @@ GLOBAL_LIST_EMPTY(save_whitelist)
 	list += typesof(/obj/item/sleepingbag)
 	list += typesof(/obj/item/folding_table_stored)
 	list += typesof(/obj/item/mobilestove)
+	list += typesof(/obj/item/child_toy)
+	list += typesof(/obj/item/orphan_toy)
 	return list
 
 /**

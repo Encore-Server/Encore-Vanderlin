@@ -1,0 +1,7 @@
+author: "kyres1"
+delete-after: True
+changes:
+  - bugfix: "fixes incorrect construction paths for dark wood walls and tinted windows"
+  - bugfix: "fixes horses not being rideable"
+  - bugfix: "fixes horse pixel offsets being incorrect"
+  - bugfix: "you can no longer teleport out of the starter area to reach admin and antag zones"

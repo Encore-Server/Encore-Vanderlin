@@ -106,11 +106,6 @@
 	},
 /turf/closed/wall/mineral/decorstone,
 /area/indoors/dungeon)
-"I" = (
-/obj/effect/spawner/map_spawner/necropolis/random_dirty,
-/obj/effect/spawner/map_spawner/loot/magic,
-/turf/open/floor/church/violet,
-/area/indoors/dungeon)
 "J" = (
 /obj/structure/fluff/walldeco/vinez/red,
 /turf/closed/mineral/bedrock/deep,
@@ -315,7 +310,7 @@ V
 X
 S
 G
-I
+r
 X
 V
 "}

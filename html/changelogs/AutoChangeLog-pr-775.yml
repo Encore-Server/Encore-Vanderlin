@@ -1,0 +1,4 @@
+author: "CSBuccee"
+delete-after: True
+changes:
+  - bugfix: "Amended code for rune ward to ensure that it functions as the tool tip describes."

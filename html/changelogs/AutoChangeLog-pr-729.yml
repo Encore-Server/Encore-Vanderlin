@@ -1,0 +1,4 @@
+author: "crimsonFig"
+delete-after: True
+changes:
+  - map: "Sliced all island sections into quarters to significantly boost performance."
