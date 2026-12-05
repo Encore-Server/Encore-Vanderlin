@@ -107,6 +107,18 @@
 "gH" = (
 /turf/open/floor/ruinedwood,
 /area/indoors/town/keep/heir)
+"gW" = (
+/obj/effect/mapping_helpers/access/locker,
+/obj/structure/bars/passage/shutter/open{
+	name = "Etgard Lockdown Shutter";
+	redstone_id = "keep_lockdown"
+	},
+/obj/structure/door/fancy{
+	name = "Heir Tower"
+	},
+/obj/effect/mapping_helpers/access/keyset/manor/heir,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
 "hd" = (
 /obj/item/natural/bundle/stick,
 /obj/machinery/light/fueled/wallfire/candle/lamp,
@@ -137,6 +149,13 @@
 /obj/item/pillow/medium/blue/regal,
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep/heir)
+"jt" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/chair/stool,
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
 "jP" = (
 /obj/effect/decal/borderfall{
 	dir = 1
@@ -172,6 +191,17 @@
 	},
 /turf/open/floor/ruinedwood,
 /area/outdoors/town)
+"mF" = (
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/chair/bench{
+	pixel_y = 16
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
 "mU" = (
 /obj/structure/fluff/walldeco/bath/random,
 /obj/structure/curtain/beigecurtainold,
@@ -189,11 +219,10 @@
 /area/indoors/town/keep)
 "ob" = (
 /obj/structure/fluff/railing/wood{
-	dir = 4
+	dir = 8
 	},
-/obj/structure/fluff/steamvent,
-/turf/open/floor/metal,
-/area/indoors/town/keep)
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
 "or" = (
 /obj/structure/fake_machine/scomm,
 /turf/open/floor/metal,
@@ -240,6 +269,22 @@
 "qb" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"qm" = (
+/obj/structure/rack/shelf,
+/obj/structure/table/wood/fancy/blue,
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_y = 2;
+	pixel_x = 4
+	},
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_y = 2;
+	pixel_x = -3
+	},
+/obj/item/reagent_containers/glass/cup/glassware/shotglass{
+	pixel_x = -12
+	},
+/turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep/heir)
 "qt" = (
 /obj/structure/rack/shelf/biggest,
@@ -289,6 +334,9 @@
 	pixel_x = 22
 	},
 /turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"sZ" = (
+/turf/open/floor/ruinedwood/turned/alt,
 /area/indoors/town/keep/heir)
 "ty" = (
 /obj/effect/decal/cleanable/dirt,
@@ -385,8 +433,7 @@
 /turf/open/openspace,
 /area/indoors/town/keep/heir)
 "yI" = (
-/obj/structure/fluff/railing/wood,
-/turf/open/floor/metal,
+/turf/open/floor/metal/alt,
 /area/indoors/town/keep)
 "yU" = (
 /turf/open/floor/rooftop,
@@ -419,7 +466,6 @@
 	pixel_y = 8;
 	pixel_x = -6
 	},
-/obj/structure/rack/shelf,
 /obj/item/candle/yellow{
 	pixel_x = 7
 	},
@@ -435,23 +481,13 @@
 /turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/keep/heir)
 "zX" = (
-/obj/structure/fluff/railing/wood{
-	dir = 8
-	},
-/obj/structure/fluff/railing/wood{
-	dir = 1;
-	layer = 2.7;
-	pixel_y = 7
-	},
 /obj/machinery/light/fueled/wallfire/candle/lamp{
 	pixel_y = 1;
 	pixel_x = 22
 	},
-/obj/structure/bars/grille,
-/turf/open/openspace,
+/turf/open/floor/ruinedwood,
 /area/outdoors/town)
 "Au" = (
-/obj/structure/mannequin/male,
 /obj/item/clothing/shoes/boots/leather/advanced,
 /obj/item/clothing/pants/trou/leather/advanced,
 /obj/item/clothing/gloves/leather/advanced,
@@ -460,6 +496,7 @@
 /obj/structure/fluff/railing/wood{
 	dir = 4
 	},
+/obj/structure/rack,
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep/heir)
 "Av" = (
@@ -486,6 +523,18 @@
 	},
 /turf/open/floor/ruinedwood/turned/darker,
 /area/indoors/town/keep/heir)
+"CJ" = (
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/table/wood,
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
 "CQ" = (
 /obj/structure/fluff/railing/border{
 	dir = 4
@@ -599,11 +648,7 @@
 /turf/open/water/bath,
 /area/indoors/town/keep/heir)
 "JP" = (
-/obj/structure/fluff/railing/wood{
-	dir = 8
-	},
-/obj/structure/bars/grille,
-/turf/open/openspace,
+/turf/open/floor/ruinedwood,
 /area/outdoors/town)
 "Kl" = (
 /turf/open/water/ocean/abyss,
@@ -624,6 +669,7 @@
 /turf/closed/wall/mineral/wood,
 /area/indoors/town/keep/heir)
 "Lj" = (
+/obj/structure/chair/stool,
 /turf/open/floor/tile/bath,
 /area/indoors/town/keep/heir)
 "Ln" = (
@@ -643,27 +689,15 @@
 /turf/closed/wall/mineral/pipe,
 /area/indoors/town/keep)
 "LU" = (
-/obj/structure/table/wood/fancy/blue,
-/obj/item/reagent_containers/glass/cup/glassware/wineglass{
-	pixel_y = 2;
-	pixel_x = 4
-	},
-/obj/item/reagent_containers/glass/cup/glassware/wineglass{
-	pixel_y = 2;
-	pixel_x = -3
-	},
-/obj/item/reagent_containers/glass/cup/glassware/shotglass{
-	pixel_x = -12
-	},
 /obj/effect/decal/shadow_floor{
 	dir = 1
 	},
 /turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/keep/heir)
 "Ns" = (
-/obj/structure/flora/grass/water,
-/turf/open/water/ocean/abyss,
-/area/outdoors/beach)
+/obj/structure/sign/property_sign/claim/prince,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep)
 "NV" = (
 /obj/structure/window/openclose{
 	opacity = 1
@@ -757,9 +791,9 @@
 /turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/keep/heir)
 "SX" = (
-/obj/structure/sign/property_sign/claim/prince,
-/turf/closed/wall/mineral/wood,
-/area/indoors/town/keep/heir)
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/metal/alt,
+/area/indoors/town/keep)
 "Tv" = (
 /obj/structure/spider/stickyweb,
 /turf/open/floor/ruinedwood/turned/darker,
@@ -871,7 +905,7 @@ Kl
 LN
 dU
 nY
-ow
+nY
 ow
 EV
 EV
@@ -892,9 +926,9 @@ WF
 Kl
 EV
 or
+yI
 Zd
-Zd
-rH
+SX
 Jk
 DN
 IO
@@ -905,7 +939,7 @@ EV
 zy
 pl
 rH
-ob
+pl
 ni
 Kt
 WF
@@ -925,8 +959,8 @@ WF
 Kl
 LN
 LN
+yI
 EV
-ni
 ow
 LN
 WF
@@ -935,8 +969,8 @@ WF
 (9,1,1) = {"
 WF
 WF
-Kl
-Kl
+EV
+gW
 Ns
 Kl
 WF
@@ -945,9 +979,9 @@ WF
 "}
 
 (1,1,2) = {"
-zp
-zp
-zp
+CJ
+jt
+ob
 dc
 dc
 UV
@@ -956,7 +990,7 @@ zp
 zp
 "}
 (2,1,2) = {"
-zp
+mF
 zX
 JP
 dc
@@ -967,7 +1001,7 @@ UV
 dc
 "}
 (3,1,2) = {"
-zp
+dc
 dc
 zz
 dc
@@ -979,8 +1013,8 @@ uo
 "}
 (4,1,2) = {"
 dc
-dc
 OM
+sZ
 wr
 sP
 Jq
@@ -1067,7 +1101,7 @@ Lh
 Lh
 "}
 (3,1,3) = {"
-ic
+Lh
 dc
 dc
 hd
@@ -1079,7 +1113,7 @@ Sk
 "}
 (4,1,3) = {"
 Lh
-Lh
+qm
 zW
 jl
 mm
@@ -1137,7 +1171,7 @@ ic
 ic
 dc
 pL
-SX
+Lh
 dc
 dc
 ic
@@ -1167,7 +1201,7 @@ yU
 yU
 "}
 (3,1,4) = {"
-ic
+yU
 Lh
 Lh
 il
