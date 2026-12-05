@@ -827,6 +827,15 @@ GLOBAL_PROTECT(admin_verbs_hideable)
 	message_admins("<span class='adminnotice'>[key_name_admin(usr)] made [O] at [AREACOORD(O)]. say \"[message]\"</span>")
 	SSblackbox.record_feedback("tally", "admin_verb", 1, "Object Say") //If you are copy-pasting this, ensure the 2nd parameter is unique to the new proc!
 
+/mob/living/verb/forced_speech()
+	set name = "ForceSay"
+	set category = "GameMaster.Interactions"
+	set src in view()
+	var/message = input(usr, "What do you want the message to be?", "Force Speech") as text | null
+	if(!message)
+		return
+	src.say(message)
+
 /client/proc/togglebuildmodeself()
 	set name = "Toggle Build Mode Self"
 	set category = "GameMaster"
