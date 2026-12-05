@@ -95,6 +95,14 @@ GLOBAL_LIST_INIT(quirk_registry, init_quirk_registry())
 	var/list/blocked_species
 	/// List of traits to add
 	var/list/traits_to_add
+	/// Attribute modifiers that are called to calculate the quirks affect on your attributes in char setup
+	var/strength_mod = 0
+	var/endurance_mod = 0
+	var/constitution_mod = 0
+	var/perception_mod = 0
+	var/intelligence_mod = 0
+	var/fortune_mod = 0
+	var/speed_mod = 0
 
 /datum/quirk/New(mob/living/new_owner, custom_value = null)
 	. = ..()

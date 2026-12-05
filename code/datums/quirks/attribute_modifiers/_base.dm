@@ -12,6 +12,7 @@
 	/datum/quirk/attribute_adjuster/strength_remove_2,
 	/datum/quirk/attribute_adjuster/strength_remove_3
 	)
+	strength_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/strength_add_1/on_spawn()
 	. = ..()
@@ -33,6 +34,7 @@
 	/datum/quirk/attribute_adjuster/strength_add_2,
 	/datum/quirk/attribute_adjuster/strength_add_3
 	)
+	strength_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/strength_remove_1/on_spawn()
 	. = ..()
@@ -54,6 +56,7 @@
 	/datum/quirk/attribute_adjuster/strength_remove_2,
 	/datum/quirk/attribute_adjuster/strength_remove_3
 	)
+	strength_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/strength_add_2/on_spawn()
 	. = ..()
@@ -75,6 +78,7 @@
 	/datum/quirk/attribute_adjuster/strength_add_2,
 	/datum/quirk/attribute_adjuster/strength_add_3
 	)
+	strength_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/strength_remove_2/on_spawn()
 	. = ..()
@@ -96,6 +100,7 @@
 	/datum/quirk/attribute_adjuster/strength_remove_2,
 	/datum/quirk/attribute_adjuster/strength_remove_3
 	)
+	strength_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/strength_add_3/on_spawn()
 	. = ..()
@@ -117,6 +122,7 @@
 	/datum/quirk/attribute_adjuster/strength_add_2,
 	/datum/quirk/attribute_adjuster/strength_add_3
 	)
+	strength_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/strength_remove_3/on_spawn()
 	. = ..()
@@ -139,6 +145,7 @@
 	/datum/quirk/attribute_adjuster/endurance_remove_2,
 	/datum/quirk/attribute_adjuster/endurance_remove_3
 	)
+	endurance_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/endurance_add_1/on_spawn()
 	. = ..()
@@ -160,6 +167,7 @@
 	/datum/quirk/attribute_adjuster/endurance_add_2,
 	/datum/quirk/attribute_adjuster/endurance_add_3
 	)
+	endurance_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/endurance_remove_1/on_spawn()
 	. = ..()
@@ -181,6 +189,7 @@
 	/datum/quirk/attribute_adjuster/endurance_remove_2,
 	/datum/quirk/attribute_adjuster/endurance_remove_3
 	)
+	endurance_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/endurance_add_2/on_spawn()
 	. = ..()
@@ -202,6 +211,7 @@
 	/datum/quirk/attribute_adjuster/endurance_add_2,
 	/datum/quirk/attribute_adjuster/endurance_add_3
 	)
+	endurance_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/endurance_remove_2/on_spawn()
 	. = ..()
@@ -223,6 +233,7 @@
 	/datum/quirk/attribute_adjuster/endurance_remove_2,
 	/datum/quirk/attribute_adjuster/endurance_remove_3
 	)
+	endurance_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/endurance_add_3/on_spawn()
 	. = ..()
@@ -244,6 +255,7 @@
 	/datum/quirk/attribute_adjuster/endurance_add_2,
 	/datum/quirk/attribute_adjuster/endurance_add_3
 	)
+	endurance_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/endurance_remove_3/on_spawn()
 	. = ..()
@@ -266,6 +278,7 @@
 	/datum/quirk/attribute_adjuster/intelligence_remove_2,
 	/datum/quirk/attribute_adjuster/intelligence_remove_3
 	)
+	intelligence_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/intelligence_add_1/on_spawn()
 	. = ..()
@@ -287,6 +300,7 @@
 	/datum/quirk/attribute_adjuster/intelligence_add_2,
 	/datum/quirk/attribute_adjuster/intelligence_add_3
 	)
+	intelligence_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/intelligence_remove_1/on_spawn()
 	. = ..()
@@ -308,6 +322,7 @@
 	/datum/quirk/attribute_adjuster/intelligence_remove_2,
 	/datum/quirk/attribute_adjuster/intelligence_remove_3
 	)
+	intelligence_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/intelligence_add_2/on_spawn()
 	. = ..()
@@ -329,6 +344,7 @@
 	/datum/quirk/attribute_adjuster/intelligence_add_2,
 	/datum/quirk/attribute_adjuster/intelligence_add_3
 	)
+	intelligence_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/intelligence_remove_2/on_spawn()
 	. = ..()
@@ -350,6 +366,7 @@
 	/datum/quirk/attribute_adjuster/intelligence_remove_2,
 	/datum/quirk/attribute_adjuster/intelligence_remove_3
 	)
+	intelligence_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/intelligence_add_3/on_spawn()
 	. = ..()
@@ -371,6 +388,7 @@
 	/datum/quirk/attribute_adjuster/intelligence_add_2,
 	/datum/quirk/attribute_adjuster/intelligence_add_3
 	)
+	intelligence_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/intelligence_remove_3/on_spawn()
 	. = ..()
@@ -393,6 +411,7 @@
 	/datum/quirk/attribute_adjuster/perception_remove_2,
 	/datum/quirk/attribute_adjuster/perception_remove_3
 	)
+	perception_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/perception_add_1/on_spawn()
 	. = ..()
@@ -414,6 +433,7 @@
 	/datum/quirk/attribute_adjuster/perception_add_2,
 	/datum/quirk/attribute_adjuster/perception_add_3
 	)
+	perception_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/perception_remove_1/on_spawn()
 	. = ..()
@@ -435,6 +455,7 @@
 	/datum/quirk/attribute_adjuster/perception_remove_2,
 	/datum/quirk/attribute_adjuster/perception_remove_3
 	)
+	perception_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/perception_add_2/on_spawn()
 	. = ..()
@@ -456,6 +477,7 @@
 	/datum/quirk/attribute_adjuster/perception_add_2,
 	/datum/quirk/attribute_adjuster/perception_add_3
 	)
+	perception_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/perception_remove_2/on_spawn()
 	. = ..()
@@ -477,6 +499,7 @@
 	/datum/quirk/attribute_adjuster/perception_remove_2,
 	/datum/quirk/attribute_adjuster/perception_remove_3
 	)
+	perception_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/perception_add_3/on_spawn()
 	. = ..()
@@ -498,6 +521,7 @@
 	/datum/quirk/attribute_adjuster/perception_add_2,
 	/datum/quirk/attribute_adjuster/perception_add_3
 	)
+	perception_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/perception_remove_3/on_spawn()
 	. = ..()
@@ -520,6 +544,7 @@
 	/datum/quirk/attribute_adjuster/constitution_remove_2,
 	/datum/quirk/attribute_adjuster/constitution_remove_3
 	)
+	constitution_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/constitution_add_1/on_spawn()
 	. = ..()
@@ -541,6 +566,7 @@
 	/datum/quirk/attribute_adjuster/constitution_add_2,
 	/datum/quirk/attribute_adjuster/constitution_add_3
 	)
+	constitution_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/constitution_remove_1/on_spawn()
 	. = ..()
@@ -562,6 +588,7 @@
 	/datum/quirk/attribute_adjuster/constitution_remove_2,
 	/datum/quirk/attribute_adjuster/constitution_remove_3
 	)
+	constitution_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/constitution_add_2/on_spawn()
 	. = ..()
@@ -583,6 +610,7 @@
 	/datum/quirk/attribute_adjuster/constitution_add_2,
 	/datum/quirk/attribute_adjuster/constitution_add_3
 	)
+	constitution_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/constitution_remove_2/on_spawn()
 	. = ..()
@@ -604,6 +632,7 @@
 	/datum/quirk/attribute_adjuster/constitution_remove_2,
 	/datum/quirk/attribute_adjuster/constitution_remove_3
 	)
+	constitution_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/constitution_add_3/on_spawn()
 	. = ..()
@@ -625,6 +654,7 @@
 	/datum/quirk/attribute_adjuster/constitution_add_2,
 	/datum/quirk/attribute_adjuster/constitution_add_3
 	)
+	constitution_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/constitution_remove_3/on_spawn()
 	. = ..()
@@ -647,6 +677,7 @@
 	/datum/quirk/attribute_adjuster/fortune_remove_2,
 	/datum/quirk/attribute_adjuster/fortune_remove_3
 	)
+	fortune_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/fortune_add_1/on_spawn()
 	. = ..()
@@ -668,6 +699,7 @@
 	/datum/quirk/attribute_adjuster/fortune_add_2,
 	/datum/quirk/attribute_adjuster/fortune_add_3
 	)
+	fortune_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/fortune_remove_1/on_spawn()
 	. = ..()
@@ -689,6 +721,7 @@
 	/datum/quirk/attribute_adjuster/fortune_remove_2,
 	/datum/quirk/attribute_adjuster/fortune_remove_3
 	)
+	fortune_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/fortune_add_2/on_spawn()
 	. = ..()
@@ -710,6 +743,7 @@
 	/datum/quirk/attribute_adjuster/fortune_add_2,
 	/datum/quirk/attribute_adjuster/fortune_add_3
 	)
+	fortune_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/fortune_remove_2/on_spawn()
 	. = ..()
@@ -731,6 +765,7 @@
 	/datum/quirk/attribute_adjuster/fortune_remove_2,
 	/datum/quirk/attribute_adjuster/fortune_remove_3
 	)
+	fortune_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/fortune_add_3/on_spawn()
 	. = ..()
@@ -752,6 +787,7 @@
 	/datum/quirk/attribute_adjuster/fortune_add_2,
 	/datum/quirk/attribute_adjuster/fortune_add_3
 	)
+	fortune_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/fortune_remove_3/on_spawn()
 	. = ..()
@@ -774,6 +810,7 @@
 	/datum/quirk/attribute_adjuster/speed_remove_2,
 	/datum/quirk/attribute_adjuster/speed_remove_3
 	)
+	speed_mod = 1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/speed_add_1/on_spawn()
 	. = ..()
@@ -795,6 +832,7 @@
 	/datum/quirk/attribute_adjuster/speed_add_2,
 	/datum/quirk/attribute_adjuster/speed_add_3
 	)
+	speed_mod = -1//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/speed_remove_1/on_spawn()
 	. = ..()
@@ -816,6 +854,7 @@
 	/datum/quirk/attribute_adjuster/speed_remove_2,
 	/datum/quirk/attribute_adjuster/speed_remove_3
 	)
+	speed_mod = 2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/speed_add_2/on_spawn()
 	. = ..()
@@ -837,6 +876,7 @@
 	/datum/quirk/attribute_adjuster/speed_add_2,
 	/datum/quirk/attribute_adjuster/speed_add_3
 	)
+	speed_mod = -2//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/speed_remove_2/on_spawn()
 	. = ..()
@@ -858,6 +898,7 @@
 	/datum/quirk/attribute_adjuster/speed_remove_2,
 	/datum/quirk/attribute_adjuster/speed_remove_3
 	)
+	speed_mod = 3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/speed_add_3/on_spawn()
 	. = ..()
@@ -879,6 +920,7 @@
 	/datum/quirk/attribute_adjuster/speed_add_2,
 	/datum/quirk/attribute_adjuster/speed_add_3
 	)
+	speed_mod = -3//referenced for character UI visualization
 
 /datum/quirk/attribute_adjuster/speed_remove_3/on_spawn()
 	. = ..()
@@ -889,3 +931,46 @@
 	H.set_stat_modifier(STATMOD_ADJUSTED_SPEED_DOWN_3, list(
 		STAT_SPEED = -3
 	))
+
+/datum/preferences/proc/get_character_attribute_strength()
+	var/character_attribute_strength_total = 0
+	for(var/datum/quirk/strengthquirk as anything in quirks)
+		character_attribute_strength_total += initial(strengthquirk.strength_mod)
+	return character_attribute_strength_total
+
+/datum/preferences/proc/get_character_attribute_endurance()
+	var/character_attribute_endurance_total = 0
+	for(var/datum/quirk/endurancequirk as anything in quirks)
+		character_attribute_endurance_total += initial(endurancequirk.endurance_mod)
+	return character_attribute_endurance_total
+
+/datum/preferences/proc/get_character_attribute_intelligence()
+	var/character_attribute_intelligence_total = 0
+	for(var/datum/quirk/intelligencequirk as anything in quirks)
+		character_attribute_intelligence_total += initial(intelligencequirk.intelligence_mod)
+	return character_attribute_intelligence_total
+
+/datum/preferences/proc/get_character_attribute_perception()
+	var/character_attribute_perception_total = 0
+	for(var/datum/quirk/perceptionquirk as anything in quirks)
+		character_attribute_perception_total += initial(perceptionquirk.perception_mod)
+	return character_attribute_perception_total
+
+/datum/preferences/proc/get_character_attribute_constitution()
+	var/character_attribute_constitution_total = 0
+	for(var/datum/quirk/constitutionquirk as anything in quirks)
+		character_attribute_constitution_total += initial(constitutionquirk.constitution_mod)
+	return character_attribute_constitution_total
+
+/datum/preferences/proc/get_character_attribute_fortune()
+	var/character_attribute_fortune_total = 0
+	for(var/datum/quirk/fortunequirk as anything in quirks)
+		character_attribute_fortune_total += initial(fortunequirk.fortune_mod)
+	return character_attribute_fortune_total
+
+/datum/preferences/proc/get_character_attribute_speed()
+	var/character_attribute_speed_total = 0
+	for(var/datum/quirk/speedquirk as anything in quirks)
+		character_attribute_speed_total += initial(speedquirk.speed_mod)
+	return character_attribute_speed_total
+

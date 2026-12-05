@@ -36,7 +36,6 @@
 
 	validate_quirks()
 
-
 /datum/preferences/proc/set_quirk_customization(quirk_type, value)
 	if(quirk_type in quirks)
 		quirk_customizations[quirk_type] = value
@@ -310,6 +309,13 @@
 	var/balance = calculate_quirk_balance()
 	var/attribute_balance = calculate_attribute_balance()
 	var/boon_count = count_boons_in_list()
+	var/character_strength = get_character_attribute_strength()
+	var/character_endurance = get_character_attribute_endurance()
+	var/character_intelligence = get_character_attribute_intelligence()
+	var/character_perception = get_character_attribute_perception()
+	var/character_constitution = get_character_attribute_constitution()
+	var/character_fortune = get_character_attribute_fortune()
+	var/character_speed = get_character_attribute_speed()
 
 	var/dat = ""
 
@@ -321,6 +327,16 @@
 	dat += "<span class='stat-label'>Boons:</span> <span class='stat-value [boon_count >= MAX_BOONS ? "at-limit" : ""]'>[boon_count]/[MAX_BOONS]</span>"
 	dat += "<span class='stat-separator'>|</span>"
 	dat += "<span class='stat-label'>Attribute Point Balance:</span> <span class='stat-value [attribute_balance < 0 ? "negative" : ""]'>[attribute_balance]</span>"
+	dat += "<span class='stat-separator'>|</span>"
+	dat += "</div>"
+	dat += "<div class='quirk-actions'>"
+	dat += "<span class='quirk-strengthmod'>[character_strength] STR</span>"
+	dat += "<span class='quirk-endurancemod'>[character_endurance] END</span>"
+	dat += "<span class='quirk-intelligencemod'>[character_intelligence] INT</span>"
+	dat += "<span class='quirk-perceptionmod'>[character_perception] PER</span>"
+	dat += "<span class='quirk-constitutionmod'>[character_constitution] CON</span>"
+	dat += "<span class='quirk-fortunemod'>[character_fortune] FOR</span>"
+	dat += "<span class='quirk-speedmod'>[character_speed] SPD</span>"
 	dat += "</div>"
 	dat += "<div class='quirk-actions'>"
 	dat += "<a href='byond://?src=\ref[src];quirk_clear=1' class='action-button clear-button'>Clear All</a>"
