@@ -165,7 +165,7 @@
 /area/indoors/town/keep/heir)
 "kD" = (
 /obj/machinery/light/fueled/wallfire/candle/lamp{
-	pixel_x = -21
+	pixel_x = 21
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/item/clothing/shoes/boots/furlinedboots,
@@ -200,6 +200,7 @@
 /obj/structure/chair/bench{
 	pixel_y = 16
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/ruinedwood,
 /area/outdoors/town)
 "mU" = (
@@ -648,8 +649,9 @@
 /turf/open/water/bath,
 /area/indoors/town/keep/heir)
 "JP" = (
-/turf/open/floor/ruinedwood,
-/area/outdoors/town)
+/obj/structure/rack/coat/iron,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
 "Kl" = (
 /turf/open/water/ocean/abyss,
 /area/outdoors/beach)
@@ -770,6 +772,9 @@
 /obj/item/weapon/umbrella/basic{
 	pixel_x = 11
 	},
+/obj/structure/rack/wall_hanger{
+	dir = 1
+	},
 /turf/open/floor/ruinedwood,
 /area/indoors/town/keep/heir)
 "Sk" = (
@@ -825,6 +830,9 @@
 	pixel_y = -4
 	},
 /obj/structure/bars/grille,
+/obj/structure/rack/wall_hanger{
+	dir = 4
+	},
 /turf/open/openspace,
 /area/outdoors/town)
 "Wi" = (
@@ -992,7 +1000,7 @@ zp
 (2,1,2) = {"
 mF
 zX
-JP
+ty
 dc
 mU
 Lj
@@ -1149,7 +1157,7 @@ Lh
 Yx
 fe
 mm
-mm
+JP
 Rr
 dc
 dc
