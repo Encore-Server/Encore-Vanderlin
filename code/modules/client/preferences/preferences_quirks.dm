@@ -2,24 +2,25 @@
 	if(!S)
 		return
 
-	// Save as list of lists: list(list("type" = type, "value" = value), ...)
 	var/list/quirk_data = list()
+
 	for(var/quirk_type in quirks)
 		var/custom_val = quirk_customizations[quirk_type]
 		quirk_data += list(list("type" = quirk_type, "value" = custom_val))
-
+	for(var/quirk_type in skills)
+		var/custom_val = quirk_customizations[quirk_type]
+		quirk_data += list(list("type" = quirk_type, "value" = custom_val))
 	WRITE_FILE(S["quirks"], quirk_data)
 
 /datum/preferences/proc/load_quirks(savefile/S)
 	if(!S)
 		return
-
 	quirks = list()
+	skills = list()
 	quirk_customizations = list()
 
 	var/list/quirk_data
 	S["quirks"] >> quirk_data
-
 	if(!quirk_data || !islist(quirk_data))
 		return
 
@@ -28,20 +29,33 @@
 			continue
 		var/quirk_type = entry["type"]
 		var/custom_val = entry["value"]
-
-		if(ispath(quirk_type, /datum/quirk))
+		if(!ispath(quirk_type, /datum/quirk))
+			continue
+		if(ispath(quirk_type, /datum/quirk/skill_adjuster))
+			skills += quirk_type
+		else
 			quirks += quirk_type
-			if(custom_val)
-				quirk_customizations[quirk_type] = custom_val
+		if(!isnull(custom_val))
+			quirk_customizations[quirk_type] = custom_val
 
 	validate_quirks()
 
 /datum/preferences/proc/set_quirk_customization(quirk_type, value)
-	if(quirk_type in quirks)
-		quirk_customizations[quirk_type] = value
-		save_character()
-		return TRUE
-	return FALSE
+	if(!(quirk_type in quirks) && !(quirk_type in skills))
+		return FALSE
+
+	if(ispath(quirk_type, /datum/quirk/skill_adjuster))
+		var/old_value = quirk_customizations[quirk_type]
+		if(isnull(old_value))
+			old_value = 0
+		var/new_value = text2num("[value]")
+		var/cost_difference = new_value - old_value
+		if(cost_difference > calculate_skill_balance())
+			return FALSE
+		value = new_value
+	quirk_customizations[quirk_type] = value
+	save_character()
+	return TRUE
 
 /datum/preferences/proc/get_quirk_customization(quirk_type)
 	return quirk_customizations[quirk_type]
@@ -49,15 +63,25 @@
 /datum/preferences/proc/validate_quirks()
 	if(!quirks || !islist(quirks))
 		quirks = list()
-		return
+
+	if(!skills || !islist(skills))
+		skills = list()
 
 	// Remove invalid quirk types
 	var/list/valid_quirks = list()
 	for(var/quirk_type in quirks)
-		if(ispath(quirk_type, /datum/quirk))
+		if(ispath(quirk_type, /datum/quirk) && !ispath(quirk_type, /datum/quirk/skill_adjuster))
 			valid_quirks += quirk_type
 
 	quirks = valid_quirks
+
+	// Remove invalid skill types
+	var/list/valid_skills = list()
+	for(var/quirk_type in skills)
+		if(ispath(quirk_type, /datum/quirk/skill_adjuster))
+			valid_skills += quirk_type
+
+	skills = valid_skills
 
 	// Remove quirks that are no longer available due to character changes
 	var/list/available_quirks = list()
@@ -69,9 +93,20 @@
 
 	quirks = available_quirks
 
+	// Remove skills that are no longer available due to character changes
+	var/list/available_skills = list()
+	for(var/quirk_type in skills)
+		var/datum/quirk/Q = new quirk_type()
+		if(Q.is_available(src))
+			available_skills += quirk_type
+		qdel(Q)
+
+	skills = available_skills
+
 	// Check point balance
 	var/balance = calculate_quirk_balance()
 	var/attribute_balance = calculate_attribute_balance()
+
 	if(balance < 0)
 		// Can't afford all boons, remove some
 		while(balance < 0 && length(quirks))
@@ -84,13 +119,21 @@
 
 	if(attribute_balance < 0)
 		// Can't afford all attributes, remove some
-		while(balance < 0 && length(quirks))
+		while(attribute_balance < 0 && length(quirks))
 			var/datum/quirk/most_expensive_attribute = find_most_expensive_attribute()
 			if(most_expensive_attribute)
 				quirks -= most_expensive_attribute
-				balance = calculate_attribute_balance()
+				attribute_balance = calculate_attribute_balance()
 			else
 				break
+
+	// Check skill point balance
+	var/skill_balance = calculate_skill_balance()
+	while(skill_balance < 0 && length(skills))
+		var/quirk_type = skills[length(skills)]
+		skills -= quirk_type
+		quirk_customizations -= quirk_type
+		skill_balance = calculate_skill_balance()
 
 	// Check boon limit
 	var/boon_count = count_boons_in_list()
@@ -113,6 +156,15 @@
 	for(var/datum/quirk/quirk as anything in quirks)
 		attributebalance += initial(quirk.attribute_point_value)
 	return attributebalance
+
+/datum/preferences/proc/calculate_skill_balance()
+	var/skillbalance = STARTING_SKILL_POINTS
+	for(var/quirk_type in skills)
+		var/allocation = quirk_customizations[quirk_type]
+		if(isnull(allocation))
+			allocation = 0
+		skillbalance -= allocation
+	return skillbalance
 
 /datum/preferences/proc/count_boons_in_list()
 	var/count = 0
@@ -151,7 +203,12 @@
 	if(!ispath(quirk_type, /datum/quirk))
 		return FALSE
 
-	// Check if already have this quirk
+	var/is_skill_adjuster = ispath(quirk_type, /datum/quirk/skill_adjuster)
+	// Check if already selected
+	if(is_skill_adjuster)
+		if(quirk_type in skills)
+			return FALSE
+	// Ditto for quirks
 	if(quirk_type in quirks)
 		return FALSE
 
@@ -197,7 +254,10 @@
 /datum/preferences/proc/add_quirk(quirk_type, custom_value = null)
 	if(!can_add_quirk(quirk_type))
 		return FALSE
-	quirks += quirk_type
+	if(ispath(quirk_type, /datum/quirk/skill_adjuster))
+		skills += quirk_type
+	else
+		quirks += quirk_type
 	if(custom_value)
 		quirk_customizations[quirk_type] = custom_value
 	save_character()
@@ -229,9 +289,13 @@
 			if(most_expensive_attribute)
 				quirks -= most_expensive_attribute
 				quirk_customizations -= most_expensive_attribute
-				balance = calculate_attribute_balance()
+				attribute_balance = calculate_attribute_balance()
 			else
 				break
+
+	else if(quirk_type in skills)
+		skills -= quirk_type
+		quirk_customizations -= quirk_type
 
 		save_character()
 		update_preview_icon() // should fix issues with visual quirks not affecting our character
@@ -252,9 +316,10 @@
 
 	// Revalidate and apply quirks
 	var/list/valid_quirks = list()
+	var/list/valid_skills = list()
 	var/list/valid_customizations = list()
 
-	for(var/quirk_type in quirks)
+	for(var/quirk_type in quirks + skills)
 		var/datum/quirk/Q = new quirk_type()
 
 		// Check if quirk is still available
@@ -275,25 +340,30 @@
 					continue
 				qdel(B)
 
-		valid_quirks += quirk_type
-		if(quirk_customizations[quirk_type])
+		if(ispath(quirk_type, /datum/quirk/skill_adjuster))
+			valid_skills += quirk_type
+		else
+			valid_quirks += quirk_type
+
+		if(!isnull(quirk_customizations[quirk_type]))
 			valid_customizations[quirk_type] = quirk_customizations[quirk_type]
 
 		qdel(Q)
 
 	// Update the quirk lists to only valid quirks
 	quirks = valid_quirks
+	skills = valid_skills
 	quirk_customizations = valid_customizations
 
 	quirks = sort_quirks(quirks)
 
 	// Apply valid quirks to character
-	for(var/quirk_type in quirks)
+	for(var/quirk_type in quirks + skills)
 		var/custom_val = quirk_customizations[quirk_type]
 		H.add_quirk(quirk_type, custom_val)
 
 	// Save if anything changed
-	if(length(quirks) != length(valid_quirks))
+	if(length(quirks) != length(valid_quirks) || length(skills) != length(valid_skills))
 		save_character()
 
 /datum/preferences/proc/open_quirk_menu(mob/user)
@@ -308,6 +378,7 @@
 /datum/preferences/proc/get_quirk_menu_content()
 	var/balance = calculate_quirk_balance()
 	var/attribute_balance = calculate_attribute_balance()
+	var/skill_point_balance = calculate_skill_balance()
 	var/boon_count = count_boons_in_list()
 	var/character_strength = get_character_attribute_strength()
 	var/character_endurance = get_character_attribute_endurance()
@@ -327,6 +398,8 @@
 	dat += "<span class='stat-label'>Boons:</span> <span class='stat-value [boon_count >= MAX_BOONS ? "at-limit" : ""]'>[boon_count]/[MAX_BOONS]</span>"
 	dat += "<span class='stat-separator'>|</span>"
 	dat += "<span class='stat-label'>Attribute Point Balance:</span> <span class='stat-value [attribute_balance < 0 ? "negative" : ""]'>[attribute_balance]</span>"
+	dat += "<span class='stat-separator'>|</span>"
+	dat += "<span class='stat-label'>Skill Point Balance:</span> <span class='stat-value [skill_point_balance < 0 ? "negative" : ""]'>[skill_point_balance]</span>"
 	dat += "<span class='stat-separator'>|</span>"
 	dat += "</div>"
 	dat += "<div class='quirk-actions'>"
@@ -402,7 +475,7 @@
 	dat += "<div class='quirk-right'>"
 	dat += "<div class='panel-header'>Selected Skills ([length(skills)])</div>"
 	dat += "<div class='selected-panel' id='selected-panel'>"
-	dat += get_selected_quirks_content()
+	dat += get_selected_skills_content()
 	dat += "</div>"
 
 	dat += "</div>" // quirk-container
@@ -454,8 +527,6 @@
 		var/category_class = ""
 
 		switch(category)
-			if(QUIRK_SKILLADJUSTER)
-				category_class = "attributepoint"
 			if(QUIRK_ATTRIBUTEADJUSTER)
 				category_class = "attributepoint"
 			if(QUIRK_BOON)
@@ -486,6 +557,82 @@
 			dat += "<label>[label]:</label>"
 			dat += "<input type='text' class='quirk-text-input' data-quirk='\ref[quirk_type]' "
 			dat += "placeholder='[placeholder]' value='[current_value ? current_value : ""]' "
+			dat += "onchange='updateQuirkText(this)' onclick='event.stopPropagation()' />"
+			dat += "</div>"
+
+		if(custom_type == QUIRK_NUMBER)
+			// Number input customization
+			var/label = quirk.customization_label
+			var/placeholder = quirk.customization_placeholder
+			var/current_value = get_quirk_customization(quirk_type)
+
+			dat += "<div class='quirk-customization'>"
+			dat += "<label>[label]:</label>"
+			dat += "<input type='number' class='quirk-text-input' data-quirk='\ref[quirk_type]' "
+			dat += "placeholder='[placeholder]' value='[current_value ? current_value : ""]' "
+			dat += "onchange='updateQuirkText(this)' onclick='event.stopPropagation()' />"
+			dat += "</div>"
+
+		else if(length(options))
+			// Dropdown customization
+			var/label = quirk.customization_label
+			var/current_value = quirk_customizations[quirk_type]
+
+			dat += "<div class='quirk-customization'>"
+			dat += "<label>[label]:</label>"
+			dat += "<select class='quirk-select' data-quirk='\ref[quirk_type]' onchange='updateQuirkCustomization(this)'>"
+
+			if(!current_value)
+				dat += "<option value='' selected>-- Select --</option>"
+
+			for(var/option in options)
+				var/option_name = quirk.get_option_name(option)
+				var/selected = (current_value == option) ? "selected" : ""
+				dat += "<option value='\ref[option]' [selected]>[option_name]</option>"
+
+			dat += "</select>"
+			dat += "</div>"
+
+		dat += "<div class='quirk-status'>Click to remove</div>"
+		dat += "</div>"
+
+	dat += "</div>"
+	return dat
+
+/datum/preferences/proc/get_selected_skills_content()
+	if(!length(skills))
+		return "<div class='empty-state'>No skills selected.<br><br>Click on skills from the left panel to add them.</div>"
+
+	var/dat = "<div class='quirk-list'>"
+
+	for(var/quirk_type in skills)
+		var/datum/quirk/quirk = GLOB.quirk_singletons[quirk_type]
+		var/category = quirk.quirk_category
+		var/category_class = ""
+
+		switch(category)
+			if(QUIRK_SKILLADJUSTER)
+				category_class = "skillpoint"
+
+		dat += "<div class='quirk-card [category_class] selected' data-quirk='\ref[quirk_type]'>"
+		dat += "<div class='quirk-card-header'>"
+		dat += "<span class='quirk-name'>[quirk.name]</span>"
+		dat += "</div>"
+		dat += "<div class='quirk-desc'>[quirk.get_desc(src)]</div>"
+
+		var/custom_type = quirk.customization_type
+		var/list/options = quirk?.return_customization(src)
+
+		if(custom_type == QUIRK_NUMBER)
+			// Number input customization
+			var/label = quirk.customization_label
+			var/placeholder = quirk.customization_placeholder
+			var/current_value = get_quirk_customization(quirk_type)
+
+			dat += "<div class='quirk-customization'>"
+			dat += "<label>[label]:</label>"
+			dat += "<input type='number' class='quirk-text-input' data-quirk='\ref[quirk_type]' "
+			dat += "placeholder='[placeholder]' value='[current_value ? current_value : null]' "
 			dat += "onchange='updateQuirkText(this)' onclick='event.stopPropagation()' />"
 			dat += "</div>"
 
@@ -536,19 +683,21 @@
 		return TRUE
 
 	if(href_list["quirk_customize"])
-		var/quirk_ref = locate(href_list["quirk_customize"])
-		var/value_ref = href_list["value"] // Can be a reference or plain text now
+		var/datum/quirk/quirk_ref = locate(href_list["quirk_customize"])
+		var/value_ref = href_list["value"]
 
 		if(quirk_ref)
-			// Try to locate the value (for dropdown options)
+			var/quirk_type = quirk_ref.type
 			var/actual_value = locate(value_ref)
 			if(!actual_value)
-				// If locate fails, it's plain text (for text inputs)
-				actual_value = value_ref
-
-			prefs.set_quirk_customization(quirk_ref, actual_value)
+				if(quirk_ref.customization_type == QUIRK_NUMBER)
+					actual_value = text2num(value_ref)
+				else
+					actual_value = value_ref
+			prefs.set_quirk_customization(quirk_type, actual_value)
 			prefs.open_quirk_menu(usr)
-		return TRUE
+
+	return TRUE
 
 	if(href_list["quirk_text_update"])
 		var/quirk_ref = locate(href_list["quirk_text_update"])

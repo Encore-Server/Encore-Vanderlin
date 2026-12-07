@@ -18,3 +18,4 @@
 
 #define QUIRK_SELECT "select"
 #define QUIRK_TEXT "text"
+#define QUIRK_NUMBER "number"
