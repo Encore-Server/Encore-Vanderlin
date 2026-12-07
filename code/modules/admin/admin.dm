@@ -224,7 +224,7 @@
 		body += "<select id='quirk-select'>"
 		body += "<option value=''>-- Select Quirk --</option>"
 
-		for(var/category in list(QUIRK_BOON, QUIRK_VICE, QUIRK_PECULIARITY, QUIRK_ATTRIBUTEADJUSTER))
+		for(var/category in list(QUIRK_BOON, QUIRK_VICE, QUIRK_PECULIARITY, QUIRK_ATTRIBUTEADJUSTER, QUIRK_SKILLADJUSTER))
 			var/category_name = ""
 			switch(category)
 				if(QUIRK_BOON)
@@ -235,6 +235,8 @@
 					category_name = "Peculiarities"
 				if(QUIRK_ATTRIBUTEADJUSTER)
 					category_name = "Adjusted Attributes"
+				if(QUIRK_SKILLADJUSTER)
+					category_name = "Adjusted Skills"
 
 			body += "<optgroup label='[category_name]'>"
 			for(var/quirk_data in GLOB.quirk_points_by_type[category])

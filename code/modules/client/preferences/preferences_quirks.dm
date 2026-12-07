@@ -352,6 +352,7 @@
 
 	// Tab navigation
 	dat += "<div class='quirk-tabs'>"
+	dat += "<button class='tab-button active' data-tab='skillpoints'>Skills</button>"
 	dat += "<button class='tab-button active' data-tab='attributepoints'>Attributes</button>"
 	dat += "<button class='tab-button active' data-tab='boons'>Boons</button>"
 	dat += "<button class='tab-button' data-tab='vices'>Vices</button>"
@@ -360,6 +361,11 @@
 
 	// Tab content
 	dat += "<div class='tab-panels'>"
+
+	// Skill Points tab
+	dat += "<div class='tab-panel active' id='tab-skillpoints'>"
+	dat += get_quirk_category_content(QUIRK_SKILLADJUSTER, "skillpoint")
+	dat += "</div>"
 
 	// Attribute Points tab
 	dat += "<div class='tab-panel active' id='tab-attributepoints'>"
@@ -384,13 +390,20 @@
 	dat += "</div>" // tab-panels
 	dat += "</div>" // quirk-left
 
-	// Right column - Selected quirks
-	dat += "<div class='quirk-right'>"
+	// Center column - Selected quirks
+	dat += "<div class='quirk-center'>"
 	dat += "<div class='panel-header'>Selected Quirks ([length(quirks)])</div>"
 	dat += "<div class='selected-panel' id='selected-panel'>"
 	dat += get_selected_quirks_content()
 	dat += "</div>"
 	dat += "</div>" // quirk-right
+
+	// Right column - Selected skills
+	dat += "<div class='quirk-right'>"
+	dat += "<div class='panel-header'>Selected Skills ([length(skills)])</div>"
+	dat += "<div class='selected-panel' id='selected-panel'>"
+	dat += get_selected_quirks_content()
+	dat += "</div>"
 
 	dat += "</div>" // quirk-container
 
@@ -441,6 +454,8 @@
 		var/category_class = ""
 
 		switch(category)
+			if(QUIRK_SKILLADJUSTER)
+				category_class = "attributepoint"
 			if(QUIRK_ATTRIBUTEADJUSTER)
 				category_class = "attributepoint"
 			if(QUIRK_BOON)

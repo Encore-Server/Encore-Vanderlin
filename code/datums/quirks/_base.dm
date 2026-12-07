@@ -8,7 +8,8 @@ GLOBAL_LIST_INIT(quirk_registry, init_quirk_registry())
 		QUIRK_BOON = list(),
 		QUIRK_VICE = list(),
 		QUIRK_PECULIARITY = list(),
-		QUIRK_ATTRIBUTEADJUSTER = list()
+		QUIRK_ATTRIBUTEADJUSTER = list(),
+		QUIRK_SKILLADJUSTER = list(),
 	)
 
 	for(var/datum/quirk/quirk_type as anything in subtypesof(/datum/quirk))
@@ -58,7 +59,7 @@ GLOBAL_LIST_INIT(quirk_registry, init_quirk_registry())
 	var/name = "Quirk"
 	/// Description of what this quirk does
 	var/desc = "A quirk."
-	/// Category: QUIRK_BOON, QUIRK_VICE, QUIRK_ATTRIBUTEADJUSTER or QUIRK_PECULIARITY
+	/// Category: QUIRK_BOON, QUIRK_VICE, QUIRK_ATTRIBUTEADJUSTER, QUIRK_SKILLADJUSTER or QUIRK_PECULIARITY
 	var/quirk_category = QUIRK_PECULIARITY
 	/// Point value (negative = costs points, positive = gives points)
 	var/point_value = 0
