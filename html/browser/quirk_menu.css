@@ -290,6 +290,70 @@ body {
 	color: #888;
 }
 
+.quirk-strengthmod {
+	background: #691d1d;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.quirk-endurancemod {
+	background: #69461d;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.quirk-intelligencemod {
+	background: #4c691d;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.quirk-perceptionmod {
+	background: #1d6946;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.quirk-constitutionmod {
+	background: #1d5169;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.quirk-fortunemod {
+	background: #1d2269;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.quirk-speedmod {
+	background: #601d69;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 14px;
+	font-weight: bold;
+	color: #fff;
+}
+
+
 /* Empty state */
 .empty-state {
 	text-align: center;
