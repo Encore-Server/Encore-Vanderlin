@@ -16,7 +16,7 @@
 	var/empty_icon = "green-empty"
 	var/full_icon = "green"
 
-/obj/item/storage/Initialize(mapload, ...)
+/obj/item/storage/gift/Initialize(mapload, ...)
 	. = ..()
 	update_icon_state()
 

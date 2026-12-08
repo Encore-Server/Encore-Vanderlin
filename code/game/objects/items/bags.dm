@@ -60,7 +60,9 @@
 
 /obj/item/storage/sack/update_icon_state()
 	. = ..()
-	if(length(contents))
+	var/datum/component/storage/STR = GetComponent(/datum/component/storage)
+	var/list/things = STR.contents()
+	if(length(things))
 		icon_state = "fbag"
 		w_class = WEIGHT_CLASS_BULKY
 	else
