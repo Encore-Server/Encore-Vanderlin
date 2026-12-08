@@ -696,8 +696,7 @@
 					actual_value = value_ref
 			prefs.set_quirk_customization(quirk_type, actual_value)
 			prefs.open_quirk_menu(usr)
-
-	return TRUE
+		return TRUE
 
 	if(href_list["quirk_text_update"])
 		var/quirk_ref = locate(href_list["quirk_text_update"])
