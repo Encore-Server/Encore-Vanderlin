@@ -66,6 +66,7 @@ GLOBAL_LIST_INIT(name_adjustments, list())
 	var/action_buttons_screen_locs = list()
 
 	var/list/quirks = list()
+	var/list/skills = list()
 	var/list/quirk_customizations = list() // Maps quirk_type -> customization_value
 
 

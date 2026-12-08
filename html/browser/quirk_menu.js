@@ -41,6 +41,7 @@ function updateQuirkCustomization(selectElement) {
 function updateQuirkText(inputElement) {
 	var quirkRef = inputElement.getAttribute('data-quirk');
 	var textValue = inputElement.value;
+	var isNumber = inputElement.type === 'number';
 
 	if (!quirkRef) {
 		return;
@@ -52,7 +53,9 @@ function updateQuirkText(inputElement) {
 	saveState();
 
 	// Navigate to update customization
-	window.location.href='byond://?quirk_customize=' + quirkRef + '&value=' + encodeURIComponent(textValue);
+	window.location.href = 'byond://?quirk_customize=' + quirkRef +
+		'&value=' + encodeURIComponent(textValue) +
+		'&is_number=' + isNumber;
 }
 
 // Debounced text update (optional - for auto-saving as user types)
