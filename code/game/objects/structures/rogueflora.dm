@@ -166,6 +166,14 @@
 	SET_BASE_PIXEL(-32, 0)
 	metalizer_result = /obj/machinery/anvil
 
+/obj/structure/flora/tree/blue//for christmas events mostly
+	name = "sparkling yalmsmas tree"
+	desc = "A blessed tree empowered by the flourishing of the Aspects. It embodies the love of Gani, and Her visage can sometimes be seen watching you through the mirror-like reflections on every leaf."
+	icon = 'icons/roguetown/misc/domotan/flora64x64.dmi'
+	icon_state = "blue1"
+	num_random_icons = 4
+	SET_BASE_PIXEL(-16, 0)
+
 /obj/structure/flora/tree/underworld
 	name = "screaming tree"
 	desc = "humen faces everywhere."
