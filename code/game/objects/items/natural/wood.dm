@@ -290,3 +290,5 @@
 	icon_state = "pine"
 	experimental_inhand = TRUE
 	max_integrity = 65
+	force = 45
+	minstr = 15//beeg strong
