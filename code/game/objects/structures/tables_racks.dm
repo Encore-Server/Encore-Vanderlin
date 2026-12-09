@@ -299,32 +299,25 @@
 
 /obj/structure/table/map/enigma
 	icon = 'icons/roguetown/misc/tables.dmi'
-	icon_state = "map_enigma"
-	desc = "A table displaying a map of Enigma."
+	icon_state = "map_enigma"//doesnt exist in encore lore
 
 /obj/structure/table/map/vanderlin
-	icon_state = "map_vanderlin"
-	desc = "A table displaying a map of Vanderlin and Daftmarsh."
+	icon_state = "map_vanderlin"//doesnt exist in encore lore
 
 /obj/structure/table/map/rosewood
-	icon_state = "map_rosewood"
-	desc = "A table displaying a map of Rosewood and White Palace Pass."
+	icon_state = "map_rosewood"//doesnt exist in encore lore
 
 /obj/structure/table/map/deshret
-	icon_state = "map_deshret"
-	desc = "A table displaying a map of Djannam and surrounding deserts."
+	icon_state = "map_deshret"//doesnt exist in encore lore
 
 /obj/structure/table/map/amber
-	icon_state = "map_amber"
-	desc = "A table displaying a map of Amber Hollow. Regardless of serene appearance, the threat of One Envy's Claw underneath never lessens."
+	icon_state = "map_amber"//doesnt exist in encore lore
 
 /obj/structure/table/map/kingsfield
-	icon_state = "map_kingsfield"
-	desc = "A table displaying a map of the capital of Kingsfield."
+	icon_state = "map_kingsfield"//doesnt exist in encore lore
 
 /obj/structure/table/map/hertannea
-	icon_state = "map_baotha"
-	desc = "A table displaying the lands surrounding the fallen kingdom of Azuria, doomed to ash."
+	icon_state = "map_baotha"//doesnt exist in encore lore
 
 /obj/structure/table/wood/fine
 	icon = 'icons/roguetown/misc/tables.dmi'
