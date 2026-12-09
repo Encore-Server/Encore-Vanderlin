@@ -276,6 +276,7 @@
 /obj/effect/decal/border
 	icon = 'icons/roguetown/misc/domotan/docks.dmi'
 	icon_state = "stick_border"
+	mouse_opacity = MOUSE_OPACITY_TRANSPARENT
 
 /obj/effect/decal/border/plank
 	icon_state = "plank_border"
@@ -287,3 +288,11 @@
 	icon_state = "net"
 	SET_BASE_PIXEL(0, 0)
 	max_integrity = 45
+
+/obj/effect/decal/border/rock
+	icon = 'icons/roguetown/misc/domotan/borders.dmi'
+	icon_state = "rock"
+
+/obj/effect/decal/border/rock/inner
+	icon = 'icons/roguetown/misc/domotan/borders.dmi'
+	icon_state = "rock_inner"

@@ -61,7 +61,8 @@
 							/obj/item/natural/stone = 2,
 							/obj/item/natural/rock = 4,
 							/obj/item/grown/log/tree/stick = 6,
-							/obj/structure/flora/newtree/snow = 25
+							/obj/structure/flora/newtree/snow = 25,
+							/obj/structure/flora/tree/pine/small = 10
 							)
 	allowed_areas = list(/area/outdoors/woods,
 							/area/outdoors/woods_safe,

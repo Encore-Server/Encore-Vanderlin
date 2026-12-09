@@ -173,7 +173,7 @@
 
 /datum/job/advclass/minornoble/magickal_graduate
 	title = "Magickal Graduate"
-	tutorial = "You've spent a large portion of your inheritance on magickal tuition in Kingsfield, though you spent much of that time drinking. As a consequence, you only took in a basic education though that still sets you above the rest of the uneducated masses."
+	tutorial = "You've spent a large portion of your inheritance on magickal tuition in Aelonda, though you spent much of that time drinking. As a consequence, you only took in a basic education though that still sets you above the rest of the uneducated masses."
 	outfit = /datum/outfit/minornoble/magickal_graduate
 	category_tags = list(CTAG_MINOR_NOBLE)
 	give_bank_account = 20

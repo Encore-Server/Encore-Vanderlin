@@ -2171,7 +2171,7 @@
 
 /obj/item/reagent_containers/food/snacks/scone
 	name = "plain scone"
-	desc = "A delightfully fancy treat adored by the upper echelons of Kingsfield."
+	desc = "A delightfully fancy treat adored by the upper echelons of Aelonda."
 	icon_state = "cookedscone"
 	tastes = list("crumbly butterdough" = 1, "sweet" = 1)
 	rotprocess = SHELFLIFE_LONG
@@ -2195,7 +2195,7 @@
 
 /obj/item/reagent_containers/food/snacks/scone_tangerine
 	name = "tangerine scone"
-	desc = "A delightfully fancy treat adored by the upper echelons of Kingsfield, complete with tangerine frosting."
+	desc = "A delightfully fancy treat adored by the upper echelons of Aelonda, complete with tangerine frosting. Just looking at it makes you want to scream for your knights."
 	icon_state = "cookedtangerinescone"
 	tastes = list("crumbly butterdough" = 1, "sweet" = 1, "tangerine" = 1)
 	eat_effect = /datum/status_effect/buff/foodbuff
@@ -2218,7 +2218,7 @@
 
 /obj/item/reagent_containers/food/snacks/scone_plum
 	name = "plum scone"
-	desc = "A delightfully fancy treat adored by the upper echelons of Kingsfield, complete with plum filling."
+	desc = "A delightfully fancy treat adored by the upper echelons of Aelonda, complete with plum filling."
 	icon_state = "cookedplumscone"
 	tastes = list("crumbly butterdough" = 1, "sweet" = 1, "plum" = 1)
 	eat_effect = /datum/status_effect/buff/foodbuff
