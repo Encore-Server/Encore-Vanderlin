@@ -214,6 +214,17 @@
 	resistance_flags = FIRE_PROOF
 	stump_type = /obj/structure/flora/tree/stump/pine
 
+/obj/structure/flora/tree/pine/small
+	name = "small pine tree"
+	desc = ""
+	icon = 'icons/roguetown/misc/domotan/flora32x64.dmi'
+	icon_state = "tree"
+	pixel_w = 16
+	base_icon_state = "tree"
+	num_random_icons = 3
+	max_integrity = 100
+	static_debris = list(/obj/item/grown/log/tree/small_pine = 1)
+
 /*	.............  Treestump   ................ */	// Treestumps are now tables, so you can tablecraft with them and so on.
 /obj/structure/table/wood/treestump
 	name = "tree stump"
