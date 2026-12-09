@@ -115,8 +115,7 @@
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/shelter/bog/witch)
 "go" = (
-/obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/chem_separator,
+/obj/machinery/essence/enchantment_altar,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "gs" = (
@@ -223,6 +222,7 @@
 	icon_state = "alt_largetable"
 	},
 /obj/machinery/essence/reservoir,
+/obj/machinery/light/fueled/wallfire/candle/blue/l,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "lW" = (
@@ -280,11 +280,9 @@
 /turf/open/floor/ruinedwood/darker,
 /area/indoors/shelter/bog/witch)
 "ns" = (
-/obj/structure/closet/crate/chest/neu_iron/corpse,
 /obj/effect/mapping_helpers/access/keyset/other/bogwitch,
-/obj/item/reagent_containers/lux,
 /obj/effect/mapping_helpers/access/locker,
-/obj/item/reagent_containers/lux_tainted,
+/obj/structure/closet/crate/chest/neu_iron,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "nT" = (
@@ -346,6 +344,9 @@
 /obj/item/essence_vial,
 /obj/item/essence_node_jar,
 /obj/item/essence_connector,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "rY" = (
@@ -369,9 +370,13 @@
 /turf/open/floor/cobble/mossy,
 /area/outdoors/bog/witch)
 "uw" = (
-/obj/structure/sign/property_sign/claim/outsider,
-/turf/closed/wall/mineral/wooddark/vertical,
-/area/indoors/shelter/bog/witch)
+/obj/structure/bars/cemetery,
+/obj/structure/sign/property_sign/claim/outsider{
+	pixel_y = 18;
+	pixel_x = -1
+	},
+/turf/open/floor/grass/mixyel,
+/area/outdoors/bog/witch)
 "uO" = (
 /obj/effect/decal/cobbleedge{
 	icon_state = "mossyedge-w"
@@ -540,10 +545,7 @@
 /turf/open/floor/dirt,
 /area/outdoors/bog/witch)
 "DB" = (
-/obj/structure/fluff/railing/tall/retaining{
-	dir = 10
-	},
-/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/essence/research_matrix,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "El" = (
@@ -662,11 +664,15 @@
 /obj/structure/table/wood/counter/end{
 	dir = 1
 	},
-/obj/structure/chem_separator,
+/obj/structure/chem_separator{
+	pixel_y = 15
+	},
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "JV" = (
-/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "Kq" = (
@@ -825,9 +831,6 @@
 /turf/open/floor/dirt,
 /area/outdoors/bog/witch)
 "RQ" = (
-/obj/structure/fluff/railing/tall/retaining{
-	dir = 8
-	},
 /obj/structure/closet/crate/chest/old_crate,
 /obj/item/reagent_containers/glass/bottle,
 /obj/item/reagent_containers/glass/bottle,
@@ -843,10 +846,6 @@
 /obj/item/reagent_containers/glass/bottle/vial,
 /obj/item/reagent_containers/glass/bottle/vial,
 /obj/item/reagent_containers/glass/bottle/vial,
-/obj/item/paper/apothecary,
-/obj/item/paper/apothecary,
-/obj/item/paper/apothecary,
-/obj/item/paper/apothecary,
 /obj/item/natural/feather,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
@@ -1187,7 +1186,7 @@ fy
 Kq
 Nv
 JV
-IU
+qY
 NI
 "}
 (10,1,1) = {"
@@ -1206,18 +1205,18 @@ BJ
 NI
 NI
 XM
-DB
+wW
 RQ
 NI
 "}
 (11,1,1) = {"
-Th
+uw
 qa
 OJ
 zg
 qI
 IA
-uw
+Nr
 Nr
 IA
 aX
@@ -1429,7 +1428,7 @@ Gt
 lp
 jA
 pp
-HC
+NI
 "}
 (7,1,2) = {"
 HC
@@ -1445,10 +1444,10 @@ BJ
 BJ
 BJ
 NI
-go
+wW
 Nv
 wW
-NI
+DB
 NI
 "}
 (8,1,2) = {"
@@ -1485,7 +1484,7 @@ WF
 BJ
 BJ
 NI
-qY
+go
 Nv
 Nv
 mw
