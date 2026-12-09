@@ -106,7 +106,7 @@
 	belt = /obj/item/storage/belt/leather/knifebelt/black/angros
 	neck = /obj/item/clothing/neck/gorget
 	shoes = /obj/item/clothing/shoes/otavan/inqboots
-	pants = /obj/item/clothing/pants/tights/colored/black
+	pants = /obj/item/clothing/pants/trou/leather/advanced/colored/duelpants
 	backr =  /obj/item/storage/backpack/satchel/otavan
 	beltl = /obj/item/ammo_holder/bullet/bullets
 	beltr = /obj/item/gun/ballistic/powder/wheellock/puffer
