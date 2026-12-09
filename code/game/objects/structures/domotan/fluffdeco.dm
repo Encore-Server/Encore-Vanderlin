@@ -75,7 +75,7 @@
 
 /obj/structure/fluff/clutter/potted_pine/Initialize()
 	. = ..()
-	icon_state = "[base_icon_state][rand(1, num_random_icons)]"
+	icon_state = "[base_icon_state][rand(1, 3)]"
 
 /obj/structure/fluff/clutter/potted_pine/festive
 	name = "festive pine tree"
