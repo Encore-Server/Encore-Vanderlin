@@ -166,6 +166,14 @@
 	SET_BASE_PIXEL(-32, 0)
 	metalizer_result = /obj/machinery/anvil
 
+/obj/structure/flora/tree/blue//for christmas events mostly
+	name = "sparkling yalmsmas tree"
+	desc = "A blessed tree empowered by the flourishing of the Aspects. It embodies the love of Gani, and Her visage can sometimes be seen watching you through the mirror-like reflections on every leaf."
+	icon = 'icons/roguetown/misc/domotan/flora64x64.dmi'
+	icon_state = "blue1"
+	num_random_icons = 4
+	SET_BASE_PIXEL(-16, 0)
+
 /obj/structure/flora/tree/underworld
 	name = "screaming tree"
 	desc = "humen faces everywhere."
@@ -213,6 +221,17 @@
 	static_debris = list(/obj/item/ore/coal/charcoal = 1)
 	resistance_flags = FIRE_PROOF
 	stump_type = /obj/structure/flora/tree/stump/pine
+
+/obj/structure/flora/tree/pine/small
+	name = "small pine tree"
+	desc = ""
+	icon = 'icons/roguetown/misc/domotan/flora32x64.dmi'
+	icon_state = "tree"
+	pixel_w = 16
+	base_icon_state = "tree"
+	num_random_icons = 3
+	max_integrity = 100
+	static_debris = list(/obj/item/grown/log/tree/small_pine = 1)
 
 /*	.............  Treestump   ................ */	// Treestumps are now tables, so you can tablecraft with them and so on.
 /obj/structure/table/wood/treestump
