@@ -9279,6 +9279,17 @@
 /obj/structure/carpet/green,
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/keep)
+"etL" = (
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/obj/structure/fluff/railing/wood,
+/obj/structure/chair/stool,
+/obj/machinery/light/fueledstreet/blue/wall{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/beach)
 "etO" = (
 /obj/effect/mapping_helpers/structure/grave_spawner/_elementalist,
 /obj/structure/closet/dirthole/closed,
@@ -18177,6 +18188,19 @@
 	},
 /turf/open/floor/wood,
 /area/indoors/town/keep)
+"jFo" = (
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/carpet/purple,
+/turf/open/floor/ruinedwood,
+/area/outdoors/beach)
 "jFS" = (
 /obj/structure/well/climb_down,
 /turf/open/floor/dirt/road,
@@ -60646,8 +60670,8 @@ xYj
 xYj
 xYj
 xYj
-xYj
-mLE
+jFo
+etL
 dLk
 dLk
 xYj
@@ -64871,8 +64895,8 @@ xYj
 xYj
 xYj
 xYj
-rJc
-rJc
+jFo
+etL
 xYj
 xYj
 xYj
@@ -67670,8 +67694,8 @@ xYj
 xYj
 xYj
 xYj
-xYj
-dLk
+jFo
+etL
 dLk
 dLk
 xYj
