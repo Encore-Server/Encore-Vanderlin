@@ -70,6 +70,7 @@
 	desc = "A wood pot with a flourishing display of rosa inside."
 	icon = 'icons/roguetown/misc/domotan/flora32x64.dmi'
 	icon_state = "potted"
+	base_icon_state = "potted"
 	density = TRUE
 	anchored = FALSE
 
@@ -81,6 +82,7 @@
 	name = "festive pine tree"
 	desc = "A dazzling and very festive looking pine tree, ready to celebrate the joy of Valdala's return and Gani's embrace! Happy Yalmsmas!"
 	icon_state = "festive"
+	base_icon_state = "festive"
 
 /obj/structure/fluff/statue/topiary/man
 	icon = 'icons/roguetown/misc/domotan/topiary.dmi'
