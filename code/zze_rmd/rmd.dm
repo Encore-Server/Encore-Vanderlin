@@ -71,7 +71,7 @@
 	var/pixel_bounds = ((rounded_range - 1) * 64) + 32
 	var/image/mask = new
 	mask.icon = demir_vanderlin_overlay_icon(pixel_bounds)
-	mask.icon_state = "light2"
+	mask.icon_state = "light"
 	mask.dir = dir
 	mask.plane = O_LIGHTING_VISUAL_PLANE
 	mask.appearance_flags = RESET_COLOR | RESET_ALPHA | RESET_TRANSFORM
