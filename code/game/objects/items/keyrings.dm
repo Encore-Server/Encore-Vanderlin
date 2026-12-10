@@ -222,7 +222,7 @@
 	keys = list(/obj/item/key/dungeon, /obj/item/key/atarms, /obj/item/key/gatehouse, /obj/item/key/archivist, /obj/item/key/consort)
 
 /obj/item/storage/keyring/heir
-	keys = list(/obj/item/key/dungeon, /obj/item/key/garrison, /obj/item/key/forrestgarrison, /obj/item/key/atarms, /obj/item/key/manor, /obj/item/key/guest, /obj/item/key/vault, /obj/item/key/archive)
+	keys = list(/obj/item/key/dungeon, /obj/item/key/garrison, /obj/item/key/forrestgarrison, /obj/item/key/atarms, /obj/item/key/manor, /obj/item/key/guest, /obj/item/key/vault, /obj/item/key/archive, /obj/item/key/heir)
 
 /obj/item/storage/keyring/guard
 	keys = list(/obj/item/key/garrison, /obj/item/key/gatehouse)
@@ -234,7 +234,7 @@
 	keys = list(/obj/item/key/manor, /obj/item/key/dungeon, /obj/item/key/atarms, /obj/item/key/garrison, /obj/item/key/gatehouse)
 
 /obj/item/storage/keyring/archivist
-	keys = list(/obj/item/key/archive, /obj/item/key/manor, /obj/item/key/tower, /obj/item/key/gatehouse)
+	keys = list(/obj/item/key/archivist, /obj/item/key/archive, /obj/item/key/manor, /obj/item/key/tower, /obj/item/key/gatehouse)
 
 /obj/item/storage/keyring/merchant
 	keys = list(/obj/item/key/merchant, /obj/item/key/mercenary, /obj/item/key/warehouse)
