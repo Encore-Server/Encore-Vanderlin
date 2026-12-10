@@ -272,7 +272,7 @@
 	attacked_sound = 'sound/misc/woodhit.ogg'
 	static_debris = null
 	gripped_intents = null
-	firefuel = 60 MINUTES // Extremely poweful fuel.
+	firefuel = 60 MINUTES // Extremely powerful fuel.
 	w_class = WEIGHT_CLASS_SMALL
 	smeltresult = null
 	lumber = null
@@ -288,7 +288,12 @@
 	name = "fallen pine tree"
 	desc = "A mighty pine tree in one piece. It looks very large."
 	icon_state = "pine"
-	experimental_inhand = TRUE
+	lefthand_file = 'icons/roguetown/misc/domotan/holidays_misc.dmi'
+	righthand_file = 'icons/roguetown/misc/domotan/holidays_misc.dmi'
+	experimental_inhand = FALSE
 	max_integrity = 65
 	force = 45
-	minstr = 15//beeg strong
+	grid_height = 64
+	grid_width = 64
+	item_weight = 50 KILOGRAMS
+	minstr = 13//beeg strong
