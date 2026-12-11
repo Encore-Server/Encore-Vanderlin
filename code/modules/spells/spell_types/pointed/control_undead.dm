@@ -44,19 +44,22 @@
 	if(!isliving(cast_on))
 		return FALSE
 	var/mob/living/victim = cast_on
-	if(victim.mind || victim.stat == DEAD)
+	if(victim.stat == DEAD)
 		return FALSE
 	return (victim.mob_biotypes & MOB_UNDEAD)
 
 /datum/action/cooldown/spell/control_undead/cast(mob/living/cast_on)
 	. = ..()
-	cast_on.LoadComponent(/datum/component/obeys_commands, pet_commands)
-	cast_on.ai_controller.CancelActions()
-	cast_on.ai_controller.set_blackboard_key(BB_PET_TARGETING_DATUM, new /datum/targetting_datum/basic/not_friends())
-	cast_on.set_faction(list(FACTION_CABAL, FACTION_UNDEAD))
-	cast_on.befriend(owner)
-	cast_on.pet_passive = TRUE
-	cast_on.AddComponent(/datum/component/conjured_minion, owner, recoil_energy_floor, recoil_severity, recoil_stamina_only)
+	if (cast_on.mind)
+		to_chat(cast_on, span_bigbold("I feel my wonton evil suppressed, but something inside me resists the full influence of [owner]... I heed their words as suggestions while I remain undead."))
+	else
+		cast_on.LoadComponent(/datum/component/obeys_commands, pet_commands)
+		cast_on.ai_controller.CancelActions()
+		cast_on.ai_controller.set_blackboard_key(BB_PET_TARGETING_DATUM, new /datum/targetting_datum/basic/not_friends())
+		cast_on.set_faction(list(FACTION_CABAL, FACTION_UNDEAD))
+		cast_on.befriend(owner)
+		cast_on.pet_passive = TRUE
+		cast_on.AddComponent(/datum/component/conjured_minion, owner, recoil_energy_floor, recoil_severity, recoil_stamina_only)
 
 	owner.visible_message(
 		span_greentext("[owner] soothes \the [cast_on] with Hell's blessing."),

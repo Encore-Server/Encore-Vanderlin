@@ -292,9 +292,7 @@
 		span_notice("[surgeon] saws [limb.owner]'s [parse_zone(limb.body_zone)] open!"),
 		span_notice("[surgeon] saws [limb.owner]'s [parse_zone(limb.body_zone)] open!"),
 	)
-	display_pain(limb.owner, "Something just broke in my [parse_zone(limb.body_zone)]!")
-
-	limb.owner.emote("scream")
+	display_pain(limb.owner, "Something just broke in my [parse_zone(limb.body_zone)]!", pain_k_target=20, screamer = TRUE)
 
 /datum/surgery_operation/limb/saw_bones/on_failure(obj/item/bodypart/limb, mob/living/surgeon, tool, list/operation_args)
 	display_results(
@@ -304,7 +302,6 @@
 		span_warning("[surgeon] fails to saw [limb.owner]'s [parse_zone(limb.body_zone)] open!"),
 		span_warning("[surgeon] fails to saw [limb.owner]'s [parse_zone(limb.body_zone)] open!"),
 	)
-	display_pain(limb.owner, "I feel my bones ache and crack in my [parse_zone(limb.body_zone)]!")
+	display_pain(limb.owner, "I feel my bones ache and crack in my [parse_zone(limb.body_zone)]!", pain_k_target=20, screamer = TRUE)
 
 	limb.receive_damage(30)
-	limb.owner.emote("scream")

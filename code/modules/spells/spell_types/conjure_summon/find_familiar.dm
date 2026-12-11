@@ -21,7 +21,7 @@
 	self_cast_possible = FALSE
 
 	summon_noun = "wolf"
-	max_summons = 1
+	max_summons = 12
 	summons_per_cast = 1
 
 	var/summon_lifespan = 5 MINUTES

@@ -238,3 +238,24 @@
 		/obj/item/gear/metal = 5,
 	)
 	craftdiff = 4
+
+/datum/blueprint_recipe/engineering/persistent_storage
+	name = "instanced vessel"
+	desc = "A vessel which allows you to save particularly intricate valuables in an instancer crystal."
+	result_type = /obj/structure/persistent_storage
+	required_materials = list(
+		/obj/item/alch/airdust = 4,
+		/obj/item/alch/magicdust = 2,
+		/obj/item/ingot/iron = 2,
+		/obj/item/gear/metal = 1,
+	)
+	craftdiff = 3
+
+/datum/blueprint_recipe/engineering/iron_coat_rack
+	name = "iron coat rack"
+	desc = "Put your coat on this. Or your hat. Or your sword. It depends on who is paying attention."
+	result_type = /obj/structure/rack/coat/iron
+	required_materials = list(
+		/obj/item/ingot/iron = 1,
+	)
+	craftdiff = 1

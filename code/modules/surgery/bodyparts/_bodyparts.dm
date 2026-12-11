@@ -287,6 +287,9 @@
 	update_pain_coeff()
 
 /obj/item/bodypart/proc/on_owner_life()
+	// if drunk enough, taking painkillers, etc. just ignore your chronic pain for a bit
+	if(HAS_TRAIT(owner, TRAIT_NOPAIN) || owner.get_chem_effect(CE_PAINKILLER) >= 8)
+		return
 	if(CHECK_BITFIELD(limb_flags, BODYPART_CHRONIC_FRACTURE))
 		on_chronic_fracture_life()
 	if(CHECK_BITFIELD(limb_flags, BODYPART_CHRONIC_ARTHRITIS))

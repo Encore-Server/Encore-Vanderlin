@@ -21,7 +21,7 @@
 	user.visible_message(span_warning("[user] is about to sound [src]!"))
 	if(do_after(user, 1.5 SECONDS))
 		sound_horn(user)
-		COOLDOWN_START(src, sound_horn, 1 MINUTES)
+		COOLDOWN_START(src, sound_horn, 20 SECONDS)
 
 /obj/item/signal_horn/proc/sound_horn(mob/living/user)
 	user.visible_message(span_warning("[user] sounds the alarm!"))
@@ -35,6 +35,16 @@
 		if(isbrain(player))
 			continue
 		if(player == user)
+			continue
+		// Check if they're even in our same general locale
+		if(!is_in_zweb(player.z, origin_turf.z))
+			var/area/the_place = get_area(origin_turf)
+			// TODO - the `.name` is gonna be very much not what we want, but it's a stop gap till all our areas get proper first_time_text
+			var/locname = the_place?.first_time_text || the_place?.name || "Somewhere Else Very Far"
+
+			//sound played for other players, by fem_tanyl !!!1!!
+			player.playsound_local(get_turf(player), 'sound/items/signalhorn.ogg', 35, FALSE, pressure_affected = FALSE)
+			to_chat(player, span_warning("I hear the horn alarm coming from [locname]!"))
 			continue
 
 		var/distance = get_dist(player, origin_turf)

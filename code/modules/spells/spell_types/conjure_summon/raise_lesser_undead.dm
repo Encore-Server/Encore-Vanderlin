@@ -5,14 +5,14 @@
 	button_icon = 'icons/mob/actions/roguespells.dmi'
 	sound = 'sound/magic/magnet.ogg'
 
-	invocation = "SERVE ME!"
-	invocation_type = INVOCATION_SHOUT
+	invocation = null
+	invocation_type = INVOCATION_NONE
 
-	charge_time = 2 SECONDS
+	charge_time = 3 SECONDS
 	charge_drain = 1
 	charge_slowdown = 1.3
-	cooldown_time = 6 MINUTES
-	spell_cost = 70
+	cooldown_time = 20 SECONDS
+	spell_cost = 40
 
 	spell_type = SPELL_MIRACLE
 	antimagic_flags = MAGIC_RESISTANCE_HOLY
@@ -21,10 +21,10 @@
 	self_cast_possible = FALSE
 
 	summon_noun = "skeleton"
-	max_summons = 1
-	summons_per_cast = 1
+	max_summons = 20
+	summons_per_cast = 2
 
-	var/summon_lifespan = 5 MINUTES
+	var/summon_lifespan = 20 MINUTES
 	var/cabal_affine = FALSE
 
 /datum/action/cooldown/spell/conjure_summon/raise_lesser_undead/spawn_summon(turf/T, mob/living/user)

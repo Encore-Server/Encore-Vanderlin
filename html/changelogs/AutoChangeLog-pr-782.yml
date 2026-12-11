@@ -1,0 +1,4 @@
+author: "furrycactus"
+delete-after: True
+changes:
+  - map: "Fixes the missing boiler for one of the Yeoman stores."

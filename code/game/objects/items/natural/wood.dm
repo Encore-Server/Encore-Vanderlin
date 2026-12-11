@@ -282,3 +282,13 @@
 	grid_width = 64
 	item_weight = 100 GRAMS
 	grind_results = null
+
+/obj/item/grown/log/tree/small_pine//for christmas trees to insert into potted plants
+	icon = 'icons/roguetown/misc/domotan/flora64x64.dmi'
+	name = "fallen pine tree"
+	desc = "A mighty pine tree in one piece. It looks very large."
+	icon_state = "pine"
+	experimental_inhand = TRUE
+	max_integrity = 65
+	force = 45
+	minstr = 15//beeg strong

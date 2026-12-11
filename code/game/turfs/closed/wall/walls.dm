@@ -282,7 +282,7 @@
 	name = "dark wood wall"
 	desc = "Made from durable, somewhat darker wood."
 	icon = 'icons/turf/walls.dmi'
-	icon_state = "corner"
+	icon_state = "slittedwooddark"
 	blade_dulling = DULLING_BASHCHOP
 	max_integrity = 1500
 	break_sound = 'sound/combat/hits/onwood/destroywalldoor.ogg'

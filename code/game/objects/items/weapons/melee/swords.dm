@@ -101,7 +101,6 @@
 	item_weight = 700 GRAMS
 
 /obj/item/weapon/sword/short/silver
-
 	name = "silver short sword"
 	desc = "A short silver sword, for those who fight the creatures of the nite."
 	icon_state = "silverswordshort"
@@ -131,6 +130,23 @@
 /obj/item/weapon/sword/short/psy/Initialize(mapload)
 	. = ..()						//+2 force, +50 blade int, +50 int, +1 def, make silver
 	AddComponent(/datum/component/psyblessed, FALSE, 2, 50, 50, 1, TRUE)
+
+/obj/item/weapon/sword/short/silver/miserthorn
+	name = "Miserthorn"
+	desc = "An heirloom of the Shirleighs, this silver blade is renowned for often being seen at the side of Queen Alyssandrine in years since past. Maddened whispers dance upon its face. They seem so familiar."
+	icon = 'icons/roguetown/weapons/32/relic.dmi'
+	icon_state = "miserthorn"
+	force = DAMAGE_SHORTSWORD + 5
+	max_blade_int = INTEGRITY_STRONGEST
+	max_integrity = INTEGRITY_STRONGEST
+	smeltresult = /obj/item/ingot/silver
+	sellprice = 0
+	item_weight = 650 GRAMS
+
+/obj/item/weapon/sword/short/silver/miserthorn/Initialize(mapload)
+	. = ..()
+	enchant(/datum/enchantment/silver)
+	enchant(/datum/enchantment/on_hit/chaos_storm)
 
 /obj/item/weapon/sword/short/ida //Worse thrust but more damage for cutting.
 	name = "steel ida"
@@ -678,6 +694,28 @@
 	icon_state = "merchcaneblade"
 	wdefense = AVERAGE_PARRY
 
+/obj/item/weapon/sword/rapier/caneblade/angros
+	name = "Katholikon Cane Blade"
+	desc = "A thin silver dueling blade that can easily tuck away within a cane sheath for discretion and sophistication."
+	icon = 'icons/roguetown/weapons/32/inqcanesword.dmi'
+	icon_state = "inqcaneblade"
+	max_integrity = INTEGRITY_STRONG
+	max_blade_int = 300
+	smeltresult = /obj/item/ingot/silverblessed
+
+/obj/item/weapon/sword/rapier/caneblade/angros/Initialize(mapload)
+	. = ..()
+	AddComponent(/datum/component/psyblessed, FALSE, 3, 0, 50, TRUE)
+
+/obj/item/weapon/sword/rapier/caneblade/angros/relic
+	name = "Temperance"
+	desc = "A thin silver dueling blade with a collapsible handguard, wielded by those who prefer a subtle approach to dispatching the Katholikon's foes. When sheathed it appears to the ignorant as nothing more than a simple cane, a useful tool for travelling and catching heretics unaware."
+
+/obj/item/weapon/sword/rapier/caneblade/angros/relic/Initialize(mapload)
+	. = ..()
+	//Pre-blessed, +5 force, +100 Blade int, +100 int, make it silver
+	AddComponent(/datum/component/psyblessed, TRUE, 5, 100, 100, TRUE)
+
 //................ Lord's Rapier ............... //
 /obj/item/weapon/sword/rapier/dec/lord
 	name = "\proper lord's rapier"
@@ -704,6 +742,26 @@
 /obj/item/weapon/sword/rapier/silver/Initialize(mapload)
 	. = ..()
 	enchant(/datum/enchantment/silver)
+
+//................ Sin Eater ............... //
+/obj/item/weapon/sword/rapier/dec/sin_eater
+	name = "Sin Eater"
+	desc = "A royal heirloom of the Shirleighs, forged long ago and of a foreign steel far beyond the Goblet and its lands. Inscribed writing in Old Kui tells that it once belonged to someone named Rash Dequero, and that its implacable edge was driven through the Father of Sin. It gleams with a ferocious intent."
+	icon = 'icons/roguetown/weapons/64/relic.dmi'
+	icon_state = "sin_eater"
+	force = DAMAGE_SWORD_WIELD + 10
+	wdefense = ULTMATE_PARRY + 1
+	wbalance = HARD_TO_DODGE
+	max_integrity = INTEGRITY_STRONGEST * 2
+	sellprice = 0
+	max_blade_int = INTEGRITY_STRONGEST
+	item_weight = 650 GRAMS
+
+/obj/item/weapon/sword/rapier/dec/sin_eater/Initialize(mapload)
+	. = ..()
+	enchant(/datum/enchantment/silver)
+	enchant(/datum/enchantment/on_hit/rewind)
+	enchant(/datum/enchantment/on_hit/lightning)
 
 /obj/item/weapon/sword/rapier/pomette
 	name = "The Heartstring"

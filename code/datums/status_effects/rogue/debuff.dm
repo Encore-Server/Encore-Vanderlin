@@ -395,13 +395,36 @@
 /datum/status_effect/debuff/revive
 	id = "revive"
 	alert_type = /atom/movable/screen/alert/status_effect/debuff/revive
-	duration = 15 MINUTES
-	effectedstats = list(STAT_STRENGTH = -4, STAT_SPEED = -3, STAT_ENDURANCE = -3, STAT_CONSTITUTION = -4)
+	duration = 40 MINUTES
+	effectedstats = list(STAT_STRENGTH = -4, STAT_SPEED = -3, STAT_ENDURANCE = -5, STAT_CONSTITUTION = -4)
 	tick_interval = STATUS_EFFECT_NO_TICK
+	remove_on_fullheal = TRUE
+
+/datum/status_effect/debuff/revive/on_apply()
+	// incase we die and revive again, avoid stacking the penalty
+	owner.remove_status_effect(/datum/status_effect/debuff/revive_lighter)
+	. = ..()
+
+/datum/status_effect/debuff/revive/on_remove()
+	. = ..()
+	owner.apply_status_effect(/datum/status_effect/debuff/revive_lighter)
 
 /atom/movable/screen/alert/status_effect/debuff/revive
 	name = "Revival Sickness"
 	desc = "<span class='warning'>I have returned from oblivion... but the fatigue of death still affects me.</span>\n"
+	icon_state = "revived"
+
+/datum/status_effect/debuff/revive_lighter
+	id = "revive_lighter"
+	alert_type = /atom/movable/screen/alert/status_effect/debuff/revive_lighter
+	duration = STATUS_EFFECT_PERMANENT
+	effectedstats = list(STAT_STRENGTH = -2, STAT_SPEED = -1, STAT_ENDURANCE = -2, STAT_CONSTITUTION = -1)
+	tick_interval = STATUS_EFFECT_NO_TICK
+	remove_on_fullheal = TRUE
+
+/atom/movable/screen/alert/status_effect/debuff/revive_lighter
+	name = "Revival Scar"
+	desc = "<span class='warning'>I was revived awhile ago... but a piece of me has yet to fully recover.</span>\n"
 	icon_state = "muscles"
 
 /datum/status_effect/debuff/chilled

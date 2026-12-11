@@ -30,10 +30,27 @@
 	addtimer(VARSET_CALLBACK(phy, pain_mod, phy.pain_mod /= 0.5), 1 MINUTES)	//Adds back the 0.5 of pain, basically setting it back to 1.
 	cast_on.apply_status_effect(/datum/status_effect/buff/lux_drank/hertanneavitae)					//Basically lowers fortune by 2 but +3 speed, it's powerful. Drugs cus Hertannea.
 
-/datum/action/cooldown/spell/painkiller/spell
+/datum/action/cooldown/spell/killpain
 	name = "Numb Senses"
 	desc = "Numbs a targets senses lowering the pain they recieve."
+	button_icon_state = "astrata"
+	sound = 'sound/magic/timestop.ogg'
 	invocation = "Through the arcyne, you shall have peace."
+	invocation_type = INVOCATION_WHISPER
+
+	charge_required = FALSE
+	cooldown_time = 2 MINUTES
 	spell_type = SPELL_MANA
 	spell_cost = 20
 	required_form = FORM_AIR
+
+/datum/action/cooldown/spell/killpain/is_valid_target(atom/cast_on)
+	. = ..()
+	if(!.)
+		return
+	return iscarbon(cast_on)
+
+/datum/action/cooldown/spell/killpain/cast(mob/living/carbon/cast_on)
+	. = ..()
+	cast_on.apply_status_effect(/datum/status_effect/buff/pain_ward)
+

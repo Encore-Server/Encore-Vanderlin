@@ -98,6 +98,7 @@
 /datum/job/shirleigh_queen/after_spawn(mob/living/carbon/human/spawned, client/player_client)
 	. = ..()
 
+	spawned.forceMove(pick(GLOB.shirleigh_starts))
 	var/holder = spawned.patron?.devotion_holder
 	if(holder)
 		var/datum/devotion/devotion = new holder()
@@ -214,6 +215,7 @@
 /datum/job/shirleigh_lackey/after_spawn(mob/living/carbon/human/spawned, client/player_client)
 	. = ..()
 
+	spawned.forceMove(pick(GLOB.shirleigh_starts))
 	var/holder = spawned.patron?.devotion_holder
 	if(holder)
 		var/datum/devotion/devotion = new holder()

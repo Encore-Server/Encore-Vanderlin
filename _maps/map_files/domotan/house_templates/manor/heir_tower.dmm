@@ -1,0 +1,1287 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aJ" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood/turned/alt,
+/area/indoors/town/keep/heir)
+"ba" = (
+/obj/structure/window/openclose,
+/obj/structure/curtain/bluecurtainold/dir,
+/obj/structure/bars/alt,
+/turf/open/floor/blocks,
+/area/indoors/town/keep/heir)
+"bI" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"bZ" = (
+/obj/item/scomstone,
+/obj/item/clothing/shoes/nobleboot,
+/obj/item/clothing/gloves/leather,
+/obj/item/clothing/gloves/leather/black,
+/obj/structure/closet/crate/crafted_closet/inn,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"cg" = (
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"ct" = (
+/obj/structure/boiler,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"cU" = (
+/obj/structure/bed/inn/double,
+/obj/item/bedsheet/fabric_double,
+/obj/structure/carpet/blue,
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = 20;
+	pixel_y = 2
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"cZ" = (
+/obj/structure/fluff/walldeco/bath/wallrope{
+	dir = 9
+	},
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep/heir)
+"dc" = (
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep/heir)
+"dA" = (
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"dF" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"dU" = (
+/obj/structure/water_pipe,
+/turf/closed/wall/mineral/pipe,
+/area/indoors/town/keep)
+"eP" = (
+/obj/effect/decal/borderfall{
+	dir = 1
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/chair/wood/alt/chair_noble/purple{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"eS" = (
+/obj/effect/decal/cleanable/dirt/cobweb{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"fe" = (
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/obj/structure/carpet/purple,
+/obj/structure/chair/stool/bar/fancyplush,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/keep/heir)
+"fJ" = (
+/obj/structure/closet/crate/drawer/random{
+	pixel_y = 0
+	},
+/obj/item/clothing/armor/gambeson/hunts,
+/obj/item/clothing/neck/coif,
+/obj/item/storage/belt/leather/plaquesilver,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"gH" = (
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"gW" = (
+/obj/effect/mapping_helpers/access/locker,
+/obj/structure/bars/passage/shutter/open{
+	name = "Etgard Lockdown Shutter";
+	redstone_id = "keep_lockdown"
+	},
+/obj/structure/door/fancy{
+	name = "Heir Tower"
+	},
+/obj/effect/mapping_helpers/access/keyset/manor/heir,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"hd" = (
+/obj/item/natural/bundle/stick,
+/obj/machinery/light/fueled/wallfire/candle/lamp,
+/obj/item/natural/stone,
+/obj/item/ore/coal,
+/obj/item/weapon/polearm/woodstaff/quarterstaff,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"hZ" = (
+/obj/structure/fluff/walldeco/bath/wallrope,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep/heir)
+"ic" = (
+/turf/open/openspace,
+/area/outdoors/town/roofs)
+"il" = (
+/obj/structure/spider/stickyweb/solo,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"jj" = (
+/obj/structure/rack/shelf/biggest,
+/obj/structure/fake_machine/musicbox,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"jl" = (
+/obj/structure/chair/bench/chaiselounge,
+/obj/item/pillow/medium/blue/regal,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"jt" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/chair/stool,
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"jP" = (
+/obj/effect/decal/borderfall{
+	dir = 1
+	},
+/obj/structure/persistent_storage,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"kD" = (
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = 21
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/clothing/shoes/boots/furlinedboots,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"md" = (
+/obj/structure/window/openclose{
+	dir = 8
+	},
+/obj/structure/curtain/bluecurtainold/dir{
+	dir = 8;
+	opacity = 1
+	},
+/obj/structure/bars/alt,
+/turf/open/floor/blocks,
+/area/indoors/town/keep/heir)
+"mm" = (
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"mu" = (
+/obj/structure/chair/bench{
+	pixel_y = 16
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"mF" = (
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/chair/bench{
+	pixel_y = 16
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"mU" = (
+/obj/structure/fluff/walldeco/bath/random,
+/obj/structure/curtain/beigecurtainold,
+/obj/structure/toilet,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"ni" = (
+/obj/structure/bars,
+/turf/open/floor/metal/alt,
+/area/indoors/town/keep)
+"nY" = (
+/turf/open/water/river{
+	dir = 1
+	},
+/area/indoors/town/keep)
+"ob" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"or" = (
+/obj/structure/fake_machine/scomm,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"ov" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"ow" = (
+/turf/closed/mineral/cold,
+/area/indoors/town/keep)
+"pd" = (
+/obj/structure/carpet/blue,
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_y = 1;
+	pixel_x = 22
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"pl" = (
+/obj/structure/fluff/steamvent,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"pK" = (
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = -15
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"pL" = (
+/obj/effect/mapping_helpers/access/locker,
+/obj/structure/bars/passage/shutter/open{
+	name = "Etgard Lockdown Shutter";
+	redstone_id = "keep_lockdown"
+	},
+/obj/structure/door/fancy{
+	name = "Heir Tower"
+	},
+/obj/effect/mapping_helpers/access/keyset/manor/heir,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"qb" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"qm" = (
+/obj/structure/rack/shelf,
+/obj/structure/table/wood/fancy/blue,
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_y = 2;
+	pixel_x = 4
+	},
+/obj/item/reagent_containers/glass/cup/glassware/wineglass{
+	pixel_y = 2;
+	pixel_x = -3
+	},
+/obj/item/reagent_containers/glass/cup/glassware/shotglass{
+	pixel_x = -12
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"qt" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/candle/yellow{
+	pixel_x = 5
+	},
+/obj/item/candle/yellow,
+/obj/item/candle/scandle,
+/turf/open/floor/metal/alt,
+/area/indoors/town/keep)
+"rr" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/rack/shelf/biggest,
+/obj/item/flashlight/flare/torch/lantern,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"rH" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"rX" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/fluff/steamvent,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"sj" = (
+/obj/structure/curtain/beigecurtainold,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"sP" = (
+/obj/structure/curtain/beigecurtainold,
+/obj/structure/fluff/walldeco/bath/wallpipes/innie{
+	dir = 6
+	},
+/obj/structure/giantfur,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"sS" = (
+/obj/item/reagent_containers/glass/bucket/wooden,
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_y = -35;
+	pixel_x = 22
+	},
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"sZ" = (
+/turf/open/floor/ruinedwood/turned/alt,
+/area/indoors/town/keep/heir)
+"ty" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"ul" = (
+/obj/effect/decal/borderfall{
+	dir = 1
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/table/wood,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/natural/feather,
+/obj/item/natural/feather,
+/obj/item/reagent_containers/glass/cup/silver,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"uo" = (
+/obj/structure/window/openclose,
+/obj/structure/curtain/bluecurtainold/dir{
+	dir = 1;
+	opacity = 1
+	},
+/obj/structure/bars/alt,
+/turf/open/floor/blocks,
+/area/indoors/town/keep/heir)
+"uX" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"vO" = (
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = 20;
+	pixel_y = 2
+	},
+/obj/structure/fluff/steamvent,
+/obj/structure/fermentation_keg/water,
+/obj/structure/curtain/beigecurtainold,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"wr" = (
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = -21;
+	pixel_y = 11
+	},
+/obj/structure/fluff/walldeco/bath/wallpipes/innie{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"wB" = (
+/obj/structure/window/openclose{
+	opacity = 1;
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/keep/heir)
+"xh" = (
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = -21;
+	pixel_y = -4
+	},
+/obj/item/candle/yellow/lit,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"xu" = (
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/obj/structure/carpet/purple,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/keep/heir)
+"xH" = (
+/obj/structure/fluff/fibermat/round,
+/obj/machinery/light/fueled/wallfire{
+	pixel_x = 32
+	},
+/obj/structure/bed/wool/pillow/blue/regal,
+/obj/item/candle/scandelabrasingle{
+	pixel_y = 9;
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"yh" = (
+/obj/machinery/light/fueled/chand,
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"yI" = (
+/turf/open/floor/metal/alt,
+/area/indoors/town/keep)
+"yU" = (
+/turf/open/floor/rooftop,
+/area/outdoors/town/roofs)
+"zp" = (
+/turf/open/openspace,
+/area/outdoors/town)
+"zq" = (
+/turf/template_noop,
+/area/indoors/town/keep)
+"zy" = (
+/obj/machinery/light/fueled/oven/south,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"zz" = (
+/obj/effect/mapping_helpers/access/locker,
+/obj/structure/door/fancy{
+	name = "Heir Tower"
+	},
+/obj/structure/bars/passage/shutter/open{
+	name = "Etgard Lockdown Shutter";
+	redstone_id = "keep_lockdown"
+	},
+/obj/effect/mapping_helpers/access/keyset/manor/heir,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"zW" = (
+/obj/structure/table/wood/fancy/blue,
+/obj/machinery/light/fueled/wallfire/candle/goldcandle{
+	pixel_y = 8;
+	pixel_x = -6
+	},
+/obj/item/candle/yellow{
+	pixel_x = 7
+	},
+/obj/item/cooking/skewer,
+/obj/structure/fluff/wallclock{
+	pixel_x = -23;
+	pixel_y = 21
+	},
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/obj/item/kitchen/spoon/iron,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/keep/heir)
+"zX" = (
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_y = 1;
+	pixel_x = 22
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"Au" = (
+/obj/item/clothing/shoes/boots/leather/advanced,
+/obj/item/clothing/pants/trou/leather/advanced,
+/obj/item/clothing/gloves/leather/advanced,
+/obj/item/clothing/armor/cuirass,
+/obj/item/clothing/head/helmet/visored/sallet,
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/obj/structure/rack,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"Av" = (
+/obj/structure/window/openclose,
+/obj/structure/curtain/bluecurtain/dir{
+	opacity = 1
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"AK" = (
+/obj/structure/fluff/railing/border,
+/obj/structure/fluff/railing/border{
+	dir = 8
+	},
+/obj/structure/fluff/railing/border{
+	dir = 10
+	},
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"BY" = (
+/obj/item/candle/skull{
+	pixel_y = 5;
+	pixel_x = 10
+	},
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"CJ" = (
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/structure/table/wood,
+/turf/open/floor/ruinedwood,
+/area/outdoors/town)
+"CQ" = (
+/obj/structure/fluff/railing/border{
+	dir = 4
+	},
+/obj/structure/fluff/railing/border{
+	dir = 1
+	},
+/obj/structure/fluff/railing/border{
+	dir = 5
+	},
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"Df" = (
+/obj/structure/fluff/railing/border{
+	dir = 8
+	},
+/obj/structure/fluff/railing/border{
+	dir = 1
+	},
+/obj/structure/fluff/railing/border{
+	dir = 9
+	},
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"Dv" = (
+/obj/structure/spider/stickyweb,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"DN" = (
+/obj/structure/fluff/walldeco/bath/wallpipes/outie,
+/obj/structure/fluff/walldeco/bath/wallpipes/innie,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep)
+"Er" = (
+/obj/structure/rack/shelf/notdense,
+/obj/structure/well/fountain/sink,
+/obj/structure/mirror/fancy,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"EC" = (
+/obj/structure/fluff/railing/wood,
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_y = 1;
+	pixel_x = 22
+	},
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"EV" = (
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep)
+"Gb" = (
+/obj/structure/window/openclose{
+	opacity = 1;
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/keep/heir)
+"Gk" = (
+/obj/structure/chair/bench/chaiselounge/r,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"Gr" = (
+/obj/machinery/light/fueled/wallfire/big_fireplace{
+	pixel_y = 25
+	},
+/obj/effect/decal/carpet/square{
+	pixel_x = 16
+	},
+/obj/structure/chair/bench/church/smallbench{
+	dir = 4
+	},
+/obj/machinery/light/fueled/wallfire/candle/lamp,
+/obj/structure/fake_machine/scomm/l,
+/obj/item/flint,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"Gs" = (
+/obj/structure/carpet/blue,
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = -21;
+	pixel_y = 11
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"Il" = (
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"IO" = (
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean,
+/area/outdoors/beach)
+"IS" = (
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"Jk" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/broom,
+/obj/item/natural/cloth,
+/turf/open/floor/metal/alt,
+/area/indoors/town/keep)
+"Jq" = (
+/obj/structure/fluid_drain,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"JE" = (
+/turf/open/water/bath,
+/area/indoors/town/keep/heir)
+"JP" = (
+/obj/structure/rack/coat/iron,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"Kl" = (
+/turf/open/water/ocean/abyss,
+/area/outdoors/beach)
+"Kt" = (
+/obj/structure/fluff/walldeco/bath/wallpipes/outie,
+/obj/structure/fluff/walldeco/bath/wallpipes/innie,
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep)
+"Lc" = (
+/obj/structure/fluff/railing/wood{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/outdoors/town)
+"Lh" = (
+/turf/closed/wall/mineral/wood,
+/area/indoors/town/keep/heir)
+"Lj" = (
+/obj/structure/chair/stool,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"Ln" = (
+/obj/item/soap/bath,
+/obj/structure/rack/shelf/biggest,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth/bandage,
+/obj/item/perfume/random,
+/obj/item/reagent_containers/glass/cup/wooden,
+/obj/item/clothing/shirt/tunic/colored/random,
+/obj/item/soap,
+/obj/item/reagent_containers/glass/bottle/wine,
+/turf/open/floor/tile/bath,
+/area/indoors/town/keep/heir)
+"LN" = (
+/turf/closed/wall/mineral/pipe,
+/area/indoors/town/keep)
+"LU" = (
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/keep/heir)
+"Ns" = (
+/obj/structure/sign/property_sign/claim/prince,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep)
+"NV" = (
+/obj/structure/window/openclose{
+	opacity = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/keep/heir)
+"Of" = (
+/obj/item/pillow/purple/regal,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/keep/heir)
+"OM" = (
+/obj/structure/fake_machine/scomm,
+/turf/open/floor/ruinedwood/turned/alt,
+/area/indoors/town/keep/heir)
+"PD" = (
+/obj/structure/window/openclose{
+	opacity = 1;
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/keep/heir)
+"PR" = (
+/obj/structure/fluff/walldeco/bath/wallrope{
+	dir = 4
+	},
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep/heir)
+"PS" = (
+/obj/effect/decal/cleanable/dirt/cobweb/cobweb2,
+/obj/item/natural/bundle/bone,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"Qx" = (
+/obj/structure/fluff/railing/border,
+/obj/structure/fluff/railing/border{
+	dir = 4
+	},
+/obj/structure/fluff/railing/border{
+	dir = 6
+	},
+/turf/open/openspace,
+/area/indoors/town/keep/heir)
+"Rr" = (
+/obj/effect/decal/borderfall{
+	dir = 1
+	},
+/obj/structure/fluff/railing/wood{
+	dir = 1;
+	layer = 2.7;
+	pixel_y = 7
+	},
+/obj/structure/fluff/clutter/woodbucket_rosa,
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = 12;
+	pixel_y = 11
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/keep/heir)
+"RB" = (
+/obj/structure/bars/grille,
+/turf/open/openspace,
+/area/outdoors/town)
+"RM" = (
+/obj/structure/table/wood/cloth/blue,
+/obj/structure/fluff/clutter/tablecloth/sun,
+/obj/item/clothing/head/hatfur,
+/obj/item/weapon/umbrella/basic{
+	pixel_x = 11
+	},
+/obj/structure/rack/wall_hanger{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"Sk" = (
+/obj/structure/window/openclose{
+	dir = 1
+	},
+/obj/structure/curtain/bluecurtain/dir{
+	dir = 1;
+	opacity = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"SQ" = (
+/obj/structure/fluff/clutter/books,
+/obj/structure/table/wood/fancy/blue,
+/obj/item/key/heir,
+/obj/item/clothing/face/cigarette/rollie/nicotine,
+/obj/item/clothing/face/cigarette/rollie/nicotine,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/keep/heir)
+"SX" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/metal/alt,
+/area/indoors/town/keep)
+"Tv" = (
+/obj/structure/spider/stickyweb,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"Up" = (
+/obj/structure/curtain/beigecurtainold,
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/keep/heir)
+"UV" = (
+/obj/structure/window/openclose{
+	dir = 4
+	},
+/obj/structure/curtain/bluecurtainold/dir{
+	dir = 4;
+	opacity = 1
+	},
+/obj/structure/bars/alt,
+/turf/open/floor/blocks,
+/area/indoors/town/keep/heir)
+"VU" = (
+/obj/structure/fluff/walldeco/churchbanner/jealousgod,
+/turf/closed/mineral/cold,
+/area/indoors/town/keep)
+"Wf" = (
+/obj/structure/fluff/railing/wood,
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = -21;
+	pixel_y = -4
+	},
+/obj/structure/bars/grille,
+/obj/structure/rack/wall_hanger{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/outdoors/town)
+"Wi" = (
+/obj/structure/fluff/walldeco/customflag/regent,
+/turf/closed/wall/mineral/stonebrick,
+/area/indoors/town/keep/heir)
+"Wq" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/fluff/steamvent,
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = -21;
+	pixel_y = -4
+	},
+/obj/structure/fluff/walldeco/chains,
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"WF" = (
+/turf/open/water/ocean,
+/area/outdoors/beach)
+"WR" = (
+/obj/structure/spider/stickyweb/solo,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/keep/heir)
+"Xw" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/keep/heir)
+"Yx" = (
+/obj/structure/closet/crate/drawer/random{
+	pixel_y = 16;
+	density = 0;
+	dense_when_open = 0
+	},
+/obj/structure/mirror,
+/obj/structure/fluff/walldeco/painting/flower{
+	pixel_x = 32
+	},
+/turf/open/floor/carpet/purple,
+/area/indoors/town/keep/heir)
+"Zd" = (
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+"ZE" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/obj/machinery/light/fueled/wallfire/candle/lamp{
+	pixel_x = 20;
+	pixel_y = 11
+	},
+/turf/open/floor/metal,
+/area/indoors/town/keep)
+
+(1,1,1) = {"
+Kl
+Kl
+Kl
+Kl
+WF
+WF
+WF
+WF
+WF
+"}
+(2,1,1) = {"
+Kl
+WF
+LN
+ni
+EV
+ow
+EV
+WF
+WF
+"}
+(3,1,1) = {"
+Kl
+LN
+dU
+nY
+nY
+ow
+EV
+EV
+WF
+"}
+(4,1,1) = {"
+Kl
+EV
+ct
+rX
+rr
+Wq
+qt
+EV
+WF
+"}
+(5,1,1) = {"
+Kl
+EV
+or
+yI
+Zd
+SX
+Jk
+DN
+IO
+"}
+(6,1,1) = {"
+Kl
+EV
+zy
+pl
+rH
+pl
+ni
+Kt
+WF
+"}
+(7,1,1) = {"
+Kl
+LN
+ZE
+yI
+zq
+VU
+LN
+WF
+WF
+"}
+(8,1,1) = {"
+Kl
+LN
+LN
+yI
+EV
+ow
+LN
+WF
+WF
+"}
+(9,1,1) = {"
+WF
+WF
+EV
+gW
+Ns
+Kl
+WF
+WF
+WF
+"}
+
+(1,1,2) = {"
+CJ
+jt
+ob
+dc
+dc
+UV
+dc
+zp
+zp
+"}
+(2,1,2) = {"
+mF
+zX
+ty
+dc
+mU
+Lj
+hZ
+UV
+dc
+"}
+(3,1,2) = {"
+dc
+dc
+zz
+dc
+cZ
+Er
+xh
+JE
+uo
+"}
+(4,1,2) = {"
+dc
+OM
+sZ
+wr
+sP
+Jq
+sS
+JE
+uo
+"}
+(5,1,2) = {"
+dc
+RM
+uX
+gH
+sj
+vO
+Ln
+hZ
+dc
+"}
+(6,1,2) = {"
+ba
+kD
+Xw
+Xw
+Xw
+aJ
+PR
+dc
+dc
+"}
+(7,1,2) = {"
+dc
+bI
+EC
+gH
+pd
+dA
+pL
+ty
+Wf
+"}
+(8,1,2) = {"
+dc
+md
+dc
+jj
+dc
+bI
+dc
+mu
+RB
+"}
+(9,1,2) = {"
+zp
+zp
+dc
+dc
+dc
+md
+dc
+Lc
+Lc
+"}
+
+(1,1,3) = {"
+ic
+ic
+dc
+Lh
+pL
+Lh
+dc
+ic
+ic
+"}
+(2,1,3) = {"
+ic
+ic
+dc
+Gr
+mm
+Au
+Wi
+Lh
+Lh
+"}
+(3,1,3) = {"
+Lh
+dc
+dc
+hd
+mm
+ov
+Gs
+bZ
+Sk
+"}
+(4,1,3) = {"
+Lh
+qm
+zW
+jl
+mm
+ul
+Il
+fJ
+Sk
+"}
+(5,1,3) = {"
+Av
+SQ
+LU
+Gk
+mm
+eP
+Il
+cU
+Sk
+"}
+(6,1,3) = {"
+Av
+Up
+xu
+Of
+mm
+jP
+xH
+Lh
+Lh
+"}
+(7,1,3) = {"
+Lh
+Yx
+fe
+mm
+JP
+Rr
+dc
+dc
+ic
+"}
+(8,1,3) = {"
+Lh
+Lh
+Wi
+pK
+dF
+IS
+dc
+ic
+ic
+"}
+(9,1,3) = {"
+ic
+ic
+dc
+pL
+Lh
+dc
+dc
+ic
+ic
+"}
+
+(1,1,4) = {"
+ic
+ic
+yU
+yU
+yU
+yU
+yU
+ic
+ic
+"}
+(2,1,4) = {"
+ic
+ic
+Lh
+PD
+PD
+PD
+Lh
+yU
+yU
+"}
+(3,1,4) = {"
+yU
+Lh
+Lh
+il
+qb
+cg
+Lh
+Lh
+yU
+"}
+(4,1,4) = {"
+yU
+NV
+Dv
+Df
+IS
+AK
+eS
+Gb
+yU
+"}
+(5,1,4) = {"
+yU
+NV
+BY
+IS
+yh
+IS
+qb
+Gb
+yU
+"}
+(6,1,4) = {"
+yU
+NV
+WR
+CQ
+IS
+Qx
+Tv
+Gb
+yU
+"}
+(7,1,4) = {"
+yU
+Lh
+Lh
+PS
+cg
+qb
+Lh
+Lh
+ic
+"}
+(8,1,4) = {"
+yU
+yU
+Lh
+wB
+wB
+wB
+Lh
+ic
+ic
+"}
+(9,1,4) = {"
+ic
+ic
+yU
+yU
+yU
+yU
+yU
+ic
+ic
+"}

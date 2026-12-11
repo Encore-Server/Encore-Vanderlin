@@ -36,4 +36,4 @@
 	var/mob/living/carbon/human/carbon = enchanted_item.loc
 	if(!carbon.cleric)
 		return
-	carbon.cleric.update_devotion(2)
+	carbon.cleric.update_devotion(12)

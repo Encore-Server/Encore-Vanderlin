@@ -405,11 +405,6 @@
 /obj/structure/flora/grass/water/reeds,
 /turf/open/water/ocean,
 /area/under/cavewet)
-"yp" = (
-/obj/structure/fluff/steamvent,
-/obj/effect/spawner/map_spawner/loot/magic,
-/turf/open/floor/greenstone,
-/area/under/cavewet)
 "yw" = (
 /obj/structure/table/wood/large/corner_new,
 /obj/effect/spawner/guaranteed_map_spawner/listed/cups,
@@ -643,10 +638,6 @@
 "KT" = (
 /obj/structure/spider/stickyweb/solo,
 /turf/open/floor/tile/diamond/blue,
-/area/under/cavewet)
-"KW" = (
-/obj/effect/spawner/map_spawner/loot/magic,
-/turf/open/floor/greenstone,
 /area/under/cavewet)
 "LX" = (
 /obj/effect/spawner/map_spawner/necropolis/water_clutter,
@@ -1142,7 +1133,7 @@ gc
 Wy
 SD
 vb
-yp
+Gr
 mJ
 Mk
 Kx
@@ -1166,7 +1157,7 @@ gB
 sW
 hT
 uX
-KW
+yN
 BB
 GL
 nq
@@ -1221,7 +1212,7 @@ sW
 hT
 oa
 IL
-KW
+yN
 Gy
 yN
 ru

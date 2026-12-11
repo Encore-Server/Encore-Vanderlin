@@ -32,10 +32,6 @@
 		/datum/attribute/skill/combat/polearms = list(40, 40)
 	)
 
-/datum/attribute_holder/sheet/job/retribution
-	clamped_adjustment = list(
-		/datum/attribute/skill/combat/swords = list(40, 40)
-	)
 /datum/job/advclass/puritan/inspector
 	title = "Inquisitor"
 	tutorial = "One of the heads of the Inquisition's Shadow Chapter upon Domotan Island, your lessons are of a subtle touch and a light step. A silver dagger in the right place at the right time is all that is needed. Preparation is key, and this is something you impart on your students. Be always ready, be always waiting, and always be vigilant."
@@ -70,15 +66,22 @@
 
 	var/static/list/gear = list(
 		"Retribution (Rapier)",
+		"Temperance (Cane Blade)",
 		"Daybreak (Whip)",
 		"Sanctum (Halberd)",
 		"Remembrance (Long Sword)",
+		"Martyrdom (Spear)"
 	)
 	var/weapon_choice = browser_input_list(spawned, "CHOOSE YOUR RELIQUARY PIECE.", "WIELD THEM IN HIS NAME.", gear)
 	switch(weapon_choice)
 		if("Retribution (Rapier)")
 			spawned.put_in_hands(new /obj/item/weapon/sword/rapier/psy/relic(spawned), TRUE)
-			spawned.equip_to_slot_or_del(new /obj/item/weapon/scabbard/sword, ITEM_SLOT_BELT_L, TRUE)
+			spawned.equip_to_appropriate_slot(new /obj/item/weapon/scabbard/sword/noble, TRUE, TRUE)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/retribution)
+
+		if("Temperance (Cane Blade)")
+			spawned.put_in_hands(new /obj/item/weapon/sword/rapier/caneblade/angros/relic(spawned), TRUE)
+			spawned.equip_to_appropriate_slot(new /obj/item/weapon/scabbard/cane/angros, TRUE, TRUE)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/retribution)
 
 		if("Daybreak (Whip)")
@@ -87,6 +90,10 @@
 
 		if("Sanctum (Halberd)")
 			spawned.put_in_hands(new /obj/item/weapon/polearm/halberd/angros/relic(spawned), TRUE)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/sanctum)
+
+		if("Martyrdom (Spear)")
+			spawned.put_in_hands(new /obj/item/weapon/polearm/spear/angros/relic(spawned), TRUE)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/sanctum)
 
 		if("Remembrance (Long Sword)")
@@ -99,7 +106,7 @@
 	belt = /obj/item/storage/belt/leather/knifebelt/black/angros
 	neck = /obj/item/clothing/neck/gorget
 	shoes = /obj/item/clothing/shoes/otavan/inqboots
-	pants = /obj/item/clothing/pants/tights/colored/black
+	pants = /obj/item/clothing/pants/trou/leather/advanced/colored/duelpants
 	backr =  /obj/item/storage/backpack/satchel/otavan
 	beltl = /obj/item/ammo_holder/bullet/bullets
 	beltr = /obj/item/gun/ballistic/powder/wheellock/puffer

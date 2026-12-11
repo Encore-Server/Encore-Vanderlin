@@ -1,6 +1,7 @@
 /datum/language/newunsundered
 	name = "Unsundered"
-	icon_state = "celestial"
+	icon = 'icons/language_new.dmi'
+	icon_state = "unsundered"
 	spans = list(SPAN_ANGROS)
 	desc = "The common language of the Katholikos, evolved from the original Aspect's tongue over centuries."
 	speech_verb = "states"

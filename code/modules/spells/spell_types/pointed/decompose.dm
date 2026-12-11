@@ -1,7 +1,7 @@
 // TODO touch spell?
 /datum/action/cooldown/spell/decompose
 	name = "Decompose"
-	desc = "Instantly rots the target, if humanoid creates a deadite. (Heretical)"
+	desc = "Instantly rots the target, if a dead humanoid creates a deadite (Heretical), otherwise makes them filthy"
 	button_icon_state = "orison"
 	sound = 'sound/magic/whiteflame.ogg'
 	self_cast_possible = FALSE
@@ -54,3 +54,5 @@
 			zombie_datum = new /datum/antagonist/zombie()
 		zombie_datum.transform_zombie(target)
 		zombie_datum.wake_zombie(target)
+	else
+		target.set_hygiene(HYGIENE_LEVEL_DISGUSTING) // the spell that makes you GROSS!!

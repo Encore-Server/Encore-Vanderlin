@@ -510,7 +510,7 @@
 	id = "call_to_hunt"
 	alert_type = /atom/movable/screen/alert/status_effect/buff/call_to_hunt
 	duration = 2.5 MINUTES
-	effectedstats = list(STATKEY_END = 1, STATKEY_CON = 1)
+	effectedstats = list(STAT_ENDURANCE = 2, STAT_CONSTITUTION = 2, STAT_SPEED = 3)
 	tick_interval = STATUS_EFFECT_NO_TICK
 
 /atom/movable/screen/alert/status_effect/buff/call_to_hunt
@@ -594,13 +594,13 @@
 	if (!filter)
 		owner.add_filter(CRANKBOX_FILTER, 2, list("type" = "outline", "color" = outline_colour, "alpha" = 200, "size" = 1))
 	to_chat(owner, span_warning("I feel the wailing box distorting magicks around me!"))
-	ADD_TRAIT(owner, TRAIT_ANTIMAGIC, TRAIT_STATUS_EFFECT(id))
+	ADD_TRAIT(owner, TRAIT_ANTIMAGIC, REF(src))
 
 /datum/status_effect/buff/churnerprotection/on_remove()
 	. = ..()
 	to_chat(owner, span_warning("The wailing box's protection fades..."))
 	owner.remove_filter(CRANKBOX_FILTER)
-	REMOVE_TRAIT(owner, TRAIT_ANTIMAGIC, TRAIT_STATUS_EFFECT(id))
+	REMOVE_TRAIT(owner, TRAIT_ANTIMAGIC, REF(src))
 
 #undef CRANKBOX_FILTER
 
@@ -618,13 +618,15 @@
 
 /datum/status_effect/buff/churnernegative/on_apply()
 	. = ..()
-	ADD_TRAIT(owner, TRAIT_ANTIMAGIC, TRAIT_STATUS_EFFECT(id))
+	ADD_TRAIT(owner, TRAIT_ANTIMAGIC, REF(src))
+	ADD_TRAIT(owner, TRAIT_AKAN_CURSE, REF(src))
 	to_chat(owner, span_warning("I feel as if my connection to the Arcyne disappears entirely. The air feels still..."))
 	owner.visible_message("[owner]'s arcyne aura seems to fade.")
 
 /datum/status_effect/buff/churnernegative/on_remove()
 	. = ..()
-	REMOVE_TRAIT(owner, TRAIT_ANTIMAGIC, TRAIT_STATUS_EFFECT(id))
+	REMOVE_TRAIT(owner, TRAIT_ANTIMAGIC, REF(src))
+	REMOVE_TRAIT(owner, TRAIT_AKAN_CURSE, REF(src))
 	to_chat(owner, span_warning("I feel my connection to the arcyne surround me once more."))
 	owner.visible_message("[owner]'s arcyne aura seems to return once more.")
 
@@ -632,6 +634,27 @@
 	id = "druqks"
 	duration = 1 MINUTES
 	tick_interval = STATUS_EFFECT_NO_TICK
+
+/datum/status_effect/buff/pain_ward
+	id = "pain_ward"
+	alert_type = /atom/movable/screen/alert/status_effect/buff/pain_ward
+	duration = 90 SECONDS
+	tick_interval = STATUS_EFFECT_NO_TICK
+
+/datum/status_effect/buff/pain_ward/on_apply()
+	. = ..()
+	owner.add_chem_effect(CE_PAINKILLER, 30, TRAIT_STATUS_EFFECT(id))
+	owner.visible_message(span_info("[owner] gains poise as warmth radiates from them!"), span_notice("The pain from my wounds dull and aches replaced with warmth!"))
+
+/datum/status_effect/buff/pain_ward/on_remove()
+	. = ..()
+	owner.remove_chem_effect(CE_PAINKILLER, 30, TRAIT_STATUS_EFFECT(id))
+	to_chat(owner, span_warning("I feel my aches return and pain no longer dulled!"))
+
+/atom/movable/screen/alert/status_effect/buff/pain_ward
+	name = "Ward Against Pain"
+	desc = span_nicegreen("External influences numb my pain!")
+	icon_state = "stressvgood"
 
 // BARDIC BUFFS BELOW
 

@@ -102,7 +102,7 @@
 
 /obj/item/weapon/mace/cane/courtphysician
 	name = "physician's cane"
-	desc = "A prized cane. Embellished with a golden serpent, representing the Kingsfield university. The pointy end is quite sharp."
+	desc = "A prized cane. Embellished with a golden snake, representing the probing serpentine will of Erdl. The pointy end is quite sharp."
 	icon_state = "physician_cane"
 	force = DAMAGE_MACE - 3
 	force_wielded = DAMAGE_MACE - 1
@@ -613,7 +613,6 @@
 	icon_state = "cwarclub"
 	force = DAMAGE_CLUB - 5
 	force_wielded = DAMAGE_CLUB_WIELD
-	slowdown = 1
 	max_integrity = INTEGRITY_POOR
 	minstr = 10
 

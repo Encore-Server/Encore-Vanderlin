@@ -35,7 +35,7 @@
 		span_notice("[surgeon] begins to set the bones in [limb.owner]'s [parse_zone(limb.body_zone)]."),
 		span_notice("[surgeon] begins to set the bones in [limb.owner]'s [parse_zone(limb.body_zone)]."),
 	)
-	display_pain(limb.owner, "I feel a grinding sensation in my [parse_zone(limb.body_zone)] as the bones are set back in place.")
+	display_pain(limb.owner, "I feel a grinding sensation in my [parse_zone(limb.body_zone)] as the bones are set back in place.", pain_k_target=15)
 
 /datum/surgery_operation/limb/fix_bones/on_success(obj/item/bodypart/limb, mob/living/surgeon, obj/item/tool, list/operation_args)
 	display_results(
@@ -57,7 +57,6 @@
 		span_warning("[surgeon] fails to set the bone in [limb.owner]'s [parse_zone(limb.body_zone)]!"),
 		span_warning("[surgeon] fails to set the bone in [limb.owner]'s [parse_zone(limb.body_zone)]!"),
 	)
-	display_pain(limb.owner, "I feel a sharp pain in my [parse_zone(limb.body_zone)] as the bone slides back out of place!")
+	display_pain(limb.owner, "I feel a sharp pain in my [parse_zone(limb.body_zone)] as the bone slides back out of place!", pain_k_target=20, screamer = TRUE)
 
 	limb.receive_damage(25, flashes = TRUE)
-	limb.owner.emote("scream")

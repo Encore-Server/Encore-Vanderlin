@@ -251,7 +251,7 @@
 	name = "wall"
 	desc = ""
 	icon = 'icons/turf/walls.dmi'
-	icon_state = "corner"
+	icon_state = "slittedwooddark"
 
 /turf/closed/indestructible/roguewindow
 	name = "window"

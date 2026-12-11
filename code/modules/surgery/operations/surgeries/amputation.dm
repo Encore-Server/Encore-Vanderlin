@@ -54,7 +54,7 @@
 		span_notice("[surgeon] begins to sever [limb.owner]'s [parse_zone(limb.body_zone)]."),
 		span_notice("[surgeon] begins to sever [limb.owner]'s [parse_zone(limb.body_zone)] with [tool]."),
 	)
-	display_pain(limb.owner, "I feel a gruesome pain in my [parse_zone(limb.body_zone)]'s joint!")
+	display_pain(limb.owner, "I feel a gruesome pain in my [parse_zone(limb.body_zone)]'s joint!", pain_k_target=15, screamer=TRUE)
 
 /datum/surgery_operation/limb/amputate/on_success(obj/item/bodypart/limb, mob/living/surgeon, obj/item/tool, list/operation_args)
 	display_results(

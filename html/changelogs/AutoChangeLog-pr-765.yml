@@ -1,0 +1,4 @@
+author: "kyres1"
+delete-after: True
+changes:
+  - rscdel: "Removed the default combatmode music from simplemobs to save everyone's ears."

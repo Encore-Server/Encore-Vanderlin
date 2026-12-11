@@ -44,8 +44,8 @@
 	night_weather = list(/datum/particle_weather/snow_gentle = 25, /datum/particle_weather/snow_storm= 15)
 
 	temp_ranges = list(
-		DAWN = list(4, 8),      // Cool morning
-		DAY = list(8, 14),       // Warm day
-		DUSK = list(5, 11),      // Warm evening
-		NIGHT = list(2, 6),      // Cool night
+		DAWN = list(8, 16),      // Cool morning
+		DAY = list(14, 25),       // Warm day
+		DUSK = list(11, 21),      // Warm evening
+		NIGHT = list(6, 13),      // Cool night
 	)

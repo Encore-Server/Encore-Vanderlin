@@ -2,7 +2,8 @@
 /datum/language/common
 	name = "Common"
 	desc = "The common trade-tongue of the Goblet, spoken by nearly all."
-	icon_state = "psydon_new"
+	icon = 'icons/language_new.dmi'
+	icon_state = "common"
 	speech_verb = "says"
 	whisper_verb = "whispers"
 	exclaim_verb = "yells"

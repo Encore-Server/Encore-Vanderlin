@@ -1,0 +1,4 @@
+author: "kyres1"
+delete-after: True
+changes:
+  - qol: "Raised winter temps a little to prevent instant insanity from leaving indoors areas."

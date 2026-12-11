@@ -287,15 +287,17 @@
 	name = "flame helm"
 	desc = null
 	icon_state = "astratahelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 //............... Akan Helmet ............... //
 /obj/item/clothing/head/helmet/heavy/necked/akan
 	name = "air helm"
 	desc = null
 	icon_state = "nochelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
 	flags_inv = HIDEEARS
+	armor_class = AC_LIGHT
 
 /obj/item/clothing/head/helmet/heavy/necked/akan/Initialize(mapload)
 	. = ..()
@@ -306,14 +308,17 @@
 	name = "valdalan helmet"
 	desc = "A reinforced helmet shaped into the visage of a skull with a maille neck cover under the cloth. A symbol of authority for the battle servants of the grieving angel."
 	icon_state = "necrahelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 //............... Gani Helmet ............... //	This one seems a bit out of place
 /obj/item/clothing/head/helmet/heavy/necked/ganihelm
 	name = "earthen helmet"
 	desc = "A great helmet with twisted metalwork that imitates the twisting of bark, or the horns of a beast."
 	icon_state = "dendorhelm"
-	item_weight = 4.5 KILOGRAMS
+	prevent_crits = ALL_EXCEPT_BLUNT
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 //............... Pomette Helmet ............... //
 /obj/item/clothing/head/helmet/sallet/pomettic
@@ -321,7 +326,8 @@
 	desc = "A standard helmet forged in the style typical of Pomettic worshippers, a simple yet practical protective piece of equipment. Upon it lays several laurels of flowers and other colorful ornaments, followed by several symbols and standards of the user's chapter, accomplishments or even punishment"
 	icon_state = "eorahelm"
 	item_state = "eorahelm"
-	item_weight = 3.2 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 
 //............... Erdl Helmet ............... //
@@ -330,7 +336,8 @@
 	desc = "A great helmet made of coarse, tainted steel. It is modeled after a plagued carrion, a blessed abomination of Erdl."
 	icon_state = "pestrahelm"
 	item_state = "pestrahelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 //................ Goler Kanh Helmet ............. //
 /obj/item/clothing/head/helmet/heavy/necked/golerkanhhelm
@@ -338,14 +345,16 @@
 	desc = "A great helmet of sturdy dark steel. Its chiseled countenance reminds the viewer of Goler Kanh's stern gaze."
 	icon_state = "malumhelm"
 	item_state = "malumhelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 /obj/item/clothing/head/helmet/heavy/necked/mordsol
 	name = "mordsolian helmet"
 	desc = "Headwear commonly worn by Templars in service to Mordsol. It resembles a heavily-adorned visored sallet."
 	icon_state = "ravoxhelm"
 	item_state = "ravoxhelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 //................ Iliope Helmet ............. //
 /obj/item/clothing/head/helmet/heavy/necked/iliope
@@ -353,7 +362,8 @@
 	desc = "A great helmet forged from steel, and fashioned in the visage of a jester, jingling bells and all. Commonly worn by Templars in service to Iliope"
 	icon_state = "xylixhelm"
 	item_state = "xylixhelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 /obj/item/clothing/head/helmet/heavy/necked/iliope/Initialize()
 	. = ..()
@@ -365,7 +375,8 @@
 	desc = "A great helmet crafted from bronze. The visor is slitted and ridged, evoking the gills of a great sea-beast."
 	icon_state = "abyssorhelm"
 	item_state = "abyssorhelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 
 //................ Deep Abyssor Helmet ............. //
 /obj/item/clothing/head/helmet/heavy/necked/deepabyssor
@@ -373,7 +384,8 @@
 	desc = "A great helmet crafted from bronze. The visor is slitted and ridged, evoking the gills of a great sea-beast. May His name be remembered..."
 	icon_state = "deepabyssorhelm"
 	item_state = "deepabyssorhelm"
-	item_weight = 4.5 KILOGRAMS
+	item_weight = 3 KILOGRAMS
+	armor_class = AC_LIGHT
 	melting_material = /datum/material/bronze
 
 //............... Sinistar (Graggar) Helmet ............... //

@@ -1,0 +1,5 @@
+author: "furrycactus"
+delete-after: True
+changes:
+  - balance: "Reworked the basic Hand subclass, making it a little more combat capable."
+  - bugfix: "Made Brigandines properly recolourable now."

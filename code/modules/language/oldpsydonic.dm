@@ -1,7 +1,8 @@
 /datum/language/oldunsundered
 	name = "Old Unsundered"
 	desc = "The lost tongue of Angros' devout, forgotten now that he went ahead and caused trouble for everyone else."
-	icon_state = "psydon"
+	icon = 'icons/language_new.dmi'
+	icon_state = "old_unsundered"
 	spans = list(SPAN_ANGROS_OLD)
 	speech_verb = "states"
 	ask_verb = "questions"

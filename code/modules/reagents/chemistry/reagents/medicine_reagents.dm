@@ -503,7 +503,7 @@
 	color = "#9370DB"
 	taste_description = "numbing bitterness"
 	scent_description = "damp fungus"
-	metabolization_rate = REAGENTS_METABOLISM
+	metabolization_rate = REAGENTS_SLOW_METABOLISM
 
 /datum/reagent/medicine/nervebind_extract/on_mob_metabolize(mob/living/L)
 	. = ..()

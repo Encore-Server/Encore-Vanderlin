@@ -27,11 +27,6 @@
 /obj/machinery/light/fueled/torchholder/l,
 /turf/open/floor/tile/brick,
 /area/indoors/town/shop)
-"i" = (
-/obj/effect/decal/cleanable/dirt/dust,
-/obj/machinery/light/fueled/torchholder/r,
-/turf/open/floor/tile/brick,
-/area/indoors/town/shop)
 "j" = (
 /obj/structure/window/solid,
 /obj/structure/water_pipe,
@@ -89,15 +84,12 @@
 	},
 /turf/open/floor/ruinedwood/two,
 /area/indoors/town/shop)
-"u" = (
-/obj/structure/fluff/walldeco/sign/merchantsign,
-/turf/closed/wall/mineral/decowood,
-/area/indoors/town/shop)
 "v" = (
-/obj/effect/mapping_helpers/access/locker,
-/obj/structure/door/violet{
-	name = "Shop 3"
+/obj/structure/door/bolt{
+	name = "Shop";
+	dir = 1
 	},
+/obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/ruinedwood/turned/alt,
 /area/indoors/town/shop)
 "w" = (
@@ -116,19 +108,16 @@
 /turf/open/floor/twig,
 /area/indoors/town/shop)
 "A" = (
+/obj/structure/table/wood,
 /obj/machinery/light/fueled/torchholder/c,
-/obj/structure/chair/stool,
 /turf/open/floor/tile/brick,
 /area/indoors/town/shop)
 "B" = (
-/obj/structure/curtain/bounty/dir{
-	opacity = 1;
-	dir = 8
-	},
 /obj/structure/door/bolt{
-	name = "Shop 3";
+	name = "Shop";
 	dir = 8
 	},
+/obj/effect/mapping_helpers/access/locker,
 /turf/open/floor/ruinedwood/turned/alt,
 /area/indoors/town/shop)
 "C" = (
@@ -145,12 +134,9 @@
 /turf/open/floor/tile/brick,
 /area/indoors/town/shop)
 "F" = (
-/obj/structure/curtain/bounty/dir{
-	opacity = 1
-	},
 /obj/effect/mapping_helpers/access/locker,
 /obj/structure/door/bolt{
-	name = "Shop 3"
+	name = "Shop"
 	},
 /turf/open/floor/ruinedwood/turned/alt,
 /area/indoors/town/shop)
@@ -381,7 +367,7 @@ x
 "}
 (4,1,2) = {"
 V
-P
+A
 P
 K
 d
@@ -390,8 +376,8 @@ d
 O
 "}
 (5,1,2) = {"
-m
-A
+I
+N
 d
 d
 S
@@ -400,7 +386,7 @@ d
 O
 "}
 (6,1,2) = {"
-t
+F
 d
 d
 d
@@ -420,7 +406,7 @@ k
 O
 "}
 (8,1,2) = {"
-F
+I
 d
 d
 S
@@ -430,21 +416,21 @@ p
 O
 "}
 (9,1,2) = {"
-F
+I
 C
 P
 l
-i
+S
 S
 n
 x
 "}
 (10,1,2) = {"
 m
-u
+m
 X
 X
-X
+B
 B
 D
 x

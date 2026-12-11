@@ -779,6 +779,7 @@ GLOBAL_LIST_EMPTY(custom_fermentation_recipes)
 /obj/structure/fermentation_keg/whitewine/Initialize()
 	. = ..()
 	reagents.add_reagent(/datum/reagent/consumable/ethanol/whitewine,900)
+	update_appearance(UPDATE_OVERLAYS)
 
 /obj/structure/fermentation_keg/redwine
 	desc = "A barrel that contains a Sterkenstadten luxury. It was originally served as part of church communion, eventually becoming wildly enjoyed within Amberlands to the point of being oft paired with EVERY meal."
@@ -786,3 +787,4 @@ GLOBAL_LIST_EMPTY(custom_fermentation_recipes)
 /obj/structure/fermentation_keg/redwine/Initialize()
 	. = ..()
 	reagents.add_reagent(/datum/reagent/consumable/ethanol/redwine,900)
+	update_appearance(UPDATE_OVERLAYS)

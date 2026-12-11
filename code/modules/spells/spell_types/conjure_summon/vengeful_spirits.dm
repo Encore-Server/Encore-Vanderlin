@@ -23,8 +23,8 @@
 	spell_impact_intensity = SPELL_IMPACT_NONE
 	spell_requirements = SPELL_REQUIRES_NO_ANTIMAGIC | SPELL_REQUIRES_HUMAN | SPELL_REQUIRES_SAME_Z
 
-	max_summons = 3
-	summons_per_cast = 3
+	max_summons = 12
+	summons_per_cast = 6
 	summon_noun = "spirit"
 	recoil_energy_floor = 200
 	recoil_severity = CONJURE_RECOIL_LIGHT

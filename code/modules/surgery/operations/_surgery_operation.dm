@@ -640,7 +640,7 @@
 	)
 
 /// Display pain message to the target based on their traits and condition
-/datum/surgery_operation/proc/display_pain(mob/living/target, pain_message, mechanical_surgery = FALSE)
+/datum/surgery_operation/proc/display_pain(mob/living/target, pain_message, mechanical_surgery = FALSE, pain_k_target = 8, screamer = FALSE)
 	SHOULD_NOT_OVERRIDE(TRUE)
 	PROTECTED_PROC(TRUE)
 
@@ -650,13 +650,14 @@
 	if(target.stat >= UNCONSCIOUS || HAS_TRAIT(target, TRAIT_KNOCKEDOUT))
 		return
 
-	if(HAS_TRAIT(target, TRAIT_NOPAIN))
+	// for most surgeries, most wines can achieve a drunk level enough to dull them, harsher surgeries need ozium level or above to numb
+	if(HAS_TRAIT(target, TRAIT_NOPAIN) || target.get_chem_effect(CE_PAINKILLER) >= pain_k_target)
 		to_chat(target, span_notice("You feel a dull, numb sensation as your body is surgically operated on."))
 		return
 
 	to_chat(target, span_userdanger(pain_message))
 
-	if(prob(30) && !mechanical_surgery)
+	if((prob(30) || screamer) && !mechanical_surgery)
 		target.emote("scream")
 
 /// Plays a sound for the operation based on the tool used

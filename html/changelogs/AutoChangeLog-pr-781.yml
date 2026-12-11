@@ -1,0 +1,11 @@
+author: "kyres1"
+delete-after: True
+changes:
+  - bugfix: "Fixes divine link being kind of pointless by instead making it buff devotion significantly"
+  - bugfix: "Fixes item descs not saving outside of instancers, provided they're on the whitelist"
+  - bugfix: "Removes some random magic item spawners in the generic ruins"
+  - bugfix: "Fixed some improper observe text misleading people who press it"
+  - bugfix: "Fixed some lacking information about where the respawn button sends you"
+  - bugfix: "Fixed stained glass windows instead placing their turf alternatives"
+  - bugfix: "Fixed incorrect date in the lore primer"
+  - bugfix: "Added toys to the property whitelist"

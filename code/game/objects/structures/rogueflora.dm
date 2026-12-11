@@ -166,6 +166,14 @@
 	SET_BASE_PIXEL(-32, 0)
 	metalizer_result = /obj/machinery/anvil
 
+/obj/structure/flora/tree/blue//for christmas events mostly
+	name = "sparkling yalmsmas tree"
+	desc = "A blessed tree empowered by the flourishing of the Aspects. It embodies the love of Gani, and Her visage can sometimes be seen watching you through the mirror-like reflections on every leaf."
+	icon = 'icons/roguetown/misc/domotan/flora64x64.dmi'
+	icon_state = "blue1"
+	num_random_icons = 4
+	SET_BASE_PIXEL(-16, 0)
+
 /obj/structure/flora/tree/underworld
 	name = "screaming tree"
 	desc = "humen faces everywhere."
@@ -213,6 +221,17 @@
 	static_debris = list(/obj/item/ore/coal/charcoal = 1)
 	resistance_flags = FIRE_PROOF
 	stump_type = /obj/structure/flora/tree/stump/pine
+
+/obj/structure/flora/tree/pine/small
+	name = "small pine tree"
+	desc = ""
+	icon = 'icons/roguetown/misc/domotan/flora32x64.dmi'
+	icon_state = "tree"
+	pixel_w = 16
+	base_icon_state = "tree"
+	num_random_icons = 3
+	max_integrity = 100
+	static_debris = list(/obj/item/grown/log/tree/small_pine = 1)
 
 /*	.............  Treestump   ................ */	// Treestumps are now tables, so you can tablecraft with them and so on.
 /obj/structure/table/wood/treestump
@@ -471,43 +490,6 @@
 					/obj/item/reagent_containers/food/snacks/produce/westleach=2))
 	grass_replenish_loot()
 	pixel_x += rand(-3,3)
-
-// bush crossing
-/obj/structure/flora/grass/bush/Crossed(atom/movable/AM)
-	. = ..()
-	if(!isliving(AM))
-		return
-
-	var/mob/living/L = AM
-	L.Immobilize(1 SECONDS)
-
-	if(L.m_intent == MOVE_INTENT_RUN)
-		L.visible_message(span_warning("[L] crashes into \a [src]!"), span_danger("I run into \a [src]."))
-		log_combat(L, src, "ran into")
-	else if(L.currently_z_moving)
-		L.visible_message(span_warning("[L] falls onto \a [src]!"), span_danger("I fall onto \a [src]."))
-		log_combat(L, src, "ran into")
-	else
-		to_chat(L, span_warning("I get stuck in \a [src]."))
-
-	if(!ishuman(L))
-		return
-
-	var/mob/living/carbon/human/H = L
-	var/was_hard_collision = (H.m_intent == MOVE_INTENT_RUN || H.throwing || H.currently_z_moving || HAS_TRAIT(H, TRAIT_STUMBLE))
-	if(!was_hard_collision)
-		return
-	var/obj/item/bodypart/BP = pick(H.bodyparts)
-	BP.receive_damage(10)
-	to_chat(H, span_warning("A thorn [pick("slices","cuts","nicks")] my [BP.name]."))
-	if(HAS_TRAIT(src, TRAIT_PIERCEIMMUNE))
-		return
-	var/obj/item/natural/thorn/TH = new(src.loc)
-	BP.add_embedded_object(TH, silent = TRUE)
-	to_chat(H, span_danger("\A [TH] impales my [BP.name]."))
-	if(H.can_feel_pain())
-		H.emote("painscream")
-		L.Stun(3 SECONDS) //that fucking hurt
 
 /obj/structure/flora/grass/bush/wall
 	name = "great bush"

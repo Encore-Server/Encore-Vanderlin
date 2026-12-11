@@ -68,7 +68,7 @@
 		span_notice("[surgeon] begins to alter [limb.owner]'s appearance."),
 		span_notice("[surgeon] begins to make an incision in [limb.owner]'s face."),
 	)
-	display_pain(limb.owner, "I feel a slicing pain across your face!")
+	display_pain(limb.owner, "I feel a slicing pain across your face!", pain_k_target = 15)
 
 /datum/surgery_operation/limb/plastic_surgery/on_success(obj/item/bodypart/limb, mob/living/surgeon, tool, list/operation_args)
 	if(!istype(limb))
@@ -107,9 +107,8 @@
 		span_warning("[surgeon] screws up, disfiguring [limb.owner]'s appearance!"),
 		span_notice("[surgeon] finishes the operation on [limb.owner]'s face.")
 	)
-	display_pain(limb.owner, "My face feels horribly scarred and deformed!")
+	display_pain(limb.owner, "My face feels horribly scarred and deformed!", pain_k_target = 20, screamer = TRUE)
 
 	limb.add_wound(/datum/wound/facial/disfigurement)
-	limb.owner.emote("scream")
 
 #undef OPERATION_NEW_NAME

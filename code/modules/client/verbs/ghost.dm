@@ -15,14 +15,14 @@
 	down()
 
 /mob/verb/descend_to_underworld()
-	set name = "Journey to the Underworld"
+	set name = "Journey to the Forever War"
 	set category = "IC"
 
 	if(can_enter_underworld())
 		enter_underworld()
 
 /mob/dead/observer/verb/dead_to_underworld()
-	set name = "Journey to the Underworld"
+	set name = "Journey to the Forever War"
 	set category = "Spirit"
 
 	if(can_enter_underworld())
@@ -73,7 +73,7 @@
 			return FALSE
 
 		if((live_one.has_quirk(/datum/quirk/vice/hunted) || HAS_TRAIT(src, TRAIT_HELL_HUNTED)) && !MOBTIMER_FINISHED(src, MT_LASTDIED, 60 SECONDS))
-			to_chat(src, span_warning("the Archdevils' influence is currently preventing me from fleeing to the Underworld!"))
+			to_chat(src, span_warning("A horrific influence is currently preventing me from fleeing to the Underworld!"))
 			return FALSE
 
 	var/answer = tgui_alert(src, "Travel within the Forever War and wander towards your reincarnation?", "FOREVER WAR", DEFAULT_INPUT_CHOICES)
