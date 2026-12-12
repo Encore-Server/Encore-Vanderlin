@@ -1,0 +1,12142 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/christmas/foodcourt)
+"ab" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"ac" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/firebowl,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"ad" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"ae" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 17
+	},
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"af" = (
+/obj/structure/chair/stool/bar,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"ag" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"ah" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/cyan,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"ai" = (
+/obj/structure/carpet/cyan,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"aj" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/rooftop,
+/area/outdoors/woods/christmas)
+"ak" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"al" = (
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"am" = (
+/obj/structure/bars/grille,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"an" = (
+/obj/structure/fluff/railing/net,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"ao" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/sellsign{
+	layer = 5;
+	name = "SECOND PLACE LOSER"
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"ap" = (
+/obj/structure/fluff/traveltile{
+	aportalgoesto = "agewjbwebwegh";
+	aportalid = "bypass_ooc";
+	name = "From The Boat";
+	dir = 1;
+	icon_state = "event";
+	desc = null;
+	alpha = 5
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"aq" = (
+/obj/item/alch/earthdust,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/churchrough,
+/area/outdoors/woods/christmas)
+"ar" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 8
+	},
+/obj/structure/chair/bench{
+	dir = 4
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"as" = (
+/obj/structure/fluff/sellsign{
+	name = "YALMSMAS FAIRE - NO WEAPONS BEYOND THIS POINT!"
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"at" = (
+/obj/structure/fluff/railing/tall,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"au" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"av" = (
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"aw" = (
+/obj/structure/fluff/sellsign{
+	name = "YALMSMAS FAIRE - NO WEAPONS BEYOND THIS POINT!"
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"ax" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas)
+"ay" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"az" = (
+/obj/item/child_toy/ball,
+/turf/open/floor/ice/wet,
+/area/outdoors/woods/christmas)
+"aG" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 6
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"aJ" = (
+/obj/effect/decal/carpet/kover_darkred,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"aU" = (
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"aY" = (
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/turf/open/floor/rooftop,
+/area/outdoors/woods/christmas)
+"aZ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ba" = (
+/obj/structure/carpet/red,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"be" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"bg" = (
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/foodcourt)
+"bh" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/effect/decal/woodpath,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"bi" = (
+/turf/open/floor/ruinedwood/spiral,
+/area/outdoors/woods/christmas/racetrack)
+"bo" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"bx" = (
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/obj/structure/spider/stickyweb/solo,
+/turf/open/openspace,
+/area/indoors/town/christmas/fortune_teller)
+"bA" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"bD" = (
+/obj/effect/decal/cleanable/generic,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"bI" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/vegetable/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/vegetable/expensive,
+/obj/structure/closet/crate/chest/old_crate,
+/obj/structure/fluff/railing/border,
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"bJ" = (
+/turf/open/floor/rooftop,
+/area/outdoors/woods/christmas)
+"bK" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"bR" = (
+/obj/structure/bars/passage{
+	redstone_id = "dunk"
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"ca" = (
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/foodcourt)
+"cd" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 5
+	},
+/obj/item/plate,
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/structure/carpet/blue,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"ce" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"cf" = (
+/obj/structure/table/wood{
+	dir = 6;
+	icon_state = "largetable"
+	},
+/obj/item/clothing/head/flowercrown/salvia,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"cg" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/effect/decal/woodpath,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ch" = (
+/obj/item/rope,
+/obj/item/rope/chain,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"cj" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 10
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 17
+	},
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"ck" = (
+/obj/structure/table/stone_small,
+/obj/structure/fluff/psycross/gani{
+	pixel_y = 17
+	},
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"cn" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"cs" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/structure/fake_machine/musicbox{
+	anchored = 0;
+	density = 0
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"cw" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -23;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -16
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"cx" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"cz" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"cA" = (
+/obj/structure/fluff/traveltile{
+	aportalgoesto = "arrivals_out";
+	aportalid = "bypass_ooc";
+	name = "To Old Doma";
+	dir = 4;
+	desc = null
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"cB" = (
+/obj/effect/decal/cleanable/generic,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"cM" = (
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"cT" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"cV" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"de" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/effect/decal/woodpath,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"dh" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"di" = (
+/obj/effect/decal/carpet/kover_darkred,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"dk" = (
+/obj/structure/flora/ausbushes/sparsegrass,
+/turf/open/floor/hay,
+/area/outdoors/woods/christmas)
+"dl" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"dp" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"dq" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"ds" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"dy" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"dB" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"dF" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/rooftop,
+/area/outdoors/woods/christmas)
+"dG" = (
+/obj/structure/fluff/celebration/flags,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"dJ" = (
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"dM" = (
+/obj/item/clothing/face/spectacles/sglasses,
+/obj/item/clothing/face/goggles,
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/fortune_teller)
+"dV" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"dW" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"dZ" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"ea" = (
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/structure/well/fountain,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ee" = (
+/obj/structure/train/carriage/not_train/far_travel{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"ef" = (
+/obj/structure/waterwheel,
+/turf/open/water/river{
+	dir = 4
+	},
+/area/indoors/town/christmas/shooting_gallery)
+"ei" = (
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"es" = (
+/obj/structure/roller,
+/obj/structure/fluff/statue/tdummy{
+	anchored = 0;
+	name = "Joshie"
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"eu" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 4
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = -13
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"eB" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 4
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"eD" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"eG" = (
+/obj/structure/curtain/purplecurtainold,
+/obj/machinery/light/fueled/wallfire/candle/l,
+/obj/structure/carpet/navy,
+/obj/structure/fluff/statue/shisha,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"eK" = (
+/obj/structure/carpet/navy,
+/obj/item/pillow/medium/blue/regal,
+/obj/structure/fake_machine/scomm/r,
+/obj/item/dmusicbox,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"eN" = (
+/obj/structure/fluff/railing/net,
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"eP" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/stage)
+"eU" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"eV" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/closed/wall/mineral/tent/noc,
+/area/indoors/town/christmas/stage)
+"eY" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"eZ" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"fb" = (
+/obj/item/storage/gift/small/red,
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"fe" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"fj" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"fm" = (
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/rack/shelf/biggest,
+/obj/item/child_toy/soft_toy/kobold/amber,
+/obj/item/child_toy/soft_toy/kobold/ice,
+/obj/item/child_toy/soft_toy/kobold/moon,
+/obj/item/child_toy/soft_toy/kobold/sand,
+/obj/item/child_toy/soft_toy/kobold/stone,
+/obj/item/child_toy/soft_toy/kobold/sun,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"fv" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/chair/hotspring_bench/right,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"fw" = (
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/pillow/blue{
+	pixel_x = 7
+	},
+/obj/item/candle/floorcandle1,
+/obj/structure/carpet/navy,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"fA" = (
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"fD" = (
+/obj/structure/bed/wool/pillow/blue/regal,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"fG" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"fJ" = (
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"fL" = (
+/obj/structure/fluff/railing/net{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"fO" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"fQ" = (
+/obj/machinery/light/fueled/wallfire/candle/r,
+/obj/structure/curtain/greencurtainold,
+/obj/structure/closet/crate/chest/crate,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"fR" = (
+/obj/structure/fluff/railing/wood,
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"fT" = (
+/obj/structure/fluff/psycross/gani,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"fU" = (
+/obj/structure/fluff/celebration/canopy/flowers,
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas)
+"fY" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"gl" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/curtain/greencurtainold,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"go" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"gp" = (
+/turf/closed/wall/mineral/wood,
+/area/indoors/town/christmas/stage)
+"gs" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"gz" = (
+/obj/structure/stairs,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"gC" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/teas,
+/obj/structure/closet/crate/chest/old_crate,
+/obj/structure/fluff/railing/border{
+	dir = 4
+	},
+/obj/structure/fluff/railing/border{
+	dir = 1
+	},
+/obj/item/reagent_containers/food/snacks/butter,
+/obj/item/reagent_containers/food/snacks/butter,
+/obj/item/reagent_containers/food/snacks/butter,
+/obj/item/reagent_containers/food/snacks/fat,
+/obj/item/reagent_containers/food/snacks/fat,
+/obj/item/reagent_containers/food/snacks/fat,
+/obj/item/reagent_containers/food/snacks/tallow,
+/obj/item/reagent_containers/food/snacks/tallow,
+/obj/item/reagent_containers/food/snacks/tallow,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/grain/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/grain/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/grain/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/grain/expensive,
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"gE" = (
+/obj/item/grown/log/tree/stick,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"gG" = (
+/obj/structure/fluff/telescope,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"gN" = (
+/turf/open/floor/churchrough/pale,
+/area/outdoors/woods/christmas)
+"gR" = (
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"gS" = (
+/obj/item/grown/log/tree/stick,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"gU" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/mob/living/simple_animal/hostile/retaliate/honse/male/tame{
+	name = "Dawg Junior"
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/item/natural/saddle,
+/obj/item/clothing/barding,
+/obj/item/caparison,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"gV" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/mob/living/simple_animal/hostile/retaliate/honse/male/tame{
+	name = "Dennis"
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/item/natural/saddle,
+/obj/item/clothing/barding,
+/obj/item/caparison,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"gW" = (
+/obj/structure/fluff/dock_cleat,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"gX" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/structure/chair/bench/church/smallbench/stone,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"hd" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"ho" = (
+/obj/structure/table/wood/counter{
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"hv" = (
+/obj/machinery/light/fueled/hearth,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"hy" = (
+/obj/item/signal_horn/race,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"hA" = (
+/obj/item/tent_kit,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"hB" = (
+/obj/effect/decal/woodpath,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"hD" = (
+/obj/machinery/light/fueled/campfire/longlived{
+	density = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"hL" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/curtain/greencurtainold,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"hQ" = (
+/obj/structure/curtain/bluecurtain,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"hT" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"hV" = (
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"hW" = (
+/turf/closed/wall/mineral/wood,
+/area/indoors/town/christmas/shooting_gallery)
+"ij" = (
+/obj/item/storage/sack,
+/obj/item/storage/sack,
+/obj/item/storage/sack,
+/obj/item/storage/sack{
+	pixel_y = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"ik" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ir" = (
+/turf/closed/wall/mineral/tent/browndeco,
+/area/indoors/town/christmas/foodcourt)
+"iC" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 9
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"iD" = (
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"iE" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/navy,
+/obj/structure/bed/wool/pillow/orange/regal,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"iG" = (
+/obj/structure/chair/bench/ancientlog,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"iI" = (
+/obj/machinery/light/fueled/firebowl,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"iJ" = (
+/obj/structure/table/wood,
+/obj/structure/curtain/purplecurtain/dir{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"iK" = (
+/obj/effect/decal/woodpath,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"iL" = (
+/obj/structure/carpet/navy,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"iN" = (
+/obj/structure/vertical_gearbox{
+	dir = 8;
+	max_integrity = 99999
+	},
+/obj/structure/fluff/railing/tall/palisade,
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/open/floor/hay,
+/area/indoors/town/christmas/shooting_gallery)
+"iZ" = (
+/turf/closed/wall/mineral/tent/noc,
+/area/outdoors/woods/christmas)
+"ja" = (
+/turf/closed/wall/mineral/wood,
+/area/indoors/town/christmas/foodcourt)
+"jm" = (
+/obj/item/grown/log/tree/stick,
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"jp" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/stage)
+"jq" = (
+/obj/structure/fermentation_keg/random/water,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"jr" = (
+/obj/structure/roller{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/shooting_gallery)
+"jt" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"jw" = (
+/obj/structure/closet/crate/chest/shippingcrate,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"jy" = (
+/obj/structure/table/wood/cloth/blue,
+/obj/structure/fluff/railing/wood,
+/turf/open/floor/metal,
+/area/outdoors/woods/christmas/racetrack)
+"jC" = (
+/obj/item/clothing/neck/keffiyeh/colored/purple,
+/obj/item/clothing/pants/tights/colored/purple,
+/obj/item/clothing/shirt/undershirt/colored/purple,
+/obj/item/clothing/shirt/tunic/colored/purple,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"jD" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"jG" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"jK" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"jO" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"jR" = (
+/obj/structure/fluff/traveltile{
+	aportalid = "spawn_deadend_55";
+	name = "To Wey Whisperen";
+	aportalgoesto = "south_arrivals_out"
+	},
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"jT" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"kg" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"km" = (
+/obj/structure/fluff/railing/tall/retaining/stone,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ko" = (
+/obj/structure/vertical_gearbox{
+	dir = 1;
+	max_integrity = 99999
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"kq" = (
+/mob/living/carbon/human/species/goblin/sea{
+	name = "Wilbert"
+	},
+/turf/open/water/river{
+	dir = 4
+	},
+/area/outdoors/woods/christmas)
+"kr" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/celebration/flags,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"kv" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"kw" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"kx" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/carpet/purple,
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"kz" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"kA" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/child_toy/ball,
+/obj/item/child_toy/ball,
+/obj/item/child_toy/ball,
+/obj/item/child_toy/ball,
+/obj/item/child_toy/ball,
+/obj/item/child_toy/ball{
+	pixel_x = -13
+	},
+/obj/item/child_toy/ball{
+	pixel_x = 10
+	},
+/obj/structure/rack/shelf/biggest,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"kF" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"kN" = (
+/obj/effect/decal/shadow_floor,
+/obj/effect/decal/shadow_floor{
+	dir = 4
+	},
+/obj/item/storage/sack{
+	pixel_y = 8
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"kV" = (
+/obj/structure/curtain/purplecurtain/dir{
+	dir = 1
+	},
+/obj/structure/window,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"kX" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"le" = (
+/obj/effect/decal/shadow_floor{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"lg" = (
+/obj/structure/table/wood,
+/obj/item/cooking/pan,
+/obj/item/reagent_containers/glass/bucket/pot,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"lj" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/clothing/head/helmet/heavy/iliopehelm,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"ln" = (
+/obj/structure/flora/grass/bush_meagre/tundra,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"ls" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/millstone{
+	density = 0;
+	pixel_x = -11;
+	pixel_y = -6
+	},
+/obj/machinery/light/fueled/hearth,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"lu" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"ly" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"lC" = (
+/obj/effect/decal/shadow_floor,
+/obj/effect/decal/shadow_floor{
+	dir = 8
+	},
+/obj/item/storage/gift/small/teal,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"lD" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/fruit/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/fruit,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/fruit/exotic,
+/obj/structure/closet/crate/chest/old_crate,
+/obj/structure/fluff/railing/border,
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"lG" = (
+/mob/living/simple_animal/hostile/retaliate/honse/male/tame{
+	name = "Agnes"
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/item/natural/saddle,
+/obj/item/clothing/barding,
+/obj/item/caparison,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"lH" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/item/grown/log/tree/small,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"lI" = (
+/obj/structure/train/carriage/not_train/far_travel{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"lO" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"lR" = (
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"lW" = (
+/obj/structure/table/wood{
+	dir = 9;
+	icon_state = "largetable"
+	},
+/obj/item/clothing/head/flowercrown/manabloom,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"lZ" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining,
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"ma" = (
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"mc" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"md" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"mm" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 6
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"mq" = (
+/obj/structure/window/openclose{
+	dir = 8
+	},
+/obj/structure/curtain/greencurtain/dir{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"mt" = (
+/obj/structure/carpet/purple,
+/obj/structure/fake_machine/scomm,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"mw" = (
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/shooting_gallery)
+"mx" = (
+/obj/structure/table/wood/counter{
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"my" = (
+/obj/structure/table/wood/counter{
+	dir = 1
+	},
+/obj/item/gun/ballistic/powder/musket{
+	name = "festive target shooting rifle";
+	desc = "Wow! This thing is meant for shooting targets, hopefully."
+	},
+/obj/item/gun/ballistic/powder/musket{
+	name = "festive target shooting rifle";
+	desc = "Wow! This thing is meant for shooting targets, hopefully.";
+	pixel_x = -9
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"mA" = (
+/obj/effect/decal/woodpath,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"mB" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"mH" = (
+/obj/structure/stairs{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"mM" = (
+/obj/structure/fluff/railing/net{
+	dir = 5
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"mO" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"mQ" = (
+/obj/structure/table/wood,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"mT" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"mV" = (
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"mW" = (
+/obj/machinery/light/fueled/firebowl,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"na" = (
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"nb" = (
+/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"nd" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/table/wood/cloth/blue,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"ne" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"nq" = (
+/obj/structure/curtain/purplecurtainold,
+/obj/item/candle/scandle,
+/obj/machinery/light/fueled/wallfire/candle/r,
+/obj/structure/carpet/navy,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"nr" = (
+/obj/structure/stairs{
+	alpha = 155
+	},
+/obj/structure/bars/passage{
+	icon_state = "passage1";
+	density = 0;
+	redstone_id = "dunk"
+	},
+/turf/open/water/river,
+/area/outdoors/woods/christmas)
+"ns" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/structure/chair/bench/church/smallbench/stone,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"nt" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"nu" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/carpet/kover_purple,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"nx" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"nz" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"nD" = (
+/obj/structure/curtain/greencurtainold,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"nF" = (
+/obj/item/bedsheet/fabric,
+/obj/structure/bed/wool,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/fortune_teller)
+"nG" = (
+/obj/structure/fluff/railing/border,
+/turf/open/openspace,
+/area/indoors/town/christmas/stage)
+"nH" = (
+/obj/structure/fluff/railing/tall/palisade,
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"nO" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/rack/coat/iron,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"nP" = (
+/obj/structure/bars/grille,
+/turf/open/openspace,
+/area/indoors/town/christmas/fortune_teller)
+"nQ" = (
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"nT" = (
+/turf/closed/wall/mineral/tent/cyandeco,
+/area/indoors/town/christmas/fortune_teller)
+"nV" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"oc" = (
+/obj/structure/closet/crate/chest/neu_fancy{
+	name = "Gambling Chest";
+	anchored = 1
+	},
+/obj/effect/mapping_helpers/access/keyset/manor/general,
+/obj/effect/mapping_helpers/access/locker,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"oh" = (
+/obj/structure/rack/shelf/big,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"oj" = (
+/obj/structure/lootable_structure/fish_barrel,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ow" = (
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"oy" = (
+/obj/structure/fluff/railing/tall/retaining,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"oF" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"oH" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"oJ" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"oL" = (
+/obj/structure/roller{
+	dir = 8
+	},
+/obj/structure/fluff/statue/tdummy{
+	anchored = 0;
+	name = "Bugsbert Mugglemuffin"
+	},
+/turf/open/floor/hay,
+/area/indoors/town/christmas/shooting_gallery)
+"oM" = (
+/obj/structure/chair/bench{
+	pixel_y = 21
+	},
+/obj/item/clothing/neck/psycross/silver/divine/gani,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"oQ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"oS" = (
+/obj/structure/chair/hotspring_bench/right,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"oT" = (
+/obj/structure/fluff/railing/tall,
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"oU" = (
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"oV" = (
+/obj/effect/decal/shadow_floor{
+	dir = 4
+	},
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"oW" = (
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"pc" = (
+/obj/structure/fluff/traveltile{
+	aportalgoesto = "agewjbwebwegh";
+	aportalid = "bypass_ooc";
+	name = "From The Boat";
+	dir = 1;
+	icon_state = "event";
+	desc = null;
+	alpha = 5
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"pe" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/structure/closet/crate/chest/shippingcrate,
+/obj/machinery/light/fueled/torchholder/c,
+/obj/item/fishing/lure/buzzbait,
+/obj/item/fishing/lure/spinnerbait,
+/obj/item/fishing/lure/spinnerbait,
+/obj/item/fishing/lure/spinnerbait,
+/obj/item/fishing/lure/buzzbait,
+/obj/item/fishing/lure/buzzbait,
+/obj/item/fishing/line/no_line,
+/obj/item/fishing/line/no_line,
+/obj/item/fishing/line/sinker,
+/obj/item/fishing/line/sinker,
+/obj/item/fishing/line/cloaked,
+/obj/item/fishing/line/bouncy,
+/obj/item/fishing/line/bobber,
+/obj/item/fishing/line,
+/obj/item/fishing/hook/wooden,
+/obj/item/fishing/hook/wooden,
+/obj/item/fishing/hook/thorn,
+/obj/item/fishing/hook/iron,
+/obj/item/fishing/hook/iron,
+/obj/item/fishing/hook/iron,
+/obj/item/fishing/hook/deluxe,
+/obj/item/fishing/hook/deluxe,
+/obj/item/fishing/lure/dough,
+/obj/item/fishing/lure/deluxe,
+/obj/item/fishing/lure/grub,
+/obj/item/fishing/lure/meat,
+/obj/item/fishing/lure/minnow,
+/obj/item/fishing/lure/plug,
+/obj/item/fishingrod,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"pg" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/obj/structure/flora/grass/water,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 6
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"ph" = (
+/obj/structure/stairs{
+	dir = 8
+	},
+/obj/structure/fluff/railing/border,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"pj" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"pn" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"po" = (
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/head/crown/wooden,
+/obj/item/clothing/head/crown/wooden,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"ps" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/effect/decal/woodpath,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"pz" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/storage/gift/brown{
+	pixel_y = -10;
+	pixel_x = -15
+	},
+/obj/item/storage/gift/small{
+	pixel_x = -11;
+	pixel_y = 4
+	},
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"pB" = (
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/item/reagent_containers/food/snacks/cheese,
+/obj/structure/closet/crate/chest/neu,
+/obj/item/reagent_containers/powder/salt,
+/obj/item/reagent_containers/powder/salt,
+/obj/item/reagent_containers/powder/salt,
+/obj/item/reagent_containers/powder/herbs,
+/obj/item/reagent_containers/powder/herbs,
+/obj/item/reagent_containers/powder/herbs,
+/obj/item/reagent_containers/powder/herbs,
+/obj/item/reagent_containers/powder/herbs,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
+/obj/structure/fluff/railing/border{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"pF" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/clothes,
+/obj/structure/table/wood{
+	icon_state = "tablewood1"
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"pJ" = (
+/obj/structure/fake_machine/scomm,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"pO" = (
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"pR" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"pT" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/tent/bluedeco,
+/area/indoors/town/christmas/stage)
+"pU" = (
+/obj/item/toy/cards/deck,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"pW" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/structure/chair/bench/church/smallbench/stone,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"pY" = (
+/obj/structure/flora/tree/blue,
+/turf/open/floor/snow,
+/area/outdoors/woods/christmas)
+"qc" = (
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"qf" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/pillow/medium/blue/regal,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"qr" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 5
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = -13
+	},
+/obj/item/paper,
+/obj/item/paper,
+/obj/item/natural/feather,
+/obj/item/natural/feather,
+/obj/item/reagent_containers/glass/bottle,
+/obj/item/natural/cloth,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"qs" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"qt" = (
+/obj/structure/flora/grass/herb/euphorbia,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"qu" = (
+/obj/structure/door/weak/bolt{
+	dir = 4;
+	name = "Fortune Teller North"
+	},
+/obj/structure/curtain/greencurtain/dir{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"qx" = (
+/obj/structure/chair/stool/bar,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/christmas/foodcourt)
+"qG" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/metal_torch/west,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/structure/table/wood/cloth/blue,
+/obj/item/natural/feather,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"qH" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/closed/wall/mineral/wood,
+/area/indoors/town/christmas/stage)
+"qL" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/christmas/foodcourt)
+"qN" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"qW" = (
+/obj/structure/fluff/railing/tall{
+	dir = 1;
+	alpha = 85
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"qZ" = (
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/foodcourt)
+"rb" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"rc" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/metal/alt,
+/area/indoors/town/christmas/shooting_gallery)
+"rd" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"re" = (
+/obj/structure/table/wood/counter{
+	dir = 1
+	},
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask{
+	pixel_x = -13
+	},
+/obj/item/reagent_containers/glass/bottle/aflask{
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/bottle/aflask{
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/bottle/aflask{
+	pixel_x = 12
+	},
+/obj/item/reagent_containers/glass/bottle/aflask{
+	pixel_x = 12
+	},
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/obj/item/reagent_containers/glass/bottle/aflask,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"rm" = (
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/foodcourt)
+"rr" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/obj/structure/mannequin/male/female,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"ru" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/curtain/greencurtainold,
+/obj/effect/decal/carpet/kover_darkred{
+	dir = 4
+	},
+/obj/item/pillow/medium/blue/regal,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"rw" = (
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/shirt/fancyjacket,
+/obj/item/clothing/shirt/fancyjacket,
+/obj/item/clothing/shirt/fancyjacket,
+/obj/item/clothing/shirt/fancyjacket,
+/obj/item/clothing/pants/tights,
+/obj/item/clothing/pants/tights,
+/obj/item/clothing/pants/tights,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"rA" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"rI" = (
+/obj/item/pillow/medium/blue/regal,
+/obj/item/dmusicbox,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"rJ" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"rQ" = (
+/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"sb" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 6
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"sc" = (
+/obj/structure/fake_machine/hailerboard,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"sd" = (
+/obj/machinery/light/fueled/torchholder/c,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"sp" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/carpet/purple,
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"sr" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/chair/hotspring_bench/right,
+/obj/item/pillow/blue/regal,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"ss" = (
+/obj/item/storage/sack,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"sv" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"sy" = (
+/obj/structure/flora/grass/bush/tundra,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"sE" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"sF" = (
+/obj/structure/fluff/celebration/flags,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"sX" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/meat/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/meat/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/mushroom,
+/obj/structure/closet/crate/chest/old_crate,
+/obj/structure/fluff/railing/border,
+/obj/structure/fluff/railing/border{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"sY" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 4
+	},
+/obj/structure/chair/bench{
+	dir = 8
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"te" = (
+/obj/structure/vertical_gearbox{
+	dir = 1;
+	max_integrity = 99999
+	},
+/obj/structure/fluff/railing/tall/palisade,
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"tf" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/tree/blue,
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"th" = (
+/obj/structure/fake_machine/scomm{
+	pixel_y = 0
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/closed/wall/mineral/tent/bluedeco,
+/area/indoors/town/christmas/stage)
+"tj" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"tk" = (
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"to" = (
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"tp" = (
+/obj/structure/table/wood,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"tr" = (
+/obj/structure/curtain/browncurtain/dir{
+	dir = 4
+	},
+/obj/structure/window,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"tt" = (
+/obj/effect/decal/shadow_floor{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"tu" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 14
+	},
+/obj/structure/fermentation_keg/water,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"tC" = (
+/obj/machinery/light/fueled/wallfire/candle/r,
+/obj/item/reagent_containers/glass/bucket/wooden,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"tD" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"tF" = (
+/obj/structure/fluff/railing/tall/retaining,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"tL" = (
+/obj/structure/carpet/red,
+/obj/item/candle/floorcandle0,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/pillow/blue{
+	pixel_x = 7
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"tP" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/storage/gift/red{
+	pixel_y = -12;
+	pixel_x = 15
+	},
+/obj/item/storage/gift/small/brown,
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"tU" = (
+/obj/structure/fluff/sellsign{
+	name = "FIRST PLACE WINNER"
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/outdoors/woods/christmas/racetrack)
+"tV" = (
+/obj/machinery/light/fueled/wallfire/candle/l,
+/obj/item/pillow/medium/orange/regal,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"tW" = (
+/obj/item/storage/gift{
+	pixel_y = 9
+	},
+/obj/item/storage/gift/blue{
+	pixel_x = 17;
+	pixel_y = 3
+	},
+/obj/item/storage/gift/teal{
+	pixel_x = -6;
+	pixel_y = -4
+	},
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"tY" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/well,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"uf" = (
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"uh" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 10
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ul" = (
+/obj/effect/decal/cleanable/generic,
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"um" = (
+/turf/closed/wall/mineral/tent/browndeco,
+/area/indoors/town/christmas/shooting_gallery)
+"uo" = (
+/obj/structure/door/swing{
+	name = "Ball Court"
+	},
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"uu" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/obj/structure/mannequin/male,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"uw" = (
+/obj/structure/curtain/greencurtain/dir{
+	dir = 4
+	},
+/obj/structure/door/weak/bolt{
+	dir = 4;
+	name = "Fortune Teller South"
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"uy" = (
+/obj/structure/flora/tree/blue,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"uz" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"uK" = (
+/obj/structure/stairs{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"uM" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/closed/wall/mineral/tent/browndeco,
+/area/indoors/town/christmas/stage)
+"uU" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"uX" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"vd" = (
+/obj/structure/table/wood/treestump,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"ve" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"vf" = (
+/obj/machinery/light/fueled/firebowl,
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"vj" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"vk" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"vo" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"vs" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"vt" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"vG" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"vH" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/navy,
+/obj/structure/bed/wool/pillow/cyan/regal,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"vI" = (
+/turf/open/floor/snow,
+/area/outdoors/woods/christmas)
+"vM" = (
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"vN" = (
+/obj/structure/fluff/dock_cleat,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"vQ" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"vT" = (
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/stage)
+"vY" = (
+/obj/item/natural/elementalmote,
+/turf/open/floor/churchrough/green,
+/area/outdoors/woods/christmas)
+"wg" = (
+/obj/item/storage/sack,
+/obj/item/storage/sack,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"wi" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"wj" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/sellsign{
+	name = "DUNK TANK - LOOK UP!"
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"wk" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/structure/chair/stool/bar,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"wl" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/fluff/clutter/woodbucket_rosa/blue,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"wm" = (
+/obj/structure/chair/stool/bar,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"wn" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/shooting_gallery)
+"wq" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"wr" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/shooting_gallery)
+"wu" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"wA" = (
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/fortune_teller)
+"wD" = (
+/obj/machinery/light/fueled/wallfire/candle/l,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"wE" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas)
+"wF" = (
+/obj/structure/carpet/purple,
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"wG" = (
+/obj/structure/flora/grass/water,
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"wL" = (
+/obj/structure/fluff/railing/net{
+	dir = 10
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"wM" = (
+/obj/structure/fluff/celebration/flags,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/metal_torch/west,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"wS" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 5
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"wV" = (
+/obj/structure/closet/crate/chest/shippingcrate,
+/obj/effect/decal/border/plank,
+/obj/effect/decal/border/plank{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"wW" = (
+/obj/structure/lever{
+	pixel_y = -11;
+	name = "DUNK LEVER";
+	redstone_id = "dunk"
+	},
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"xe" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"xg" = (
+/obj/structure/fluff/railing/tall,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"xi" = (
+/obj/effect/decal/shadow_floor,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"xz" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/structure/flora/pillar,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"xA" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 17
+	},
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"xF" = (
+/obj/structure/fluff/statue/femalestatue/cleanlying,
+/turf/open/floor/churchrough/pale,
+/area/outdoors/woods/christmas)
+"xT" = (
+/obj/machinery/light/fueled/wallfire/candle/l,
+/obj/machinery/light/fueled/hearth,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"xU" = (
+/obj/item/grown/log/tree,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"xX" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"xY" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/machinery/light/fueled/torchholder/c,
+/obj/structure/dye_bin{
+	pixel_x = -19
+	},
+/obj/structure/dye_bin/luxury,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"xZ" = (
+/obj/structure/curtain/purplecurtain/dir{
+	dir = 8
+	},
+/obj/structure/window,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"yc" = (
+/obj/structure/curtain/greencurtain/dir{
+	dir = 1
+	},
+/obj/structure/door/weak/bolt{
+	dir = 1;
+	name = "Fortune Teller North"
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"yi" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"yk" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"yp" = (
+/obj/effect/decal/woodpath,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"yt" = (
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/tent/noc,
+/area/indoors/town/christmas/foodcourt)
+"yu" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"yv" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/reagent_containers/glass/bucket/wooden,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"yz" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/vegetable,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/vegetable,
+/obj/structure/closet/crate/chest/old_crate,
+/obj/structure/fluff/railing/border,
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"yC" = (
+/obj/structure/fluff/railing/tall,
+/obj/item/grown/log/tree/stick,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"yE" = (
+/obj/item/reagent_containers/glass/bucket/pot/copper,
+/obj/item/reagent_containers/glass/bucket/pot/copper{
+	pixel_x = -6
+	},
+/obj/structure/rack/shelf/biggest,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
+/obj/item/flashlight/flare/torch/metal,
+/obj/item/flashlight/flare/torch/metal,
+/obj/item/needle,
+/obj/item/clothing/shoes/shortboots,
+/obj/item/plate,
+/obj/item/pylon_linker,
+/obj/item/broom,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"yF" = (
+/obj/structure/carpet/blue,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"yG" = (
+/turf/open/floor/hay,
+/area/outdoors/woods/christmas)
+"yJ" = (
+/obj/structure/curtain/purplecurtainold,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"yM" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"yP" = (
+/obj/machinery/light/fueled/firebowl,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"yT" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/face/jestermask,
+/obj/item/clothing/face/jestermask/weathered,
+/obj/item/clothing/neck/psycross/silver/divine/iliope,
+/obj/item/clothing/neck/psycross/silver/divine/iliope,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"yX" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"yZ" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/chair/hotspring_bench/left,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"ze" = (
+/obj/structure/fluff/celebration/flags,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"zi" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/cloak/poncho/fancycoat,
+/obj/item/clothing/cloak/poncho/fancycoat,
+/obj/item/clothing/cloak/poncho/fancycoat,
+/obj/item/clothing/cloak/poncho/fancycoat,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"zj" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 9
+	},
+/obj/item/plate,
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 17
+	},
+/obj/structure/carpet/blue,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"zk" = (
+/obj/structure/stairs,
+/obj/structure/door/swing{
+	name = "Track Entry"
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"zn" = (
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/table/wood,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"zp" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"zs" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"zE" = (
+/obj/structure/table/wood{
+	icon_state = "largetable";
+	dir = 10
+	},
+/obj/item/clothing/head/flowercrown/rosa,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"zG" = (
+/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"zK" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 4
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = -13
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"zN" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"zO" = (
+/obj/structure/fluid_drain,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"zP" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/effect/decal/woodpath,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"zQ" = (
+/obj/structure/spider/stickyweb/solo,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"zS" = (
+/obj/structure/dye_bin/shirleigh{
+	pixel_x = -6
+	},
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"zZ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/green,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"Aa" = (
+/obj/item/grown/log/tree/stick,
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Ad" = (
+/obj/machinery/light/fueled/torchholder/c,
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"Af" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Aj" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 6
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Am" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Aq" = (
+/obj/structure/table/wood{
+	dir = 5;
+	icon_state = "largetable"
+	},
+/obj/item/clothing/head/flowercrown/calendula,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"As" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/table/wood/cloth/blue,
+/obj/structure/fermentation_keg/water{
+	pixel_x = -9
+	},
+/obj/structure/fermentation_keg/hagwoodbitter{
+	pixel_x = 7
+	},
+/obj/structure/fluff/railing/border{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"At" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"Aw" = (
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"Ax" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/clothing/cloak/templar/iliope,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Ay" = (
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"AF" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"AO" = (
+/obj/structure/flora/tree/dead_bush,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"AQ" = (
+/obj/structure/chair/hotspring_bench/left,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"AS" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"AY" = (
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas)
+"Ba" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Bb" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fake_machine/scomm/l,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Bc" = (
+/obj/structure/fake_machine/scomm/l,
+/obj/structure/chair/wood/alt/chair_noble/purple,
+/turf/open/floor/metal,
+/area/outdoors/woods/christmas/racetrack)
+"Bd" = (
+/obj/structure/chair/bench/ancientlog,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Bf" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -16
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/structure/flora/pillar,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Bj" = (
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"Bl" = (
+/obj/structure/fake_machine/scomm/r,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Bn" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 4
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = -13
+	},
+/obj/structure/fermentation_keg/water,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Bp" = (
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/stage)
+"Bq" = (
+/obj/structure/fermentation_keg/random/water,
+/obj/machinery/light/fueled/wallfire/candle/l,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"Br" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"BB" = (
+/obj/structure/bed/wool/pillow/purple/regal,
+/obj/structure/carpet/navy,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"BM" = (
+/obj/structure/table/wood,
+/obj/structure/fluff/celebration/canopy,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"BO" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/spawner/guaranteed_map_spawner/listed/cutlery/middlehigh,
+/obj/effect/spawner/guaranteed_map_spawner/listed/cutlery/middlehigh,
+/obj/structure/rack/shelf/biggest,
+/obj/item/natural/bundle/stick{
+	amount = 10
+	},
+/obj/item/natural/bundle/stick{
+	amount = 10
+	},
+/obj/item/natural/bundle/stick{
+	amount = 10
+	},
+/obj/item/natural/bundle/stick{
+	amount = 10
+	},
+/obj/item/kitchen/rollingpin,
+/obj/item/kitchen/rollingpin,
+/obj/item/reagent_containers/glass/bowl,
+/obj/item/reagent_containers/glass/bowl,
+/obj/item/weapon/knife/cleaver,
+/obj/item/weapon/knife/cleaver,
+/obj/item/broom,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"BP" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"BQ" = (
+/obj/machinery/light/fueled/torchholder/c,
+/obj/structure/fluff/sellsign{
+	name = "YALMSMAS FAIRE - NO WEAPONS BEYOND THIS POINT!"
+	},
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"BU" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"BX" = (
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"Cb" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Cd" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/shirt/undershirt/fancy,
+/obj/item/clothing/shirt/undershirt/fancy,
+/obj/item/clothing/shirt/undershirt/fancy,
+/obj/item/clothing/shirt/undershirt/fancy,
+/obj/item/clothing/shirt/undershirt/fancy,
+/obj/item/clothing/shirt/undershirt/fancy,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Ch" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ci" = (
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/meat/expensive,
+/obj/effect/spawner/guaranteed_map_spawner/listed/food/meat/expensive,
+/obj/structure/closet/crate/chest/old_crate,
+/obj/structure/fluff/railing/border,
+/turf/open/floor/wood,
+/area/indoors/town/keep/kitchen/cellar)
+"Ck" = (
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Cn" = (
+/obj/item/alch/earthdust,
+/turf/open/floor/churchrough,
+/area/outdoors/woods/christmas)
+"Cr" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Cz" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 1
+	},
+/obj/structure/chair/bench/church/smallbench/stone,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"CC" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/sellsign{
+	name = "DUNK TANK - LOOK UP!"
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"CG" = (
+/obj/structure/fluff/celebration/canopy/flowers,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"CJ" = (
+/obj/machinery/light/fueled/torchholder/c,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/sellsign{
+	name = "FORTUNE TELLER NORTH";
+	pixel_y = 12
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"CK" = (
+/obj/structure/fluid_drain,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"CL" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"CN" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"CO" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 14
+	},
+/obj/item/reagent_containers/glass/bottle,
+/obj/item/natural/cloth,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"CP" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"CR" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"CV" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/alch/earthdust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"CX" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 4
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = -13
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"CY" = (
+/obj/structure/curtain/purplecurtainold,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/tile/diamond/purple,
+/area/indoors/town/christmas/fortune_teller)
+"CZ" = (
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/fortune_teller)
+"Di" = (
+/obj/structure/fluff/celebration/flags,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Dj" = (
+/obj/structure/chair/stool/bar,
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"Dk" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Dn" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Ds" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Dt" = (
+/obj/structure/fake_machine/scomm/l,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"DD" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"DG" = (
+/obj/structure/fluff/railing/net{
+	dir = 4
+	},
+/obj/structure/fluff/railing/net{
+	dir = 1
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"DH" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"DK" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"DL" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"DV" = (
+/obj/structure/chair/stool/bar,
+/obj/structure/carpet/blue,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"DW" = (
+/obj/structure/fluff/railing/net{
+	dir = 4
+	},
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/obj/structure/fluff/railing/net,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"Ee" = (
+/obj/structure/table/wood,
+/obj/structure/curtain/browncurtain/dir{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"Eg" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"Ek" = (
+/obj/structure/flora/tree/pine/small,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"El" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/turf/closed/wall/mineral/tent/browndeco,
+/area/indoors/town/christmas/stage)
+"En" = (
+/obj/structure/chair/hotspring_bench,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Er" = (
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Ev" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ew" = (
+/obj/structure/fluff/railing/net,
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"Ex" = (
+/obj/structure/fluff/sellsign{
+	name = "FORTUNE TELLER SOUTH"
+	},
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas)
+"EF" = (
+/obj/structure/fluff/celebration/flags,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"EG" = (
+/obj/effect/decal/shadow_floor{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"EI" = (
+/obj/structure/chair/stool/bar,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"EJ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"EL" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"EM" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/obj/structure/chair/hotspring_bench/right,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"EO" = (
+/obj/structure/bars/grille,
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"EV" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"EW" = (
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"EY" = (
+/obj/structure/fluff/psycross/hugecrystal/unsafe{
+	pixel_y = 5
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = -23;
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Fc" = (
+/obj/machinery/light/fueled/campfire/longlived{
+	density = 1
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Ff" = (
+/obj/structure/stairs,
+/obj/structure/fluff/railing/net{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"Fh" = (
+/obj/structure/bed/wool/pillow/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Fl" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"Fo" = (
+/obj/structure/table/wood,
+/obj/structure/fluff/celebration/canopy,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ft" = (
+/turf/closed/wall/mineral/tent/browndeco,
+/area/outdoors/woods/christmas)
+"Fz" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/obj/structure/fluff/walldeco/wantedposter,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"FC" = (
+/turf/open/water/river{
+	dir = 1
+	},
+/area/outdoors/woods/christmas)
+"FE" = (
+/obj/structure/flora/tree/pine/small,
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"FP" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"FT" = (
+/obj/structure/fluff/railing/tall/retaining/stone{
+	dir = 8
+	},
+/obj/structure/chair/bench{
+	dir = 4
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Gd" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"Ge" = (
+/obj/effect/decal/carpet/kover_purple,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"Gt" = (
+/obj/structure/rack/shelf/big,
+/obj/item/flint,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/reagent_containers/glass/carafe/teapot/tea,
+/obj/item/mana_battery/mana_crystal/standard,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/mana_battery/mana_crystal/cut,
+/obj/item/mana_battery/mana_crystal/cut,
+/obj/item/mana_battery/mana_crystal/standard,
+/obj/item/mana_battery/mana_crystal/standard,
+/obj/item/arcyne_spellobject/wand,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/natural/feather,
+/obj/item/child_toy/stick_doll,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"GB" = (
+/obj/structure/spider/stickyweb/solo,
+/turf/open/openspace,
+/area/indoors/town/christmas/fortune_teller)
+"GC" = (
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"GG" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/rope,
+/obj/item/rope/chain,
+/obj/item/rope/net,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"GI" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"GO" = (
+/obj/structure/roller{
+	dir = 8
+	},
+/turf/open/floor/hay,
+/area/indoors/town/christmas/shooting_gallery)
+"GQ" = (
+/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"GW" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/closed/wall/mineral/tent/bluedeco,
+/area/indoors/town/christmas/stage)
+"GX" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"Hb" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/hearth,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"Hc" = (
+/obj/structure/well/fountain/sink,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Hd" = (
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Hf" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"Hg" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"Hh" = (
+/obj/structure/roller{
+	dir = 4
+	},
+/obj/structure/fluff/statue/tdummy{
+	anchored = 0;
+	name = "Khivai"
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"Hk" = (
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"Ho" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -16
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Hp" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"Hr" = (
+/obj/structure/roller{
+	dir = 8
+	},
+/obj/structure/fluff/statue/tdummy{
+	anchored = 0;
+	name = "Herbs"
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"Hv" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"HB" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"HE" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"HF" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"HL" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"HN" = (
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"HQ" = (
+/obj/effect/decal/cleanable/dirt/cobweb,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"HU" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas)
+"HW" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"HX" = (
+/obj/structure/fluff/celebration/canopy/flowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"HZ" = (
+/obj/structure/well,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ic" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/obj/machinery/light/fueled/torchholder/l,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Id" = (
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Ij" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"Im" = (
+/obj/structure/stairs{
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ip" = (
+/obj/structure/flora/tree/pine,
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Iq" = (
+/obj/structure/rack/shelf/big,
+/obj/item/candle/gcandelabra,
+/obj/item/reagent_containers/glass/carafe/silver,
+/obj/item/reagent_containers/glass/cup/teacup,
+/obj/item/reagent_containers/glass/cup/teacup,
+/obj/item/reagent_containers/glass/cup/teacup,
+/obj/machinery/light/fueled/wallfire/candle/incense,
+/obj/item/carvedgem/jade/cutgem,
+/obj/item/carvedgem/onyxa,
+/obj/item/carvedgem/rose,
+/obj/item/carvedgem/opal/cutgem,
+/obj/item/carvedgem/shell/cutgem,
+/obj/item/carvedgem/turq/cutgem,
+/obj/item/alch/airdust,
+/obj/item/reagent_containers/powder/spice,
+/obj/item/reagent_containers/powder/spice,
+/obj/item/reagent_containers/powder/spice,
+/obj/item/clothing/face/cigarette/pipe,
+/obj/item/clothing/face/cigarette/pipe,
+/obj/item/chalk,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/natural/feather,
+/obj/item/child_toy/stick_doll,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Is" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"Iv" = (
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"IA" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 17
+	},
+/obj/structure/carpet/blue,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"IG" = (
+/obj/structure/stairs,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"II" = (
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"IJ" = (
+/obj/structure/fluff/walldeco/bath/wallrope,
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/fortune_teller)
+"IL" = (
+/obj/structure/flora/grass/bush/wall/tundra,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"IM" = (
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"IU" = (
+/turf/closed/wall/mineral/tent/noc,
+/area/indoors/town/christmas/shooting_gallery)
+"IZ" = (
+/obj/structure/chair/stool/bar,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"Jh" = (
+/turf/closed/wall/mineral/tent/bluedeco,
+/area/indoors/town/christmas/stage)
+"Jj" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/structure/chair/stool/bar,
+/obj/item/fishingrod,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Jm" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/child_toy/stick_doll,
+/obj/item/child_toy/stick_doll,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Jo" = (
+/obj/item/candle/floorcandle0,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/pillow/medium/purple/regal,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Jr" = (
+/obj/structure/fluff/clutter/woodbucket_rosa/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Jv" = (
+/obj/structure/door/weak/bolt{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"JI" = (
+/obj/structure/curtain/purplecurtain/dir,
+/obj/structure/window,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"JJ" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"JK" = (
+/obj/structure/bars/grille,
+/obj/structure/spider/stickyweb/solo,
+/turf/open/openspace,
+/area/indoors/town/christmas/fortune_teller)
+"JM" = (
+/obj/structure/fluff/railing/tall,
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"JQ" = (
+/obj/structure/fluff/celebration/canopy/flowers,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"JR" = (
+/obj/effect/decal/cleanable/generic,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"JT" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"Kb" = (
+/turf/closed/wall/mineral/tent/browndeco,
+/area/indoors/town/christmas/fortune_teller)
+"Kc" = (
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/structure/chair/bench/church/smallbench,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Kg" = (
+/obj/structure/roller{
+	dir = 4
+	},
+/obj/structure/fluff/statue/tdummy{
+	anchored = 0;
+	name = "Mofo Nineteen Ninety Five"
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/shooting_gallery)
+"Kj" = (
+/obj/structure/flora/tree/pine/small,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Kn" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/pillow/blue{
+	pixel_x = -18;
+	pixel_y = 10
+	},
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Kp" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/closet/crate/chest/neu_fancy{
+	name = "Critique Chest"
+	},
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"Kq" = (
+/obj/structure/flora/tree/pine/small,
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Kr" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/table/wood,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"Kx" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Kz" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"KD" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/closet/crate/chest/neu_fancy{
+	name = "Critique Chest"
+	},
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/obj/item/reagent_containers/food/snacks/produce/fruit/tamto,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"KF" = (
+/obj/effect/decal/shadow_floor{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"KI" = (
+/obj/structure/fluff/celebration/canopy,
+/obj/structure/table/wood,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"KK" = (
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"KO" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/mob/living/simple_animal/hostile/retaliate/honse/male/tame{
+	name = "Bull"
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/item/natural/saddle,
+/obj/item/clothing/barding,
+/obj/item/caparison,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"KR" = (
+/obj/structure/stairs,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"KS" = (
+/obj/structure/fluff/railing/tall/retaining,
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"KT" = (
+/obj/structure/ladder,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"KU" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"KV" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 6
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"Lc" = (
+/obj/structure/flora/grass/bush/wall/tundra,
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Ld" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Lk" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ll" = (
+/obj/item/natural/bundle/cloth/roll{
+	amount = 4
+	},
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"Ly" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"Lz" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/fluff/clutter/woodbucket_rosa/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"LD" = (
+/obj/item/grown/log/tree/stick,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"LM" = (
+/obj/structure/door/weak/bolt{
+	name = "Food Kitchen"
+	},
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"LR" = (
+/obj/structure/chair/stool/bar,
+/obj/item/flashlight/flare/torch/lantern{
+	pixel_x = 19
+	},
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"LU" = (
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"LV" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"LX" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"LZ" = (
+/obj/structure/flora/tree/blue,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"Mk" = (
+/obj/structure/roller{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"Ml" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/mob/living/simple_animal/hostile/retaliate/honse/male/tame{
+	name = "Angela"
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/item/natural/saddle,
+/obj/item/clothing/barding,
+/obj/item/caparison,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"Mm" = (
+/obj/effect/decal/cleanable/generic,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Mp" = (
+/turf/closed/wall/mineral/tent/noc,
+/area/indoors/town/christmas/fortune_teller)
+"Ms" = (
+/obj/structure/well,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Mt" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"Mu" = (
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"Mv" = (
+/obj/structure/fluff/railing/tall,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Mw" = (
+/obj/structure/fluff/railing/wood{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/indoors/town/christmas/fortune_teller)
+"MB" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/obj/structure/flora/tree/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"MC" = (
+/obj/structure/carpet/blue,
+/obj/structure/chair/hotspring_bench/right,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"MD" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/tree/blue,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"ME" = (
+/obj/structure/chair/bench/ancientlog,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"MH" = (
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/foodcourt)
+"MQ" = (
+/obj/structure/fluff/railing/net{
+	dir = 1
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"MT" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/structure/fluff/statue/crystal,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ni" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Nk" = (
+/obj/structure/table/wood/treestump,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"Nq" = (
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Ny" = (
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"NC" = (
+/obj/structure/stairs,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"NF" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/turf/open/water/ocean,
+/area/outdoors/woods/christmas)
+"NK" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -16
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"NL" = (
+/obj/effect/decal/cleanable/generic,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"NN" = (
+/obj/structure/fluff/railing/tall,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"NQ" = (
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"NS" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/well/fountain/sink,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"NT" = (
+/obj/effect/decal/shadow_floor{
+	dir = 8
+	},
+/obj/effect/decal/shadow_floor{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"NV" = (
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/obj/effect/decal/border/rock{
+	pixel_y = -23;
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"NW" = (
+/obj/structure/fluff/telescope,
+/obj/structure/carpet,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"NZ" = (
+/obj/item/fishingrod,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Of" = (
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Oq" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Or" = (
+/obj/item/child_toy/soft_toy/bear,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Ot" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/rope/chain,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Ou" = (
+/obj/effect/decal/woodpath,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Ow" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Oz" = (
+/obj/structure/fluff/clutter/woodbucket_rosa/blue,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"OI" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/obj/structure/mannequin,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"OP" = (
+/obj/structure/chair/bench/church/smallbench/stone,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"OV" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"OW" = (
+/obj/item/grown/log/tree/small,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Pc" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Pj" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/tree/blue,
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Pl" = (
+/turf/closed/wall/mineral/tent/noc,
+/area/indoors/town/christmas/stage)
+"Pp" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"Ps" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas)
+"Py" = (
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Pz" = (
+/obj/structure/chair/hotspring_bench,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"PB" = (
+/obj/structure/flora/tree/pine,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"PE" = (
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/shooting_gallery)
+"PG" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"PJ" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/machinery/light/fueled/torchholder/c,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"PO" = (
+/obj/structure/fake_machine/stockpile,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"PR" = (
+/obj/structure/window,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"PW" = (
+/obj/structure/curtain/purplecurtain/dir{
+	dir = 4
+	},
+/obj/structure/window,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"PX" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"Qa" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"Qd" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 9
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 14
+	},
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/obj/item/paper/gift_tag,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Qe" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/obj/structure/fluff/sellsign{
+	layer = 5;
+	name = "THIRD PLACE GIANT LOSER"
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"Qi" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/wood,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"Qk" = (
+/obj/structure/vertical_gearbox{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall/palisade,
+/obj/machinery/light/fueled/torchholder/r,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"Qo" = (
+/obj/structure/rack/shelf/big,
+/obj/item/flint,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/candle/yellow,
+/obj/item/reagent_containers/glass/carafe/teapot/tea,
+/obj/item/mana_battery/mana_crystal/standard,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/mana_battery/mana_crystal/small,
+/obj/item/mana_battery/mana_crystal/cut,
+/obj/item/mana_battery/mana_crystal/cut,
+/obj/item/mana_battery/mana_crystal/standard,
+/obj/item/mana_battery/mana_crystal/standard,
+/obj/item/arcyne_spellobject/wand,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Qp" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Qv" = (
+/obj/structure/rack/shelf/biggest,
+/obj/item/orphan_toy/bard,
+/obj/item/orphan_toy/bard,
+/obj/item/orphan_toy/dragon,
+/obj/item/orphan_toy/dragon,
+/obj/item/orphan_toy/goblin,
+/obj/item/orphan_toy/goblin,
+/obj/item/orphan_toy/knight,
+/obj/item/orphan_toy/knight,
+/obj/item/orphan_toy/saiga,
+/obj/item/orphan_toy/saiga,
+/obj/item/orphan_toy/skeleton,
+/obj/item/orphan_toy/skeleton,
+/obj/item/orphan_toy/wizard,
+/obj/item/orphan_toy/wizard,
+/obj/item/orphan_toy/wolf,
+/obj/item/orphan_toy/wolf,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Qy" = (
+/obj/structure/flora/tree/pine/small,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"QD" = (
+/obj/item/storage/gift/brown{
+	pixel_y = 11;
+	pixel_x = -6
+	},
+/obj/item/storage/gift/small/teal,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"QE" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/closet/crate/crafted_closet/lord{
+	name = "awesome trophy for winners closet";
+	desc = "Looks locked to the lord's access key.";
+	anchored = 1
+	},
+/obj/item/clothing/head/crown/wooden{
+	name = "the crown of winners"
+	},
+/obj/item/clothing/ring/gold/rontz,
+/obj/item/ingot/gold,
+/obj/effect/mapping_helpers/access/keyset/manor/general,
+/obj/effect/mapping_helpers/access/locker,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"QF" = (
+/obj/structure/fluff/celebration/flags,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"QJ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/torchholder/metal_torch/east,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"QL" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"QM" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 10
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 14
+	},
+/obj/structure/fermentation_keg/water,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"QP" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/closed/wall/mineral/wood,
+/area/indoors/town/christmas/foodcourt)
+"QS" = (
+/obj/structure/roller,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/shooting_gallery)
+"QZ" = (
+/obj/item/pillow/cyan/regal,
+/obj/item/candle/scandle,
+/obj/structure/fake_machine/scomm/r,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Rd" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Re" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 9
+	},
+/turf/open/floor/ruinedwood,
+/area/outdoors/woods/christmas/racetrack)
+"Rf" = (
+/obj/effect/decal/carpet/kover_purple,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/christmas/foodcourt)
+"Rg" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Rj" = (
+/turf/closed/wall/mineral/tent/browndeco,
+/area/indoors/town/christmas/stage)
+"Rp" = (
+/obj/item/dmusicbox,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Rq" = (
+/obj/machinery/light/fueled/torchholder/l,
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/head/fancyhat,
+/obj/item/clothing/head/fancyhat,
+/obj/item/clothing/head/fancyhat,
+/obj/item/clothing/head/fancyhat,
+/obj/item/clothing/head/fancyhat,
+/obj/item/clothing/head/fancyhat,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Rt" = (
+/obj/effect/decal/shadow_floor{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+"RC" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"RE" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/wood/cloth/blue,
+/obj/structure/carpet/navy,
+/obj/item/scrying,
+/obj/item/carvedgem/amber/beaver,
+/obj/item/clothing/face/spectacles/monocle,
+/obj/item/clothing/face/spectacles/sglasses,
+/obj/item/clothing/face/goggles,
+/obj/item/toy/cards/deck,
+/obj/item/toy/cards/deck/syndicate,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"RF" = (
+/obj/structure/flora/grass/bush_meagre/tundra,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"RI" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"RO" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/tree/blue,
+/turf/open/floor/snow/rough,
+/area/outdoors/woods/christmas)
+"RQ" = (
+/obj/structure/fluff/sellsign{
+	name = "YALMSMAS FAIRE - NO WEAPONS BEYOND THIS POINT!"
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"RY" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas/racetrack)
+"Sd" = (
+/obj/structure/fluff/railing/tall/palisade,
+/obj/machinery/light/fueled/torchholder/r,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/darker,
+/area/indoors/town/christmas/shooting_gallery)
+"Sf" = (
+/turf/open/floor/churchrough/green,
+/area/outdoors/woods/christmas)
+"Ss" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/effect/decal/border/rock{
+	dir = 8;
+	pixel_x = 15
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"St" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/pillow/medium/red/regal,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Su" = (
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/foodcourt)
+"Sv" = (
+/obj/structure/fluff/celebration/canopy/flowers,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"SC" = (
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"SG" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"SI" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/dmusicbox,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"SL" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"SO" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 6
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = -13
+	},
+/obj/structure/fake_machine/musicbox,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"SU" = (
+/obj/item/flashlight/flare/torch/lantern/bronzelamptern,
+/obj/item/scrying,
+/obj/structure/carpet/red,
+/obj/item/carvedgem/amber/duck,
+/obj/structure/table/wood/cloth/purple,
+/obj/item/toy/cards/deck,
+/obj/item/toy/cards/deck/syndicate,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"SV" = (
+/obj/structure/closet/crate/chest/crate,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"SW" = (
+/obj/machinery/light/fueled/firebowl,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"SX" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"SZ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Ta" = (
+/obj/item/storage/gift/small/teal{
+	pixel_x = 14;
+	pixel_y = 4
+	},
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"Tc" = (
+/obj/machinery/light/fueled/wallfire/candle/r,
+/obj/structure/curtain/greencurtainold,
+/obj/structure/fluff/statue/shisha,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Tf" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Tg" = (
+/turf/closed/wall/mineral/wood,
+/area/outdoors/woods/christmas/racetrack)
+"Ti" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/chair/hotspring_bench/left,
+/obj/structure/carpet/blue,
+/obj/item/pillow/blue/regal,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Tk" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Tu" = (
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/rack/shelf/biggest,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/obj/item/toy/snappop,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Tv" = (
+/obj/structure/fluff/clutter/potted_pine/festive{
+	pixel_y = 17;
+	pixel_x = 5
+	},
+/obj/structure/fluff/clutter/potted_pine/festive{
+	pixel_y = 17;
+	pixel_x = -9
+	},
+/obj/structure/carpet/blue,
+/obj/item/storage/gift/red{
+	pixel_y = -9;
+	pixel_x = 7
+	},
+/obj/item/storage/gift/red{
+	pixel_y = -3;
+	pixel_x = -6
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Tw" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/chair/hotspring_bench/left,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"TA" = (
+/obj/structure/rotation_piece,
+/obj/structure/fluff/steamvent,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"TB" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/closet/crate/chest/crate,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"TI" = (
+/obj/machinery/light/fueled/firebowl,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"TJ" = (
+/turf/open/floor/ice/wet,
+/area/outdoors/woods/christmas)
+"TN" = (
+/obj/effect/decal/cleanable/generic,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"TW" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"TX" = (
+/obj/structure/fluff/clutter/potted_pine/festive,
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"Ue" = (
+/obj/effect/decal/border/plank,
+/obj/effect/decal/border/plank{
+	dir = 1
+	},
+/obj/structure/closet/crate/chest/shippingcrate,
+/obj/item/natural/feather,
+/obj/item/natural/feather,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/obj/item/paper/scroll,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"Ug" = (
+/obj/structure/stairs{
+	dir = 4
+	},
+/obj/structure/fluff/railing/border,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Uh" = (
+/obj/structure/fluff/railing/tall/retaining,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Um" = (
+/obj/item/grown/log/tree/stick,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Uq" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = 14
+	},
+/turf/closed/wall/mineral/tent/browndeco,
+/area/outdoors/woods/christmas)
+"Ur" = (
+/obj/structure/fluff/walldeco/wantedposter/l,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Uv" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"Uy" = (
+/obj/structure/curtain/browncurtain/dir{
+	dir = 8
+	},
+/obj/structure/window,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/foodcourt)
+"UC" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"UD" = (
+/obj/structure/fluff/railing/net,
+/obj/structure/fluff/railing/net{
+	dir = 4
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"UG" = (
+/obj/structure/flora/tree/pine,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"UJ" = (
+/obj/item/reagent_containers/glass/bucket/wooden{
+	pixel_x = 12
+	},
+/obj/item/reagent_containers/glass/bucket/wooden,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"UL" = (
+/obj/structure/table/wood,
+/obj/structure/fluff/celebration/canopy,
+/turf/open/floor/ruinedwood/turned/darker,
+/area/indoors/town/christmas/foodcourt)
+"UN" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"UP" = (
+/obj/item/reagent_containers/glass/bucket/pot/copper,
+/obj/item/reagent_containers/glass/bucket/pot/copper{
+	pixel_x = -6
+	},
+/obj/structure/rack/shelf/biggest,
+/obj/item/natural/cloth,
+/obj/item/natural/cloth,
+/obj/item/flashlight/flare/torch/metal,
+/obj/item/flashlight/flare/torch/metal,
+/obj/item/needle,
+/obj/item/clothing/shoes/shortboots,
+/obj/item/plate,
+/obj/item/pylon_linker,
+/obj/item/broom,
+/obj/structure/curtain/greencurtainold,
+/turf/open/floor/tile/diamond/blue,
+/area/indoors/town/christmas/fortune_teller)
+"UR" = (
+/obj/item/candle/floorcandle0,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Va" = (
+/obj/structure/door/swing,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"Vg" = (
+/obj/structure/flora/tree/pine,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"Vi" = (
+/obj/structure/fluff/railing/wood,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"Vn" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"Vr" = (
+/obj/structure/flora/tree/blue,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Vs" = (
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"Vw" = (
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"VA" = (
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/structure/closet/crate/chest/wickertrunk/blue,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/item/reagent_containers/food/snacks/produce/grain/wheat,
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/dirt/road,
+/area/indoors/town/christmas)
+"VE" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"VF" = (
+/obj/structure/fluff/railing/net{
+	dir = 9
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"VH" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 4
+	},
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"VI" = (
+/obj/structure/fluff/railing/net{
+	dir = 6
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"VL" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"VO" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/wood,
+/obj/item/reagent_containers/peppermill,
+/obj/item/reagent_containers/peppermill{
+	pixel_x = -6;
+	pixel_y = 8
+	},
+/obj/item/reagent_containers/glass/mortar,
+/obj/item/pestle,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"VP" = (
+/obj/effect/decal/border/rock{
+	dir = 4;
+	pixel_x = -19
+	},
+/obj/item/grown/log/tree/stick,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"VR" = (
+/obj/structure/carpet/cyan,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"VS" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"VW" = (
+/obj/structure/fluff/railing/tall,
+/obj/structure/fluff/celebration/festive_banners,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/foodcourt)
+"Wk" = (
+/obj/structure/cannon{
+	dir = 8
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Wl" = (
+/obj/structure/fluff/walldeco/vinez/blue,
+/turf/closed/wall/mineral/tent/reddeco,
+/area/indoors/town/christmas/shooting_gallery)
+"Wn" = (
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = -1;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/glass/cup/wooden{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/structure/table/wood/large/corner_blue{
+	dir = 8
+	},
+/obj/item/candle/yellow/lit/infinite/strong{
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"Wp" = (
+/obj/structure/fluff/sellsign{
+	name = "YALMSMAS FAIRE - NO WEAPONS BEYOND THIS POINT!"
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Wr" = (
+/obj/structure/fluff/railing/net{
+	dir = 4
+	},
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/obj/structure/fluff/railing/net{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/blocks,
+/area/outdoors/woods/christmas)
+"Wt" = (
+/obj/structure/stairs{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Wv" = (
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"WJ" = (
+/obj/structure/vertical_gearbox{
+	dir = 1;
+	max_integrity = 99999
+	},
+/obj/structure/fluff/railing/tall/palisade,
+/obj/machinery/light/fueled/torchholder/r,
+/turf/open/floor/hay,
+/area/indoors/town/christmas/shooting_gallery)
+"WK" = (
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/spiral,
+/area/outdoors/woods/christmas/racetrack)
+"WL" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/structure/fluff/celebration/canopy/flowers,
+/turf/open/floor/grass/healthy,
+/area/outdoors/woods/christmas)
+"WM" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/spiral,
+/area/outdoors/woods/christmas/racetrack)
+"WP" = (
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"WR" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/light/fueled/oven/south,
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"WS" = (
+/obj/machinery/light/fueled/torchholder/r,
+/obj/structure/rack/shelf/biggest,
+/obj/item/clothing/head/jester,
+/obj/item/clothing/head/jester,
+/obj/item/clothing/pants/tights/colored/jester,
+/obj/item/clothing/pants/tights/colored/jester,
+/obj/item/clothing/shirt/jester,
+/obj/item/clothing/shirt/jester,
+/obj/item/clothing/shoes/jester,
+/obj/item/clothing/shoes/jester,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"WU" = (
+/obj/structure/door/swing,
+/obj/structure/fluff/walldeco/vinez/blue,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"WV" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = -14
+	},
+/obj/structure/chair/hotspring_bench/right,
+/obj/item/pillow/medium/blue,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"Xa" = (
+/obj/structure/roller{
+	dir = 1
+	},
+/turf/open/floor/hay,
+/area/indoors/town/christmas/shooting_gallery)
+"Xb" = (
+/obj/effect/decal/woodpath,
+/obj/structure/fluff/celebration/festive_lights,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"Xf" = (
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/obj/structure/flora/ausbushes/ywflowers,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Xs" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"Xu" = (
+/turf/open/floor/wood,
+/area/indoors/town/christmas/foodcourt)
+"Xv" = (
+/mob/living/simple_animal/hostile/retaliate/honse/male/tame{
+	name = "Goldship"
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall{
+	dir = 1
+	},
+/obj/structure/fluff/celebration/festive_banners,
+/obj/item/natural/saddle,
+/obj/item/clothing/barding,
+/obj/item/caparison,
+/turf/open/floor/hay,
+/area/indoors/town/christmas)
+"Xx" = (
+/obj/structure/fluff/dock_cleat,
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/obj/structure/fluff/traveltile{
+	aportalgoesto = "agewjbwebwegh";
+	aportalid = "bypass1";
+	name = "From The Boat";
+	dir = 1;
+	icon_state = "event";
+	desc = null;
+	alpha = 5
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"Xy" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fluff/traveltile{
+	aportalgoesto = "arrivals_out";
+	aportalid = "bypass_ooc";
+	name = "To Old Doma";
+	dir = 4;
+	desc = null
+	},
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = -10;
+	pixel_x = 14
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas)
+"XB" = (
+/obj/structure/tentdoor/browndeco,
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"XG" = (
+/obj/structure/fluff/railing/net{
+	dir = 1
+	},
+/obj/structure/fluff/railing/net{
+	dir = 8
+	},
+/turf/open/openspace,
+/area/outdoors/woods/christmas)
+"XR" = (
+/obj/structure/fluff/celebration/flags,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/blue,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"XY" = (
+/obj/structure/roller{
+	dir = 4
+	},
+/obj/structure/roller{
+	dir = 4
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/shooting_gallery)
+"XZ" = (
+/obj/structure/fluff/celebration/festive_lights,
+/obj/structure/flora/ausbushes/fullgrass,
+/obj/structure/fluff/celebration/canopy/flowers/right,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"Ya" = (
+/obj/effect/decal/woodpath{
+	dir = 4
+	},
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"Yr" = (
+/turf/open/openspace,
+/area/indoors/town/christmas/fortune_teller)
+"Yv" = (
+/obj/structure/table/wood/counter{
+	dir = 1
+	},
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = -10
+	},
+/obj/item/storage/belt/pouch/bullets,
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = 5
+	},
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = -6
+	},
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = 10
+	},
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = -15
+	},
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = -15
+	},
+/obj/item/storage/belt/pouch/bullets{
+	pixel_x = 15
+	},
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/shooting_gallery)
+"Yx" = (
+/obj/structure/flora/tree/blue,
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Yy" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 5
+	},
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"YA" = (
+/obj/machinery/light/fueled/torchholder/hotspring{
+	pixel_y = 10;
+	pixel_x = -14
+	},
+/obj/structure/flora/ausbushes/fullgrass,
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"YC" = (
+/obj/structure/stairs{
+	alpha = 155
+	},
+/turf/open/water/river{
+	dir = 8
+	},
+/area/outdoors/woods/christmas)
+"YH" = (
+/obj/structure/fluff/telescope,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/foodcourt)
+"YJ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/purple,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"YO" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/obj/structure/flora/tree/pine/small,
+/turf/open/floor/dirt/road,
+/area/outdoors/woods/christmas)
+"YW" = (
+/obj/structure/rack/shelf/big,
+/obj/item/candle/gcandelabra,
+/obj/item/reagent_containers/glass/carafe/silver,
+/obj/item/reagent_containers/glass/cup/teacup,
+/obj/item/reagent_containers/glass/cup/teacup,
+/obj/item/reagent_containers/glass/cup/teacup,
+/obj/machinery/light/fueled/wallfire/candle/incense,
+/obj/item/carvedgem/jade/cutgem,
+/obj/item/carvedgem/onyxa,
+/obj/item/carvedgem/rose,
+/obj/item/carvedgem/opal/cutgem,
+/obj/item/carvedgem/shell/cutgem,
+/obj/item/carvedgem/turq/cutgem,
+/obj/item/alch/airdust,
+/obj/item/reagent_containers/powder/spice,
+/obj/item/reagent_containers/powder/spice,
+/obj/item/reagent_containers/powder/spice,
+/obj/item/clothing/face/cigarette/pipe,
+/obj/item/clothing/face/cigarette/pipe,
+/obj/item/chalk,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Zf" = (
+/turf/closed/wall/mineral/tent/greendeco,
+/area/indoors/town/christmas/shooting_gallery)
+"Zi" = (
+/obj/item/child_toy/soft_toy/doll,
+/turf/open/floor/ruinedwood,
+/area/indoors/town/christmas/stage)
+"Zm" = (
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 1
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas/racetrack)
+"Zn" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/curtain/greencurtainold,
+/turf/open/floor/ruinedwood/chevron,
+/area/indoors/town/christmas/fortune_teller)
+"Zs" = (
+/obj/structure/fluff/railing/tall/retaining,
+/turf/open/water/ocean/abyss,
+/area/outdoors/woods/christmas)
+"Zu" = (
+/obj/effect/decal/border/rock{
+	pixel_y = -19;
+	dir = 1
+	},
+/obj/machinery/light/fueled/torchholder/hotspring/standing,
+/obj/structure/fluff/ship_anchor{
+	pixel_y = -23;
+	pixel_x = -5
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"Zw" = (
+/obj/structure/fluff/railing/tall{
+	dir = 4
+	},
+/turf/open/floor/dirt,
+/area/outdoors/woods/christmas)
+"ZA" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/carpet/green,
+/obj/structure/chair/stool/bar,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/stage)
+"ZC" = (
+/obj/structure/carpet/blue,
+/obj/structure/chair/hotspring_bench/left,
+/turf/open/floor/ruinedwood/turned,
+/area/outdoors/woods/christmas/racetrack)
+"ZH" = (
+/obj/structure/door/weak/bolt,
+/turf/open/floor/ruinedwood/turned,
+/area/indoors/town/christmas/fortune_teller)
+"ZJ" = (
+/obj/effect/decal/border/rock{
+	pixel_y = 14
+	},
+/turf/open/floor/cobblerock,
+/area/outdoors/woods/christmas)
+"ZL" = (
+/obj/structure/fluff/railing/tall{
+	dir = 8
+	},
+/turf/open/floor/grass/cold,
+/area/outdoors/woods/christmas)
+"ZM" = (
+/turf/open/floor/ruinedwood/spiral,
+/area/indoors/town/christmas/stage)
+"ZS" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/generic,
+/turf/open/floor/ruinedwood/darker,
+/area/outdoors/woods/christmas)
+"ZZ" = (
+/obj/structure/table/wood/large/corner_blue{
+	dir = 4
+	},
+/obj/item/plate,
+/obj/item/plate{
+	pixel_y = 15
+	},
+/obj/item/kitchen/fork{
+	pixel_x = 9;
+	pixel_y = 17
+	},
+/obj/item/kitchen/fork{
+	pixel_x = -10
+	},
+/obj/item/kitchen/spoon{
+	pixel_x = 9
+	},
+/obj/structure/carpet/blue,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/ruinedwood/two,
+/area/indoors/town/christmas/foodcourt)
+
+(1,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+"}
+(2,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+"}
+(3,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(4,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+Cr
+ce
+DD
+ow
+ow
+ow
+fO
+DD
+ow
+ow
+CR
+Jj
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+rA
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(5,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+CR
+md
+BP
+md
+DD
+ow
+CR
+md
+md
+ei
+ei
+Um
+md
+md
+ce
+ei
+ei
+wk
+md
+Fo
+oj
+md
+md
+md
+OV
+ow
+ow
+Cr
+DD
+ow
+ow
+CR
+md
+md
+md
+BP
+ei
+md
+DD
+ow
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(6,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+fO
+ei
+ei
+ei
+tk
+ei
+md
+ei
+ei
+ei
+PB
+xX
+nz
+ei
+ei
+ei
+FE
+ei
+ei
+ei
+Ba
+ei
+ei
+oH
+ei
+ei
+md
+md
+Ek
+ei
+VP
+md
+ei
+ei
+ei
+ei
+ei
+Ek
+tk
+ei
+OV
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(7,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ne
+ei
+Ip
+nz
+nz
+nz
+Aa
+tk
+tk
+tk
+nz
+nz
+AO
+tk
+nz
+nz
+nz
+nz
+nz
+FE
+LD
+tk
+go
+go
+tk
+FE
+nz
+nz
+tk
+tk
+nz
+nz
+nz
+ln
+LD
+nz
+nz
+nz
+FE
+tk
+ei
+MT
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(8,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+ZJ
+tk
+oJ
+iZ
+yk
+MD
+yk
+yk
+yk
+yk
+dp
+dp
+dp
+dp
+dp
+dq
+dq
+RO
+ay
+Wp
+oW
+vG
+vG
+aw
+dp
+SL
+ZL
+dq
+dq
+dq
+Uq
+Ft
+Uq
+Pj
+RI
+BU
+ZL
+AY
+tk
+ei
+fG
+ow
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(9,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+ZJ
+ei
+xX
+VE
+NQ
+BX
+oW
+NQ
+NQ
+BX
+BX
+LZ
+PX
+mc
+RF
+mV
+lR
+lR
+lR
+lR
+oH
+oH
+oH
+ei
+mV
+tj
+bo
+Ly
+tk
+lR
+QL
+Dt
+Py
+nz
+jm
+Py
+uy
+Rd
+tk
+AO
+ei
+DD
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(10,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+Hd
+ei
+tk
+HF
+IM
+IM
+PX
+mc
+oW
+IM
+IM
+IM
+oW
+pR
+pR
+IM
+NQ
+IM
+IM
+BX
+mV
+oH
+ei
+mV
+bo
+yi
+Zw
+Zw
+Zw
+Ld
+mO
+tk
+mV
+hd
+Ms
+lR
+mV
+Rd
+Am
+nz
+ei
+mB
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(11,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+jG
+Um
+ei
+HF
+oW
+El
+Pl
+Rj
+jp
+Pl
+Pl
+eP
+XB
+XB
+XB
+Bp
+Rj
+pT
+nd
+BX
+Am
+ei
+ei
+KI
+dB
+hW
+Zf
+IU
+um
+wr
+Zf
+Kr
+SG
+nz
+lR
+lR
+mV
+Rd
+Hg
+nz
+fG
+ow
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+"}
+(12,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ea
+ei
+HF
+oW
+Bp
+HQ
+XR
+Uv
+pO
+At
+sF
+Xs
+ZM
+ZM
+QJ
+Kp
+Jh
+wl
+IM
+tk
+ei
+ei
+KI
+mV
+oT
+PE
+XY
+Xa
+Xa
+mx
+wn
+mV
+HB
+lR
+lR
+lR
+ly
+Nk
+Hg
+ei
+DD
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+"}
+(13,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ZJ
+ei
+Ps
+NQ
+Jh
+uK
+dG
+GI
+TN
+VL
+sE
+wF
+wm
+EL
+Ge
+KD
+Jh
+pW
+ei
+ei
+ei
+ei
+Qp
+jD
+ly
+PE
+Kg
+Qk
+GO
+my
+Ij
+mV
+HB
+HB
+Is
+mV
+ly
+gE
+Hp
+vs
+fG
+ow
+ow
+ow
+ow
+ow
+SC
+SC
+"}
+(14,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ZJ
+ei
+gs
+IM
+Jh
+jp
+oh
+pO
+GI
+pO
+sE
+wF
+wm
+Xs
+Xs
+ZM
+hQ
+Pc
+ei
+AY
+sc
+ME
+nz
+nz
+ly
+um
+Mk
+te
+Hr
+re
+Ij
+mV
+nz
+lR
+lR
+mV
+ly
+tk
+mV
+ei
+fG
+ow
+wG
+ow
+ow
+SC
+SC
+SC
+"}
+(15,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+Hd
+ei
+HF
+PX
+Jh
+Ue
+pO
+pO
+ZA
+GI
+sE
+wF
+KU
+VR
+tP
+Ta
+hQ
+Pc
+mc
+AY
+pJ
+Fc
+nz
+nz
+gs
+um
+Mk
+Sd
+GO
+Yv
+Ij
+mV
+gE
+tk
+mV
+CC
+jt
+vk
+mV
+iG
+fG
+ow
+wG
+ow
+ow
+SC
+SC
+SC
+"}
+(16,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ZJ
+ei
+iZ
+mc
+Jh
+Jh
+th
+pO
+zZ
+GI
+cs
+wF
+KU
+ah
+TX
+tW
+hQ
+Ch
+iK
+ax
+Fz
+mA
+Bd
+Of
+gs
+um
+Hh
+nH
+GO
+Yv
+Ij
+mV
+Mu
+wW
+at
+kq
+AY
+Qy
+ei
+hD
+fG
+ow
+wG
+wG
+wG
+SC
+SC
+SC
+"}
+(17,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ZJ
+ei
+Fl
+oW
+vT
+wV
+pO
+pO
+zZ
+GI
+sE
+wF
+wm
+ai
+pz
+fb
+hQ
+zs
+IM
+iK
+iK
+mA
+BX
+bo
+ly
+PE
+Mk
+WJ
+oL
+re
+wn
+cV
+Gd
+tk
+cn
+nr
+AY
+Mu
+iG
+hA
+fG
+ow
+wG
+ow
+wG
+SC
+SC
+SC
+"}
+(18,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+Cr
+ei
+ei
+Fl
+oW
+vT
+GW
+oh
+pO
+GI
+GI
+sE
+wF
+wm
+Xs
+ZM
+ZM
+hQ
+zs
+PX
+IM
+pY
+tk
+Ya
+cV
+ly
+PE
+Mk
+iN
+GO
+my
+wn
+cV
+tk
+BX
+au
+wj
+AY
+tk
+gS
+ei
+RC
+ow
+ow
+ow
+SC
+to
+SC
+SC
+"}
+(19,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ZJ
+ei
+LD
+Mv
+oW
+Pl
+mH
+dG
+pO
+uz
+Eg
+sE
+wF
+wm
+Xs
+di
+Xs
+Jh
+gX
+ZS
+Am
+tk
+uy
+cV
+cV
+JM
+Wl
+es
+QS
+jr
+ho
+Ij
+cV
+go
+mV
+mV
+mV
+RQ
+nz
+Ek
+ei
+fG
+ow
+ow
+ow
+to
+to
+SC
+SC
+"}
+(20,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+Hd
+ei
+xX
+iZ
+NQ
+Pl
+bD
+XR
+Uv
+pO
+cz
+wM
+Xs
+ZM
+ZM
+ZM
+qG
+Jh
+wl
+IM
+mV
+vI
+tk
+cV
+iK
+hW
+mw
+IU
+um
+wr
+Zf
+Kr
+cV
+Ya
+mV
+SG
+ei
+cg
+nz
+xX
+ei
+fG
+ow
+ow
+wG
+to
+SC
+SC
+SC
+"}
+(21,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+fO
+ei
+ln
+nz
+RQ
+NQ
+uM
+Pl
+Rj
+eV
+Pl
+Jh
+GW
+XB
+XB
+XB
+Bp
+Rj
+GW
+nd
+PO
+lR
+pY
+cV
+Xf
+mA
+bh
+de
+dp
+yk
+yk
+hB
+iK
+cV
+cV
+mV
+Vr
+mV
+cg
+ei
+ei
+ei
+yM
+ow
+ow
+wG
+SC
+SC
+SC
+SC
+"}
+(22,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ZJ
+PB
+nz
+Ou
+ps
+mA
+BX
+CG
+NQ
+NQ
+Sv
+ei
+pR
+mc
+NQ
+CG
+BX
+lR
+lR
+IM
+HB
+HB
+cV
+cV
+ei
+vI
+mA
+hB
+iK
+iK
+iK
+Xb
+iK
+ei
+ei
+ei
+mV
+mV
+tj
+hd
+ei
+fG
+ow
+ow
+wG
+SC
+SC
+SC
+SC
+SC
+"}
+(23,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ZJ
+xU
+Ou
+Ou
+zP
+mA
+mA
+Ck
+mV
+mV
+Ck
+AY
+bK
+zO
+oW
+EW
+qs
+oQ
+Ly
+AY
+Ad
+HB
+cV
+Ya
+ei
+ei
+ik
+WP
+mV
+iK
+IG
+HU
+ei
+ei
+ei
+ei
+ei
+ei
+RQ
+nz
+vs
+mB
+ow
+ow
+wG
+SC
+SC
+SC
+SC
+SC
+"}
+(24,1,1) = {"
+SC
+SC
+ow
+ow
+fO
+ei
+ei
+tk
+nz
+RQ
+iI
+Zm
+be
+be
+pn
+be
+be
+be
+pn
+be
+QF
+ze
+be
+be
+be
+zG
+mW
+lR
+Ya
+ei
+MH
+MH
+PW
+tr
+ja
+Su
+rm
+kx
+Bj
+Vw
+Bj
+Bj
+Dj
+ja
+Lc
+fG
+ow
+ow
+ow
+wG
+SC
+SC
+SC
+SC
+SC
+"}
+(25,1,1) = {"
+SC
+SC
+ow
+ow
+Hd
+ei
+ei
+PB
+nz
+iZ
+Oq
+dl
+hV
+hV
+wi
+vt
+vt
+hV
+JJ
+vt
+EF
+Di
+vt
+vt
+hV
+uX
+zG
+cV
+mV
+ei
+JI
+Ci
+LR
+gC
+pB
+As
+rm
+mt
+Id
+UL
+IZ
+Bj
+BM
+VW
+IL
+fG
+ow
+ow
+ow
+ow
+to
+SC
+SC
+SC
+SC
+"}
+(26,1,1) = {"
+SC
+ow
+ow
+ow
+ne
+mT
+ei
+ei
+nz
+ly
+kX
+hV
+hV
+cB
+JJ
+vt
+vt
+vt
+JJ
+vt
+Di
+EF
+hV
+vt
+hV
+vt
+tF
+cV
+ss
+ei
+JI
+yz
+Ll
+wg
+Xu
+Xu
+iJ
+Id
+Cb
+aJ
+Cb
+JR
+qx
+VW
+tk
+ei
+DD
+ow
+ow
+ow
+SC
+to
+SC
+SC
+SC
+"}
+(27,1,1) = {"
+SC
+ow
+ow
+ow
+ow
+ow
+ZJ
+HZ
+nz
+ly
+kX
+hV
+vt
+Aj
+Dn
+eY
+eY
+eY
+VH
+eY
+kr
+kr
+eY
+nV
+vt
+vt
+tF
+cV
+cV
+ei
+JI
+bI
+Xu
+BO
+DH
+ls
+Ee
+Bj
+qL
+qL
+Cb
+Cb
+qL
+VW
+dJ
+sy
+fG
+ow
+ow
+ow
+SC
+SC
+to
+SC
+SC
+"}
+(28,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+ZJ
+ei
+nz
+ly
+kX
+hV
+vt
+oy
+MB
+ac
+RY
+zN
+CK
+WV
+oS
+EM
+Jr
+uU
+vt
+vt
+oy
+mV
+cV
+gz
+ja
+lD
+Xu
+QP
+WR
+Hb
+kV
+ag
+Vw
+af
+zp
+aa
+qL
+ja
+ja
+BQ
+ei
+OV
+ow
+ow
+ow
+SC
+SC
+to
+SC
+"}
+(29,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+oU
+ei
+ln
+ly
+kX
+hV
+vt
+tF
+Er
+DK
+Yy
+LU
+LU
+En
+AQ
+ZC
+Er
+nt
+vt
+Mm
+tF
+Ya
+mV
+gz
+ja
+sX
+Xu
+VO
+NS
+Qi
+kV
+zp
+lW
+zE
+qx
+Rf
+Vw
+mQ
+ja
+CL
+ei
+fG
+ow
+ow
+ow
+SC
+SC
+SC
+SC
+"}
+(30,1,1) = {"
+SC
+SC
+ow
+ow
+ow
+ow
+Hd
+Um
+tk
+ly
+kX
+hV
+vt
+oy
+bi
+WM
+ao
+EJ
+AS
+Tw
+JT
+gR
+Er
+nt
+vt
+TW
+tF
+Ya
+vG
+ei
+LM
+bA
+UJ
+lg
+tp
+Qi
+ir
+Hc
+Aq
+cf
+Id
+Id
+Vw
+zn
+ja
+CL
+tk
+fG
+ow
+ow
+wG
+SC
+SC
+SC
+SC
+"}
+(31,1,1) = {"
+SC
+SC
+SC
+ow
+ow
+ow
+ne
+ei
+xX
+ly
+kX
+hV
+vt
+tF
+Er
+Br
+AF
+SI
+KK
+JT
+LX
+fD
+Er
+nt
+vt
+fe
+tF
+vG
+zO
+ei
+ca
+yt
+xZ
+Uy
+xZ
+rm
+Su
+sp
+Vw
+sv
+Id
+Bj
+iD
+ja
+ja
+uy
+ei
+ei
+BP
+md
+Bf
+to
+SC
+SC
+SC
+"}
+(32,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ZJ
+nz
+xg
+kX
+hV
+vt
+oy
+bi
+tU
+CN
+Er
+hy
+jy
+Ds
+NC
+Tg
+nt
+hV
+fe
+oy
+AY
+vQ
+ei
+tk
+YA
+JQ
+mV
+JQ
+BX
+fU
+Ev
+ei
+ei
+Yx
+ei
+ei
+Ur
+AY
+Oz
+nz
+ei
+ei
+ei
+ei
+Ho
+NK
+to
+SC
+"}
+(33,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ZJ
+ei
+NN
+kX
+vt
+vt
+Uh
+bi
+WK
+Qa
+KK
+Er
+Bc
+Er
+NC
+Tg
+nt
+cB
+TW
+tF
+AY
+Im
+hT
+Lk
+uo
+vo
+kv
+Tk
+kv
+rJ
+kv
+wu
+kv
+kv
+ei
+SX
+mV
+as
+tk
+tk
+uy
+sb
+sY
+sY
+wS
+fG
+to
+SC
+"}
+(34,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+Hd
+ei
+ly
+kX
+cB
+hV
+tF
+KK
+ad
+Re
+JT
+JT
+JT
+qf
+Er
+Er
+nt
+hV
+vt
+uX
+zk
+tk
+tk
+Lk
+uf
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+Iv
+Nq
+yp
+yp
+cg
+yp
+ei
+tk
+km
+vY
+aq
+Cz
+fG
+to
+SC
+"}
+(35,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ZJ
+ei
+yC
+kX
+vt
+hV
+Uh
+bi
+WK
+Qe
+Er
+Er
+MC
+JT
+JT
+Er
+nt
+vt
+hV
+hV
+Xv
+WU
+mV
+cn
+NL
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+Iv
+nQ
+fJ
+ei
+cg
+yp
+yp
+ei
+km
+xF
+gN
+xe
+fG
+to
+SC
+"}
+(36,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ZJ
+ei
+ly
+kX
+vt
+vt
+tF
+Er
+HL
+jK
+Fh
+Er
+Pz
+fv
+sr
+Er
+nt
+hV
+vt
+hV
+lG
+Va
+mV
+cn
+sd
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+rd
+Af
+tk
+mV
+tj
+qt
+ei
+ei
+km
+Cn
+Sf
+Cz
+fG
+SC
+SC
+"}
+(37,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ZJ
+ei
+iZ
+kX
+hV
+vt
+Uh
+oc
+QE
+oF
+oF
+CK
+Ti
+AQ
+yZ
+TI
+nt
+hV
+vt
+Ny
+KO
+Va
+mV
+cn
+Wr
+TJ
+TJ
+TJ
+az
+TJ
+TJ
+TJ
+TJ
+DW
+Dk
+Ni
+mV
+RQ
+Am
+ei
+ei
+uh
+FT
+ar
+iC
+mB
+SC
+SC
+"}
+(38,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+oU
+ei
+pj
+kX
+hV
+vt
+DL
+be
+pn
+be
+be
+be
+be
+be
+pn
+be
+dl
+hV
+vt
+hV
+gU
+Va
+yG
+cn
+sd
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+Iv
+Af
+nz
+mV
+AY
+uy
+tk
+ei
+fT
+ei
+mT
+xz
+ow
+SC
+SC
+"}
+(39,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+fO
+OW
+ei
+pj
+kX
+hV
+hV
+vt
+vt
+wi
+hV
+cB
+cB
+hV
+hV
+wi
+hV
+hV
+vt
+vt
+hV
+Ml
+Va
+yG
+cn
+Iv
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+Iv
+Dk
+mV
+mV
+ly
+tk
+ei
+ei
+mT
+Ss
+ow
+ow
+wG
+to
+SC
+"}
+(40,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+lH
+ei
+ei
+pj
+Kx
+nV
+Ny
+hV
+hV
+JJ
+vt
+hV
+vt
+hV
+hV
+wi
+hV
+cB
+vt
+mm
+ds
+gV
+Va
+mV
+cn
+uf
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+TJ
+Iv
+GC
+mV
+Vr
+ly
+Of
+ei
+fG
+ow
+ow
+KV
+wq
+kg
+SC
+SC
+"}
+(41,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+Hd
+ei
+Vg
+dV
+UN
+eY
+eY
+eY
+VH
+eY
+eY
+Tf
+Tf
+Tf
+Dn
+Tf
+eY
+eY
+CP
+zS
+HN
+HN
+dk
+mV
+yu
+Mt
+dq
+Hf
+dh
+ZL
+PG
+dy
+Lk
+uo
+Wv
+mV
+tk
+ly
+Of
+tk
+ei
+DD
+wq
+AY
+lI
+ve
+kg
+SC
+"}
+(42,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ne
+ei
+ei
+Vn
+dp
+dp
+Rg
+Rg
+Rg
+Rg
+YO
+dp
+dp
+ZL
+tf
+ZL
+tY
+dp
+eZ
+xY
+eD
+VA
+mV
+Hg
+pR
+NQ
+vG
+vj
+tk
+oH
+ei
+tk
+nz
+Of
+mV
+mV
+xX
+Rd
+tk
+uy
+ei
+ei
+NQ
+Bb
+NQ
+ap
+kz
+SC
+"}
+(43,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ne
+ei
+ei
+ei
+ei
+ei
+PB
+ei
+ei
+mV
+tk
+uy
+vd
+nz
+FE
+Ni
+Um
+ei
+ei
+ei
+tk
+tk
+tk
+ck
+oM
+pR
+vG
+oH
+oH
+Wp
+AY
+qc
+Hg
+tk
+AY
+PJ
+AY
+Kq
+nz
+ei
+pR
+pR
+pR
+pR
+pc
+kz
+SC
+"}
+(44,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+jO
+mT
+mT
+mT
+ei
+ei
+ei
+ei
+UG
+mV
+Kj
+ln
+LD
+nz
+pR
+tk
+mT
+mT
+cT
+mT
+nz
+Ni
+CV
+HX
+Ni
+qt
+oH
+ei
+Mu
+WL
+yX
+Hg
+Hg
+WL
+LD
+qt
+tk
+aZ
+aZ
+gW
+gG
+vN
+NQ
+Xx
+kz
+SC
+"}
+(45,1,1) = {"
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+jG
+cT
+mT
+ei
+ei
+ei
+ei
+ei
+uy
+ei
+pR
+Ss
+ow
+ow
+ow
+ow
+jG
+NQ
+NQ
+LV
+ei
+ei
+ei
+tk
+LD
+FP
+tk
+Ni
+tk
+XZ
+hT
+cT
+ei
+ei
+ei
+ns
+NF
+qN
+qN
+ab
+lu
+SC
+"}
+(46,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+jO
+mT
+EV
+mT
+cT
+mT
+mT
+NQ
+kz
+ow
+ow
+ow
+ow
+KS
+NQ
+pR
+kz
+av
+ei
+Ni
+Ni
+ei
+Ch
+ei
+ei
+jw
+AY
+pe
+KS
+ei
+NQ
+ik
+Ss
+ow
+wG
+wG
+to
+SC
+SC
+"}
+(47,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+KV
+wq
+GQ
+pR
+HW
+wq
+wq
+wq
+wq
+GQ
+pR
+pR
+kz
+Kc
+Bl
+ei
+ei
+Wt
+Ex
+ei
+iG
+Zu
+wq
+pg
+GQ
+NZ
+pR
+GG
+kz
+wG
+ow
+cw
+ow
+SC
+SC
+"}
+(48,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+KS
+CZ
+CZ
+qu
+wA
+wA
+wA
+wA
+CJ
+CG
+SZ
+OP
+kz
+jO
+wE
+CZ
+IJ
+uw
+IJ
+wA
+Mp
+Mp
+wA
+lZ
+ee
+NQ
+pR
+Ot
+kz
+wG
+ow
+EY
+ow
+SC
+SC
+"}
+(49,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+KS
+wA
+eG
+iL
+iE
+CY
+wD
+yc
+Pp
+Hv
+NQ
+nx
+kz
+ow
+KS
+CZ
+tV
+II
+nD
+xT
+yv
+Bq
+wA
+tD
+rQ
+pR
+NQ
+ch
+kz
+wG
+ow
+NV
+ow
+SC
+SC
+"}
+(50,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+KS
+wA
+Iq
+Jo
+Kn
+CY
+nO
+CZ
+CZ
+GX
+NF
+NF
+lu
+ow
+KS
+wA
+wA
+wA
+ru
+gl
+nD
+UP
+wA
+kz
+nb
+Xy
+cA
+Lz
+kz
+SC
+SC
+SC
+SC
+SC
+SC
+"}
+(51,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+ow
+KV
+wq
+GQ
+wA
+tL
+SU
+ba
+yJ
+nu
+jq
+CZ
+kz
+ow
+ow
+ow
+ow
+KS
+wA
+Gt
+UR
+iL
+fA
+hL
+TB
+wA
+kz
+rb
+NF
+NF
+lu
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+"}
+(52,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+Zs
+wA
+wA
+dM
+Qo
+UR
+St
+CY
+eU
+yE
+wA
+kz
+ow
+ow
+ow
+ow
+KS
+Mp
+YW
+BB
+RE
+iL
+Zn
+SV
+wA
+kz
+wG
+ow
+SC
+SC
+SC
+to
+to
+to
+SC
+SC
+SC
+"}
+(53,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+Zs
+Kb
+KT
+Jv
+nq
+eK
+vH
+yJ
+tC
+hv
+wA
+VS
+ow
+ow
+ow
+ow
+KS
+Mp
+Tc
+QZ
+fw
+rI
+Zn
+fQ
+CZ
+VS
+to
+to
+to
+to
+to
+to
+SC
+SC
+SC
+SC
+SC
+"}
+(54,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+Zs
+Kb
+Kb
+wA
+CZ
+CZ
+CZ
+mq
+wA
+mq
+wA
+VS
+SC
+SC
+SC
+SC
+Zs
+wA
+wA
+nT
+nT
+wA
+wA
+CZ
+CZ
+VS
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+"}
+(55,1,1) = {"
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+UC
+HE
+HE
+HE
+HE
+HE
+HE
+HE
+HE
+fj
+SC
+SC
+SC
+SC
+SC
+SC
+UC
+HE
+HE
+HE
+HE
+HE
+HE
+HE
+HE
+fj
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+SC
+"}
+
+(1,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(2,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(3,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(4,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(5,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(6,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(7,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(8,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+bJ
+aj
+Vs
+Vs
+Vs
+Vs
+aj
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(9,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(10,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(11,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+gp
+PR
+PR
+PR
+PR
+gp
+gp
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+bJ
+bJ
+bJ
+bJ
+aj
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(12,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+nG
+Rq
+Cd
+rw
+zi
+fm
+gp
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+hW
+hW
+hW
+hW
+hW
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(13,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+nG
+Rp
+na
+na
+Zi
+pU
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+rc
+ef
+TA
+ko
+rc
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(14,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+Ug
+na
+YJ
+YJ
+Kz
+Or
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+rc
+ef
+TA
+ko
+rc
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(15,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+PR
+na
+na
+uu
+cx
+Kz
+Qv
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+hW
+hW
+hW
+hW
+hW
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+kF
+kF
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(16,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+Vs
+PR
+na
+Kz
+rr
+qH
+Kz
+Jm
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+hW
+hW
+hW
+hW
+hW
+bJ
+Vs
+Vs
+Vs
+Vs
+fY
+bR
+FC
+qW
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(17,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+PR
+na
+Kz
+OI
+Ic
+Kz
+kA
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+rc
+ef
+TA
+ko
+rc
+bJ
+Vs
+Vs
+Vs
+Vs
+fY
+dW
+YC
+qW
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(18,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+ph
+na
+uu
+YJ
+Kz
+Wk
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+rc
+ef
+TA
+ko
+rc
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+dW
+dF
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(19,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+nG
+na
+Ax
+lj
+Kz
+na
+PR
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+hW
+hW
+hW
+hW
+hW
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(20,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+Vs
+gp
+nG
+po
+yT
+WS
+Ow
+Tu
+gp
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(21,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+gp
+gp
+PR
+PR
+PR
+PR
+gp
+gp
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(22,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+VI
+fL
+fL
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+VI
+fL
+fL
+mM
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(23,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+an
+EO
+vQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+VI
+fL
+fL
+fL
+fL
+fL
+fL
+Ff
+ma
+DG
+fL
+fL
+fL
+fL
+fL
+mM
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(24,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+XG
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+SW
+qr
+Bn
+zK
+eu
+CX
+SO
+vM
+qZ
+bg
+Id
+cM
+NW
+SW
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(25,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+YH
+kN
+Rt
+le
+Rt
+KF
+le
+le
+Rt
+Rt
+Rt
+Rt
+oV
+Id
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(26,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+Id
+xi
+yF
+EI
+DV
+DV
+DV
+DV
+DV
+EI
+DV
+yF
+Aw
+Id
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(27,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+VI
+UD
+EO
+DG
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+Id
+xi
+DV
+zj
+ae
+IA
+IA
+ae
+IA
+xA
+cj
+EI
+Aw
+Cb
+DG
+mM
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(28,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+EO
+vQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+KR
+xi
+EI
+cd
+ZZ
+eB
+eB
+eB
+eB
+ZZ
+aG
+EI
+aU
+Cb
+yP
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(29,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+am
+XG
+Ay
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+KR
+xi
+Hk
+EI
+EI
+EI
+EI
+EI
+EI
+EI
+DV
+Hk
+aU
+Cb
+kw
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(30,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+SW
+lC
+EG
+EG
+EG
+tt
+tt
+tt
+tt
+tt
+EG
+tt
+NT
+Id
+kw
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(31,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+VI
+fL
+fL
+fL
+fL
+fL
+fL
+mM
+Vs
+Tv
+QD
+ul
+Id
+Id
+Cb
+Cb
+Qd
+dZ
+Wn
+CO
+tu
+QM
+ij
+vf
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(32,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+am
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+IG
+NQ
+EO
+EO
+NQ
+vQ
+Vs
+wL
+Ay
+Ay
+Ay
+Ay
+Ew
+oW
+lO
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+aY
+VF
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(33,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+IG
+NQ
+EO
+EO
+NQ
+vQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+wL
+Ay
+Ay
+VF
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(34,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+wL
+Ew
+am
+XG
+Ay
+al
+Ay
+VF
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(35,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+am
+MQ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+MQ
+Vs
+ak
+bJ
+aj
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(36,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+eN
+EO
+DG
+fL
+fL
+fL
+fL
+fL
+fL
+UD
+EO
+MQ
+Vs
+Vs
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(37,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+bJ
+Vs
+Vs
+Vs
+eN
+EO
+EO
+am
+EO
+EO
+am
+EO
+EO
+am
+EO
+MQ
+Vs
+Vs
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+aj
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(38,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+wL
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+Ay
+VF
+Vs
+Vs
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+aj
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(39,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(40,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(41,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+"}
+(42,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(43,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+ak
+Vs
+Vs
+ak
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(44,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(45,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(46,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(47,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(48,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+wA
+wA
+wA
+wA
+wA
+wA
+wA
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(49,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+wA
+nF
+Vi
+GB
+Yr
+nP
+wA
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(50,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+wA
+zQ
+Vi
+Yr
+Yr
+nP
+wA
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(51,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+wA
+pF
+Vi
+Yr
+Yr
+nP
+wA
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(52,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+wA
+wA
+fR
+Mw
+bx
+JK
+wA
+wA
+wA
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(53,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+wA
+KT
+Pp
+jT
+jT
+jC
+ZH
+jR
+wA
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(54,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+wA
+wA
+wA
+wA
+wA
+wA
+wA
+wA
+wA
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+bJ
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}
+(55,1,2) = {"
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+Vs
+"}

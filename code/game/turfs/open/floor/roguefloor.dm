@@ -1087,9 +1087,31 @@
 	clawfootstep = FOOTSTEP_HARD_CLAW
 	heavyfootstep = FOOTSTEP_GENERIC_HEAVY
 
-/turf/open/glass/LateInitialize()
+/turf/open/glass/Initialize()
 	. = ..()
 	ADD_TURF_TRANSPARENCY(src, INNATE_TRAIT)
+
+/turf/open/floor/ice
+	name = "smooth ice"
+	desc = "Ice, frozen to a mirror shine. Slippery."
+	icon = 'icons/effects/freeze.dmi'
+	icon_state = "ice_floor"
+
+/turf/open/floor/ice/Initialize()
+	. = ..()
+	ADD_TURF_TRANSPARENCY(src, INNATE_TRAIT)
+
+/turf/open/floor/ice/wet/Initialize()//no slipping just moist
+	. = ..()
+	AddComponent(/datum/component/wet_floor, TURF_WET_WATER, MAXIMUM_WET_TIME_WINTER, 0, MAXIMUM_WET_TIME_WINTER, TRUE)
+
+/turf/open/floor/ice/sliding/Initialize()//You slide on this but dont slip
+	. = ..()
+	AddComponent(/datum/component/wet_floor, TURF_WET_PERMAFROST, MAXIMUM_WET_TIME_WINTER, 0, MAXIMUM_WET_TIME_WINTER, TRUE)
+
+/turf/open/floor/ice/lubed/Initialize()//you slip on this
+	. = ..()
+	AddComponent(/datum/component/wet_floor, TURF_WET_ICE, MAXIMUM_WET_TIME_WINTER, 0, MAXIMUM_WET_TIME_WINTER, TRUE)
 
 /turf/open/floor/abyss_sand
 	name = "abyssal sand"
