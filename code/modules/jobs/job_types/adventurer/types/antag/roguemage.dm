@@ -120,6 +120,7 @@
 	shirt = /obj/item/clothing/armor/gambeson/light/colored/black
 	belt = /obj/item/storage/belt/leather/bandit
 	beltr = /obj/item/reagent_containers/glass/bottle/manapot/labelled
+	beltl = /obj/item/storage/magebag/poor
 	backr = /obj/item/storage/backpack/satchel
 	backpack_contents = list(/obj/item/needle = 1, /obj/item/natural/bundle/cloth/bandage/full = 1, /obj/item/clothing/face/spectacles/sglasses, /obj/item/chalk = 1,  /obj/item/clothing/face/shepherd/rag = 1, /obj/item/weapon/knife/dagger/silver/arcyne = 1)
 	mask = /obj/item/clothing/face/facemask/steel/ancient/bandit
