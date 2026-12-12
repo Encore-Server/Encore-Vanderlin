@@ -471,6 +471,8 @@
 
 	if(!limbs_id)	//if we havent set a limbs id to use, just use our own id
 		limbs_id = id
+	customizers = customizers ? customizers.Copy() : list()
+	customizers |= /datum/customizer/vampire_colors
 	..()
 
 /datum/species/proc/after_creation(mob/living/carbon/human/H)
