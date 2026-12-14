@@ -146,6 +146,13 @@
 	/// voice type of the mob
 	var/voice_type = null //  defines what sound pack we use. keep this null so mobs resort to their typical gender typing - preferences set this
 
+	/// vampire feature color values
+	var/vampire_skin = null
+	var/vampire_eyes = null
+	var/vampire_hair = null
+	var/vampire_ears = null
+	var/vampire_ears_inner = null
+
 	blocks_emissive = NONE
 	var/list/datum/quirk/quirks = list()
 
