@@ -443,8 +443,9 @@
 /turf/open/openspace,
 /area/outdoors/town)
 "zq" = (
+/obj/effect/abstract/property_noop,
 /turf/template_noop,
-/area/indoors/town/keep)
+/area/template_noop)
 "zy" = (
 /obj/machinery/light/fueled/oven/south,
 /turf/open/floor/metal,
