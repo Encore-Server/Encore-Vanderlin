@@ -55,3 +55,4 @@
 	if(!new_color)
 		return
 	entry.vars[color_field] = sanitize_hexcolor(new_color)
+
