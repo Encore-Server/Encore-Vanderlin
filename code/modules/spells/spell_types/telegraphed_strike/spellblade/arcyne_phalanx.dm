@@ -113,7 +113,7 @@
 
 	// Hit the original struck target with the arcyne strike (they already took the normal weapon hit)
 	if(!QDELETED(struck) && struck.stat != DEAD)
-		arcyne_strike(user, struck, weapon, damage, def_zone, BCLASS_STAB, spell_name = "Azurean Phalanx", skip_animation = TRUE)
+		arcyne_strike(user, struck, weapon, damage, def_zone, BCLASS_STAB, spell_name = "Arcane Phalanx", skip_animation = TRUE)
 		hit_count++
 		already_hit += struck
 
@@ -121,7 +121,7 @@
 		for(var/mob/living/victim in T)
 			if(victim == user || victim == struck || victim.stat == DEAD || (victim in already_hit))
 				continue
-			arcyne_strike(user, victim, weapon, damage, def_zone, BCLASS_STAB, spell_name = "Azurean Phalanx", skip_animation = TRUE)
+			arcyne_strike(user, victim, weapon, damage, def_zone, BCLASS_STAB, spell_name = "Arcane Phalanx", skip_animation = TRUE)
 			hit_count++
 			already_hit += victim
 
