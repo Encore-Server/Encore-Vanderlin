@@ -1,6 +1,6 @@
 /obj/item/gun/ballistic/powder/musket
 	name = "musket"
-	desc = "The current peak of Grenzelholfian firearms. It uses a much less complex firing mechanism than previous weapons."
+	desc = "A cheap firearm commonly found among ranks of foot soldiers 'round the Goblet. It is deadly nonetheless. It uses a much less complex firing mechanism than previous weapons."
 	icon = 'icons/roguetown/weapons/64/guns.dmi'
 	icon_state = "musket"
 	base_icon_state = "musket"
