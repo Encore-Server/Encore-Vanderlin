@@ -170,7 +170,7 @@
 	name = "sparkling yalmsmas tree"
 	desc = "A blessed tree empowered by the flourishing of the Aspects. It embodies the love of Gani, and Her visage can sometimes be seen watching you through the mirror-like reflections on every leaf."
 	icon = 'icons/roguetown/misc/domotan/flora64x64.dmi'
-	icon_state = "blue1"
+	icon_state = "blue"
 	num_random_icons = 4
 	SET_BASE_PIXEL(-16, 0)
 
@@ -785,36 +785,6 @@
 		trashie = /obj/item/natural/fibers
 	if(prob(70))
 		debris = list(/obj/item/natural/fibers = 1, /obj/item/grown/log/tree/stick = 1, /obj/item/natural/thorn = 1)
-
-// bush crossing
-/obj/structure/flora/grass/bush_meagre/Crossed(atom/movable/AM)
-	..()
-	if(isliving(AM) && !HAS_TRAIT(AM, TRAIT_BRUSHWALK))
-		var/mob/living/L = AM
-		if(L.pulledby)
-			return
-		L.Immobilize(5)
-		if(L.m_intent == MOVE_INTENT_WALK)
-			L.Immobilize(5)
-		if(L.m_intent == MOVE_INTENT_RUN || HAS_TRAIT(L, TRAIT_STUMBLE))
-			if(!ishuman(L))
-				to_chat(L, span_warning("I'm cut on a thorn!"))
-				L.apply_damage(5, BRUTE, damage_type = BCLASS_CUT)
-				L.Immobilize(5)
-			else
-				var/mob/living/carbon/human/H = L
-				if(prob(20))
-					if(!HAS_TRAIT(src, TRAIT_PIERCEIMMUNE))
-						var/obj/item/bodypart/BP = pick(H.bodyparts)
-						var/obj/item/natural/thorn/TH = new(src.loc)
-						BP.add_embedded_object(TH, silent = TRUE)
-						BP.receive_damage(10)
-						to_chat(H, span_danger("\A [TH] impales my [BP.name]!"))
-						L.Paralyze(5)
-				else
-					var/obj/item/bodypart/BP = pick(H.bodyparts)
-					to_chat(H, span_warning("A thorn [pick("slices","cuts","nicks")] my [BP.name]."))
-					BP.receive_damage(10)
 
 /obj/structure/flora/grass/bush_meagre/attack_hand(mob/living/user)
 	var/mob/living/L = user

@@ -173,7 +173,10 @@ GLOBAL_LIST_EMPTY(bloody_footprints_cache)
 #define IS_WET_OPEN_TURF(O) O.GetComponent(/datum/component/wet_floor)
 
 //Maximum amount of time, (in deciseconds) a tile can be wet for.
-#define MAXIMUM_WET_TIME 12000
+#define MAXIMUM_WET_TIME 62000
+
+//For winter
+#define MAXIMUM_WET_TIME_WINTER 108000
 
 //unmagic-strings for types of polls
 #define POLLTYPE_OPTION		"OPTION"
