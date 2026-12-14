@@ -1090,6 +1090,8 @@
 /turf/open/glass/Initialize()
 	. = ..()
 	ADD_TURF_TRANSPARENCY(src, INNATE_TRAIT)
+	add_overlay(mutable_appearance(src.icon, src.icon_state, layer = 600, plane = -4))
+	update_appearance(UPDATE_ICON_STATE)
 
 /turf/open/floor/ice
 	name = "smooth ice"
@@ -1100,6 +1102,13 @@
 /turf/open/floor/ice/Initialize()
 	. = ..()
 	ADD_TURF_TRANSPARENCY(src, INNATE_TRAIT)
+	add_overlay(mutable_appearance(src.icon, src.icon_state, layer = 600, plane = -4))
+	update_appearance(UPDATE_ICON_STATE)
+
+/turf/open/floor/ice/wet
+	name = "slick ice"
+	desc = "Ice, frozen to a mirror shine. Slippery. It looks like it is in the beginning stages of melting away."
+	icon_state = "ice_floor_opaque"
 
 /turf/open/floor/ice/wet/Initialize()//no slipping just moist
 	. = ..()
