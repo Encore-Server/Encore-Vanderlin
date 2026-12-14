@@ -84,6 +84,7 @@
 	+ typesof(/turf/closed/mineral) \
 	+ typesof(/turf/open/floor/underworld) \
 	+ typesof(/turf/open/floor/snow) \
+	+ typesof(/turf/open/floor/ice) \
 	+ typesof(/turf/open/floor/woodturned/nosmooth) \
 	+ typesof(/turf/open/floor/wood/nosmooth) \
 	+ typesof(/turf/open/water) \
