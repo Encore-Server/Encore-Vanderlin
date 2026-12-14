@@ -170,7 +170,7 @@
 	name = "sparkling yalmsmas tree"
 	desc = "A blessed tree empowered by the flourishing of the Aspects. It embodies the love of Gani, and Her visage can sometimes be seen watching you through the mirror-like reflections on every leaf."
 	icon = 'icons/roguetown/misc/domotan/flora64x64.dmi'
-	icon_state = "blue1"
+	icon_state = "blue"
 	num_random_icons = 4
 	SET_BASE_PIXEL(-16, 0)
 
