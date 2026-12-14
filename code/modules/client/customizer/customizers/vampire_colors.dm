@@ -22,6 +22,14 @@
 		"vampire_ears_inner" = "Inner Ears",
 	)
 
+/datum/customizer_choice/vampire_colors/apply_customizer_to_character(mob/living/carbon/human/human, datum/preferences/prefs, datum/customizer_entry/entry)
+	var/datum/customizer_entry/vampire_colors/colors = entry
+	human.vampire_skin = colors.vampire_skin
+	human.vampire_hair = colors.vampire_hair
+	human.vampire_eyes = colors.vampire_eyes
+	human.vampire_ears = colors.vampire_ears
+	human.vampire_ears_inner = colors.vampire_ears_inner
+
 /datum/customizer_choice/vampire_colors/validate_entry(datum/preferences/prefs, datum/customizer_entry/entry)
 	..()
 	var/datum/customizer_entry/vampire_colors/colors = entry

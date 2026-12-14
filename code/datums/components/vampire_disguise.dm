@@ -5,9 +5,8 @@
 	var/cache_skin
 	var/cache_eyes
 	var/cache_eye_secondary
-	var/cache_hetero
 	var/cache_hair
-	var/list/cache_ears
+	var/list/cache_organ_colors
 	/// Transform cooldown
 	COOLDOWN_DECLARE(transform_cooldown)
 	/// Bloodpool cost per life tick while disguised
@@ -49,9 +48,10 @@
 	cache_eyes = right_eye?.eye_color || "#FFFFFF"
 	cache_eye_secondary = left_eye?.eye_color || cache_eyes
 	cache_hair = H.get_hair_color()
-	cache_ears = list() // EACH EAR IS A SEPARATE ORGAN?
-	for(var/obj/item/organ/ears/ear as anything in H.getorganslotlist(ORGAN_SLOT_EARS))
-		cache_ears[ear] = list(ear.accessory_type, ear.accessory_colors)
+	cache_organ_colors = list()
+	for(var/obj/item/organ/organ as anything in H.internal_organs)
+		if(organ.accessory_type)
+			cache_organ_colors[organ] = list(organ.accessory_type, organ.accessory_colors)
 
 /datum/component/vampire_disguise/proc/handle_disguise_upkeep(mob/living/carbon/human/source)
 	SIGNAL_HANDLER
@@ -88,15 +88,15 @@
 	H.set_hair_color(cache_hair, FALSE)
 	H.set_facial_hair_color(cache_hair, FALSE)
 
-	H.set_eye_color(cache_eye_secondary, cache_eye_secondary, FALSE)
+	H.set_eye_color(cache_eyes, cache_eye_secondary, FALSE)
 
 	H.update_organ_colors()
-	for(var/obj/item/organ/ears/ear as anything in H.getorganslotlist(ORGAN_SLOT_EARS)) // this sucks but it works
-		var/list/cached_ear = cache_ears[ear]
-		if(!cached_ear || cached_ear[1] != ear.accessory_type)
+	for(var/obj/item/organ/organ as anything in H.internal_organs)
+		var/list/cached_colors = cache_organ_colors[organ]
+		if(!cached_colors || cached_colors[1] != organ.accessory_type)
 			continue
-		ear.accessory_colors = cached_ear[2]
-		ear.update_accessory_colors()
+		organ.accessory_colors = cached_colors[2]
+		organ.update_accessory_colors()
 	H.update_body()
 	H.update_body_parts(redraw = TRUE)
 

@@ -389,14 +389,39 @@ And it also helps for the character set panel
 
 
 /datum/clan/proc/apply_vampire_look(mob/living/carbon/human/H)
-	// Apply vampire appearance
-	H.skin_tone = "c9d3de"
-	H.set_hair_color("#181a1d", FALSE)
-	H.set_facial_hair_color("#181a1d", FALSE)
+	SHOULD_CALL_PARENT(FALSE)
+	//if the character has their vampire skin color set, use that
+	if(!isnull(H.vampire_skin))
+		H.skin_tone = sanitize_hexcolor(H.vampire_skin, 6, FALSE)
+	else
+		H.skin_tone = "c9d3de"
+	//if the character has their vampire hair color set, use that
+	if(!isnull(H.vampire_hair))
+		H.set_hair_color(H.vampire_hair, FALSE)
+		H.set_facial_hair_color(H.vampire_hair, FALSE)
+	else
+		H.set_hair_color("#181a1d", FALSE)
+		H.set_facial_hair_color("#181a1d", FALSE)
+	//if the character has their vampire eye color set, use that
+	if(!isnull(H.vampire_eyes))
+		H.set_eye_color(H.vampire_eyes, H.vampire_eyes, FALSE)
+	else
+		H.set_eye_color("#FF0000", "#FF0000", FALSE)
 
-	H.set_eye_color("#FF0000", null, FALSE, FALSE)
-
-	H.update_organ_colors()
+	for(var/obj/item/organ/ears/ear as anything in H.getorganslotlist(ORGAN_SLOT_EARS))
+		if(!ear.accessory_type)
+			continue
+		var/datum/sprite_accessory/accessory = SPRITE_ACCESSORY(ear.accessory_type)
+		if(!accessory || !accessory.color_keys)
+			continue
+		var/list/colors = color_string_to_list(ear.accessory_colors)
+		if(length(colors) != accessory.color_keys)
+			colors = color_string_to_list(accessory.get_default_colors(color_key_source_list_from_carbon(H)))
+		colors[1] = sanitize_hexcolor(isnull(H.vampire_ears) ? H.skin_tone : H.vampire_ears)
+		if(accessory.color_keys > 1 && length(accessory.color_key_names) >= 2 && accessory.color_key_names[2] == "Inner")
+			colors[2] = sanitize_hexcolor(isnull(H.vampire_ears_inner) ? H.skin_tone : H.vampire_ears_inner)
+		ear.accessory_colors = color_list_to_string(colors)
+		ear.update_accessory_colors()
 	H.update_body()
 	H.update_body_parts(redraw = TRUE)
 
