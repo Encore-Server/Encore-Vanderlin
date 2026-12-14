@@ -1,3 +1,8 @@
+//There is a better way to do this by just having each quirk use a variable to link each skill
+//that way would be much more easy to read and modify
+//however, I am not a good coder
+//Ideally this works by adjusting skill levels and preventing exceeding a certain level using the existing clamped_adjust_skill_level feature
+//That should be the focal point of balance concerns here to prevent combat skills from being too blown up
 /datum/quirk/skill_adjuster
 	abstract_type = /datum/quirk/skill_adjuster
 	quirk_category = QUIRK_SKILLADJUSTER
@@ -135,3 +140,15 @@
 	var/mob/living/carbon/human/H = owner
 	var/datum/quirk/skill_adjuster/sewing/quirk = owner.get_quirk(/datum/quirk/skill_adjuster/sewing)
 	H.clamped_adjust_skill_level(/datum/attribute/skill/misc/sewing, quirk.customization_value, 30, TRUE)
+
+/datum/quirk/skill_adjuster/mending
+	name = "Mending"
+	desc = "Represents your character's ability to repair damaged clothing and textiles. The higher your skill in Mending, the more severely damaged items you can restore, and the less visible your repairs will be."
+
+/datum/quirk/skill_adjuster/mending/after_job_spawn(datum/job/job)
+	. = ..()
+	if(!owner || !ishuman(owner))
+		return
+	var/mob/living/carbon/human/H = owner
+	var/datum/quirk/skill_adjuster/mending/quirk = owner.get_quirk(/datum/quirk/skill_adjuster/mending)
+	H.clamped_adjust_skill_level(/datum/attribute/skill/misc/mending, quirk.customization_value, 30, TRUE)
