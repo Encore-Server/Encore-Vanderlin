@@ -6,7 +6,6 @@
 		BB_PET_TARGETING_DATUM = new /datum/targetting_datum/basic/not_friends(),
 		BB_HOSTILE_MEOWS = list("Chitter!", "Hiss!", "Screee!"),
 		BB_HUNGRY_MEOW = list("chirp...", "chrrr..."),
-		BB_CAT_RACISM = FALSE,
 	)
 	planning_subtrees = list(
 		/datum/ai_planning_subtree/pet_planning,

@@ -397,3 +397,18 @@
 	var/obj/item/natural/saddle/S = new(src)
 	ssaddle = S
 	update_appearance(UPDATE_OVERLAYS)
+
+/mob/living/simple_animal/hostile/retaliate/saiga/deer
+	icon = 'icons/roguetown/mob/monster/deer.dmi'
+	name = "goldhorn doe"
+	desc = "A wild deer native to Geramor known for its succulent venison and stubborn nature. It has long since been imported across the Goblet and is an invasive species in all but its homeland."
+	icon_state = "doe"
+	icon_living = "doe"
+	icon_dead = "doe_dead"
+	SET_BASE_PIXEL(-8, 0)
+
+/mob/living/simple_animal/hostile/retaliate/saigabuck/deer
+	icon = 'icons/roguetown/mob/monster/deer.dmi'
+	name = "goldhorn buck"
+	desc = "A wild deer native to Geramor known for its succulent venison and stubborn nature. It has long since been imported across the Goblet and is an invasive species in all but its homeland."
+	SET_BASE_PIXEL(-8, 0)

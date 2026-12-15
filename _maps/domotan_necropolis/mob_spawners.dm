@@ -7,7 +7,7 @@
 #define NECROPOLIS_MOBS_DEEPONES list(/mob/living/simple_animal/hostile/deepone = 30, /mob/living/simple_animal/hostile/deepone/arm = 15)
 #define NECROPOLIS_MOBS_DEEPONES_HARD list(/mob/living/simple_animal/hostile/deepone/wiz = 30, /mob/living/simple_animal/hostile/deepone/spit = 35)
 #define NECROPOLIS_MOBS_ANIMALS_SMALL list(/mob/living/simple_animal/hostile/retaliate/scrabbler = 15, /mob/living/simple_animal/hostile/retaliate/raccoon = 30, /mob/living/simple_animal/hostile/retaliate/bigrat = 30, /mob/living/simple_animal/hostile/retaliate/bobcat = 30, /mob/living/simple_animal/hostile/retaliate/bogbug = 30, /mob/living/simple_animal/hostile/retaliate/fox = 30, /mob/living/simple_animal/hostile/retaliate/bat = 30, /mob/living/simple_animal/hostile/retaliate/frog = 30)
-#define NECROPOLIS_MOBS_ANIMALS_MEDIUM list(/mob/living/simple_animal/hostile/retaliate/spider = 30, /mob/living/simple_animal/hostile/retaliate/wolf = 30, /mob/living/simple_animal/hostile/mirespider_lurker = 30)
+#define NECROPOLIS_MOBS_ANIMALS_MEDIUM list(/mob/living/simple_animal/hostile/retaliate/spider = 30, /mob/living/simple_animal/hostile/retaliate/wolf = 30, /mob/living/simple_animal/hostile/mirespider_lurker = 30, /mob/living/simple_animal/hostile/retaliate/saiga/deer = 30, /mob/living/simple_animal/hostile/retaliate/saigabuck/deer = 30)
 
 /obj/effect/spawner/map_spawner/necropolis/mob_spawner
 	name = "Trivial Necropolis Mob Spawner"

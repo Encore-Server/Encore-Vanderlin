@@ -108,9 +108,11 @@
 	attracted_types = list(/mob/living/simple_animal/hostile/retaliate/goat = 33,
 							/mob/living/simple_animal/hostile/retaliate/goatmale = 33,
 							/mob/living/simple_animal/hostile/retaliate/fox = 20,
-							/mob/living/simple_animal/pet/cat/cabbit = 50, // Rabbits love sweet things
-							/mob/living/simple_animal/hostile/retaliate/saiga = 20,
-							/mob/living/simple_animal/hostile/retaliate/saigabuck = 20,
+							/mob/living/simple_animal/pet/cat/cabbit = 5,
+							/mob/living/simple_animal/hostile/retaliate/saiga = 5,
+							/mob/living/simple_animal/hostile/retaliate/saigabuck = 5,
+							/mob/living/simple_animal/hostile/retaliate/saiga/deer = 20,
+							/mob/living/simple_animal/hostile/retaliate/saigabuck/deer = 20,
 							/mob/living/simple_animal/hostile/retaliate/raccoon = 25,
 							/mob/living/simple_animal/hostile/retaliate/wolf = 10)
 
@@ -138,6 +140,7 @@
 						/mob/living/simple_animal/hostile/retaliate/mole = 33,
 						/mob/living/simple_animal/hostile/retaliate/troll/axe = 5,
 						/mob/living/simple_animal/hostile/retaliate/troll/bog = 5,
+						/mob/living/simple_animal/hostile/retaliate/cyclops = 5,
 						/mob/living/simple_animal/hostile/retaliate/lamia = 1.5,
 						/mob/living/simple_animal/hostile/retaliate/troll/caerbannog = 2.5,
 						/mob/living/simple_animal/hostile/retaliate/voiddragon/red = 0.1)

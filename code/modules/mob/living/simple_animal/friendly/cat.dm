@@ -133,10 +133,6 @@
 	icon_living = "cat"
 	icon_dead = "cat_dead"
 
-/mob/living/simple_animal/pet/cat/black/Initialize()
-	. = ..()
-	ai_controller?.blackboard[BB_CAT_RACISM] = FALSE
-
 /mob/living/simple_animal/pet/cat/original
 	name = "Batsy"
 	desc = ""
@@ -171,24 +167,8 @@
 				if(flags_1 & HOLOGRAM_1)
 					return
 				M.add_stress(/datum/stress_event/pet_animal)
-		else
-			if(M && stat != DEAD)
-				emote("me", 1, "hisses!")
 
 /mob/living/simple_animal/pet/cat/attack_hand(mob/living/carbon/human/M)
 	. = ..()
 	if(stat != DEAD)
-		// Handle racist reaction if enabled
-		if(ai_controller.blackboard[BB_CAT_RACISM])
-			if((isdarkelf(M)) || ishalforc(M) || istiefling(M) || (M.mind && M.mind.has_antag_datum(/datum/antagonist/vampire)))
-				// visible_message("<span class='notice'>\The [src] hisses at [M] and recoils in disgust.</span>")
-				icon_state = "[icon_living]"
-				set_resting(FALSE)
-				playsound(src, 'sound/vo/mobs/cat/cathiss.ogg', 80, TRUE, -1)
-				dir = pick(GLOB.alldirs)
-				step(src, dir)
-				personal_space()
-				return
-
-		// Handle normal petting - trigger the wuv proc
 		wuv(1, M)
