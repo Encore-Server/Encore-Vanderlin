@@ -211,7 +211,6 @@
 #define BB_CAT_SIT_CHANCE  "cat_sit"
 #define BB_CAT_GET_UP_CHANCE "cat_getup"
 #define BB_CAT_GROOM_CHANCE "cat_groom"
-#define BB_CAT_RACISM  "cat_racist"
 
 #define BB_FORCED_ATTACK_ZONE	"bb_forced_attack_zone"
 
