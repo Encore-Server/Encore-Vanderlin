@@ -135,9 +135,16 @@ SUBSYSTEM_DEF(housing)
 			for(var/turf/T as anything in turfs)
 				for(var/obj/structure/sign/property_sign/sign in T.contents)
 					sign.setup_property_link(property)
-					if(!istype(get_area(T), /area/indoors/vampire_manor))
-						var/obj/item/key/new_key = new /obj/item/key(get_turf(sign))
-						new_key.lockids = lock_list
+					var/obj/item/key/new_key = new /obj/item/key(get_turf(sign))
+					new_key.lockids = lock_list
+				for(var/obj/structure/door/door in T.contents)
+					if(door.lock)
+						QDEL_NULL(door.lock)
+					door.lock = new /datum/lock/key(door, lock_list)
+				for(var/obj/item/saved_item in T.get_all_contents())
+					saved_item.sellprice = 0
+					saved_item.salvage_result = null
+					saved_item.melting_material = null
 				if(!istype(get_area(T), /area/indoors/vampire_manor))
 					for(var/obj/structure/door/door in T.contents)
 						if(door.lock)
