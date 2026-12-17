@@ -11,8 +11,8 @@
 		/datum/attribute/skill/misc/swimming = 20,
 		/datum/attribute/skill/misc/climbing = 30,
 		/datum/attribute/skill/misc/medicine = 10,
-		/datum/attribute/skill/combat/swords = 30,
-		/datum/attribute/skill/combat/shields = 30,
+		/datum/attribute/skill/combat/polearms = 30,
+		/datum/attribute/skill/combat/swords = 20, //Actually, pegasus knights in fire emblem can use swords!
 		/datum/attribute/skill/misc/reading = 20,
 		/datum/attribute/skill/misc/riding = 30
 	)
@@ -46,8 +46,8 @@
 	belt = /obj/item/storage/belt/leather/mercenary/black
 	armor = /obj/item/clothing/armor/gambeson
 	backl = /obj/item/storage/backpack/satchel
-	backr = /obj/item/weapon/shield/tower/buckleriron
-	beltr = /obj/item/weapon/sword/long/shotel
+	backr = /obj/item/weapon/polearm/spear/assegai/steel
+	beltr = /obj/item/weapon/sword/kaskara/iron
 	beltl = /obj/item/weapon/knife/dagger/steel/njora
 	shirt = /obj/item/clothing/armor/chainmail/iron
 	pants = /obj/item/clothing/pants/trou/leather
