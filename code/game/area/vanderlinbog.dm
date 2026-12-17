@@ -64,6 +64,7 @@
 /area/indoors/shelter/bog/witch
 	name = "bog witch's hut"
 	icon_state = "bog_witch_indoors"
+	background_track = 'sound/music/area/catacombs.ogg'
 
 // ###############
 /area/outdoors/bog/lich

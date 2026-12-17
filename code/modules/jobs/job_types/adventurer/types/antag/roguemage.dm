@@ -59,7 +59,7 @@
 	Show those fools in the town what REAL magic looks like."
 	outfit = /datum/outfit/bandit/roguemage
 	category_tags = list(CTAG_BANDIT)
-	cmode_music = 'sound/music/cmode/antag/CombatRogueMage.ogg'
+	cmode_music = 'sound/music/cmode/adventurer/CombatSorcerer.ogg'
 	exp_types_granted = list(EXP_TYPE_COMBAT, EXP_TYPE_MAGICK)
 	magic_user = TRUE
 	form_points = 10
@@ -79,7 +79,7 @@
 		spawned.adjust_form_mastery_points(1)
 
 	if(prob(1))
-		spawned.cmode_music = 'sound/music/cmode/antag/combat_evilwizard.ogg'
+		spawned.cmode_music = 'sound/music/cmode/antag/CombatRogueMage.ogg' //plays APAB at a one percent chance
 
 /datum/job/advclass/bandit/roguemage/on_roundstart(mob/living/spawned, client/player_client)
 	. = ..()

@@ -6,7 +6,7 @@
 	icon_state = "manor"
 	background_track = 'sound/music/area/manor.ogg'
 	background_track_dusk = null
-	background_track_night = null
+	background_track_night = 'sound/music/area/manor2.ogg'
 	converted_type = /area/outdoors/exposed/manorgarri
 	first_time_text = "ETGARD KEEP"
 
