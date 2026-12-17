@@ -15,6 +15,7 @@
 		/datum/attribute/skill/magic/holy = 30,
 		/datum/attribute/skill/craft/cooking = 20,
 		/datum/attribute/skill/magic/arcane = 30,
+		/datum/attribute/skill/craft/crafting = 20,
 	)
 
 /datum/attribute_holder/sheet/job/acolyte/old
@@ -34,6 +35,7 @@
 		/datum/attribute/skill/magic/holy = 40,
 		/datum/attribute/skill/craft/cooking = 20,
 		/datum/attribute/skill/magic/arcane = 40,
+		/datum/attribute/skill/craft/crafting = 20,
 	)
 
 /datum/attribute_holder/sheet/job/acolyte/patron/pomette
@@ -158,6 +160,7 @@
 			spawned.cmode_music = 'sound/music/cmode/church/CombatEora.ogg'
 		if(/datum/patron/divine/akan)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/acolyte/patron/akan)
+			spawned.mana_pool.set_intrinsic_recharge(MANA_ALL_LEYLINES)
 			var/language = pickweight(list("Dwarvish" = 1, "Elvish" = 1, "Hellspeak" = 1, "Qadirid" = 1, "Orcish" = 1,))
 			switch(language)
 				if("Dwarvish")
