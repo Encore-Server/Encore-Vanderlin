@@ -253,7 +253,7 @@
 	progression = CLERIC_REQ_1
 	max_progression = CLERIC_REQ_1
 	miracles_extra += list(
-		/datum/action/cooldown/spell/undirected/touch/orison/lesser,
+		/datum/action/cooldown/spell/undirected/touch/orison,
 	)
 
 /datum/devotion/proc/make_churchling()
@@ -261,7 +261,7 @@
 	progression = CLERIC_REQ_1
 	max_progression = CLERIC_REQ_1
 	miracles_extra = list(
-		/datum/action/cooldown/spell/undirected/touch/orison/lesser,
+		/datum/action/cooldown/spell/undirected/touch/orison,
 	)
 	devotion_class = DEVOTION_CLASS_CHURCHLING
 
