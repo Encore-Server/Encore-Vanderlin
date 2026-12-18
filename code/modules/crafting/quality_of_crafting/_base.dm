@@ -821,8 +821,16 @@
 	if(!active_item)
 		return
 
-	for(var/obj/structure/table/table in range(1, user))
-		user.transferItemToLoc(active_item, get_turf(table), TRUE)
+	var/turf/output_table
+	var/turf/infront = get_step(user, user.dir)
+	if(infront && (locate(/obj/structure/table) in infront))
+		output_table = infront
+	else
+		for(var/obj/structure/table/table in view(1, user))
+			output_table = get_turf(table)
+			break
+	if(output_table)
+		user.transferItemToLoc(active_item, output_table, TRUE)
 		return
 
 	user.transferItemToLoc(active_item, get_turf(user), TRUE)
@@ -967,46 +975,96 @@
 /datum/repeatable_crafting_recipe/proc/add_skill_experience(mob/user)
 	if(!user.mind || !skillcraft || !isliving(user))
 		return
-
+	var/user_skill = floor(GET_MOB_ATTRIBUTE_VALUE_RAW(user, skillcraft) * 0.1) // get our direct raw skill tier
 	var/mob/living/L = user
-	var/amt2raise = GET_MOB_ATTRIBUTE_VALUE(L, STAT_INTELLIGENCE) * 2
 
-	if(craftdiff > 0)
-		amt2raise += (craftdiff * 10)
+	// for mathmatical nerds, formula: #crafted * floor(flatbase * (1 + craftdiff^exponent) * min(1.5, max(1, 1+0.05(int-10))))
+	// we get around 20ish crafts required per level up when matching your level against the difficulty
+	// where our level xp thresholds has a rough formula of about (263.9 * 1.588^x) - 166.2 to get a graph comparable with the above formula
 
+	var/amt2raise = 5 // flat base xp
+	if(craftdiff > 0) //difficult recipes reward larger base xp, scaled to roughly double per difficulty rank which is in-line with xp thresholds
+		amt2raise *= (1 + (craftdiff ** 1.8))
+
+	// SMARTY INT bonus is a percentile scaler, 0-10 is 1x, then ranged to 20 is 1.5x
+	var/smarty_val = GET_MOB_ATTRIBUTE_VALUE(L, STAT_INTELLIGENCE) - 10
+	if(smarty_val > 0)
+		var/smarty_mult = 1 + (smarty_val * 0.05)
+		amt2raise *= clamp(smarty_mult, 1, 1.5)
+
+	amt2raise = floor(amt2raise) // get us out of float-hell
+
+	// Penalize crafting XP gain based on the gap in skill level-to-recipe difficulty since it's easier to spam low recipes for xp
+	var/skill_gap = user_skill - craftdiff
+	if(skill_gap >= 2 && craftdiff < 3)
+		amt2raise = 0 // no xp granted for slapcrafts with a gap that are trivially low (0-2 ranked), crafts ranked 3+ can always give some xp
+	else if(skill_gap >= 1)
+		// 1 gap diff gives 25% xp, 2 gap diff gives 6% xp. you really ought to be crafting stuff at or one above your level if you wanna INTENTIONALLY rank up slapcrafts
+		var/xp_divider = 4 ** skill_gap
+		amt2raise = floor(amt2raise / xp_divider)
+	else if(skill_gap < -1)
+		// antimunchkin, if you try recipes 2+ ranks above your skill cuz youre a supersmarty-lucky, yields half XP (i.e. one tier lower xp)
+		amt2raise = floor(amt2raise * 0.5)
 	if(amt2raise > 0)
 		user.mind.add_sleep_experience(skillcraft, amt2raise, FALSE)
 
 /// Moves items back to user's location
 /datum/repeatable_crafting_recipe/proc/move_items_back(list/items, mob/user)
+	var/turf/output_table
+	// anticipate getting the location of a table if we have items to move, avoid repeat checks
+	if(length(items))
+		var/turf/infront = get_step(user, user.dir)
+		if(infront && (locate(/obj/structure/table) in infront))
+			output_table = infront
+		else
+			for(var/obj/structure/table/table in view(1, user))
+				output_table = get_turf(table)
+				break
+
 	for(var/obj/item/item in items)
-		var/early_continue = FALSE
-		for(var/obj/structure/table/table in range(1, user))
-			item.forceMove(get_turf(table))
-			early_continue = TRUE
-			break
-		if(!early_continue)
+		if(output_table)
+			item.forceMove(output_table)
+		else
 			item.forceMove(user.drop_location())
 	user.update_inv_hands()
 
 /// Attempts to put the tool back in the user's hand as well as a product
 /datum/repeatable_crafting_recipe/proc/move_products(list/products, mob/user)
-	var/list/copied_tool_usage = tool_usage.Copy()
+	if(length(tool_usage))
+		var/list/copied_tool_usage = tool_usage.Copy()
 
-	for(var/turf/listed_turf in range(1, user))
-		for(var/obj/item in listed_turf.contents)
-			for(var/tool in copied_tool_usage)
-				if(istype(item, tool))
-					copied_tool_usage -= tool
-					user.put_in_hands(item)
+		for(var/turf/listed_turf in range(1, user))
+			for(var/obj/item in listed_turf.contents)
+				for(var/tool in copied_tool_usage)
+					if(istype(item, tool))
+						copied_tool_usage -= tool
+						user.put_in_hands(item)
+						break
+
+	if(!length(products))
+		return
+
+	var/list/items_to_put
+	for(var/obj/item/item in products)
+		LAZYADD(items_to_put, item)
+	if(LAZYLEN(items_to_put))
+		var/obj/item/I = pick(items_to_put)
+		items_to_put -= I
+		if (!user.put_in_hands(I))
+			// if we couldn't put it in hand, then try to move it to a table in front or near, along with remaining products
+			var/turf/output_table
+			var/turf/infront = get_step(user, user.dir)
+			if(infront && (locate(/obj/structure/table) in infront))
+				output_table = infront
+			else
+				for(var/obj/structure/table/table in view(1, user))
+					output_table = get_turf(table)
 					break
-
-	if(length(products))
-		var/list/items_to_put
-		for(var/obj/item/item in products)
-			LAZYADD(items_to_put, item)
-		if(LAZYLEN(items_to_put))
-			user.put_in_hands(pick(items_to_put))
+			if(output_table)
+				// move what we dropped and then any remaining outputs
+				I.forceMove(output_table)
+				for(var/obj/item/item in items_to_put)
+					item.forceMove(output_table)
 
 #undef SUCCESSFUL_CRAFT
 #undef FAIL_CONTINUE_CRAFT
