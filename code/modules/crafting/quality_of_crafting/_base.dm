@@ -1027,7 +1027,6 @@
 		else
 			item.forceMove(user.drop_location())
 	user.update_inv_hands()
-	message_admins("end of move items back")
 
 /// Attempts to put the tool back in the user's hand as well as a product
 /datum/repeatable_crafting_recipe/proc/move_products(list/products, mob/user)
@@ -1066,7 +1065,6 @@
 				I.forceMove(output_table)
 				for(var/obj/item/item in items_to_put)
 					item.forceMove(output_table)
-	message_admins("end of move products")
 
 #undef SUCCESSFUL_CRAFT
 #undef FAIL_CONTINUE_CRAFT
