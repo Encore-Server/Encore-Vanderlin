@@ -445,7 +445,7 @@ GLOBAL_LIST_INIT(badomens, list())
 		if("ascend")
 			used = "The sins of old are uprooted to live again."
 		if("psycross")
-			used = "A thousand voices roar from the firmament! You have angered the Gods!"
+			used = "A thousand voices roar from the firmament! An effigy to the Aspects is destroyed! You have angered the Gods!"
 	if(!eventreason)
 		return
 	if(!used || !title || !sound)
