@@ -4,7 +4,7 @@
 	typepath = /datum/round_event/inhumen_scorn
 	weight = 10
 	earliest_start = 10 MINUTES
-	max_occurrences = 1
+	max_occurrences = 0 // TODO: need to rework this to be more beneficial for RP
 	min_players = LOWPOP_THRESHOLD
 
 	tags = list(

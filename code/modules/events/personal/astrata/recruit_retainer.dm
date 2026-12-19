@@ -4,7 +4,7 @@
 	typepath = /datum/round_event/retainer_recruitment
 	weight = 7
 	earliest_start = 5 MINUTES
-	max_occurrences = 1
+	max_occurrences = 0 // TODO: need to rework this to be more feasible for any role
 	min_players = LOWPOP_THRESHOLD
 
 	tags = list(

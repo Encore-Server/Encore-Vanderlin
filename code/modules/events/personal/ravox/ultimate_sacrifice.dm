@@ -4,7 +4,7 @@
 	typepath = /datum/round_event/ultimate_sacrifice
 	weight = 5
 	earliest_start = 20 MINUTES
-	max_occurrences = 1
+	max_occurrences = 0 // TODO: need to rework this to be more feasible for any role
 	min_players = HIGHPOP_THRESHOLD
 
 	tags = list(
