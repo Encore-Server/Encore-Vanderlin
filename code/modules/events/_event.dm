@@ -433,9 +433,9 @@ GLOBAL_LIST_INIT(badomens, list())
 			)
 			sound = 'sound/misc/gods/omen_base.ogg'
 		if(OMEN_NOLORD)
-			used = "The Regent is dead! We need a new ruler."
+			used = "The Regent is dead! The Envy stirs!"
 		if(OMEN_NOPRIEST)
-			used = "The High Priest is dead!"
+			used = "The Bishop is dead! The Aspects are enraged!"
 		if(OMEN_NOBLEDEATH)
 			used = "A Noble has perished."
 		if(OMEN_SUNSTEAL)

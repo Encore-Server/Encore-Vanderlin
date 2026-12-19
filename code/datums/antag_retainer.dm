@@ -72,10 +72,6 @@
 	if(lord_dead || !lord_found)
 		if(!SSticker.missing_lord_time)
 			SSticker.missing_lord_time = world.time
-		if(world.time > SSticker.missing_lord_time + 10 MINUTES)
-			SSticker.missing_lord_time = world.time
-			if(!SSticker.vote_started)
-				addomen(OMEN_NOLORD)
 		return FALSE
 	else
 		return TRUE

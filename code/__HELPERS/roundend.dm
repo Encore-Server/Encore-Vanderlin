@@ -121,9 +121,7 @@
 	var/end_reason
 
 	if(!check_for_lord(TRUE)) //TRUE forces the check, otherwise it will autofail.
-		end_reason = pick("Without a Regent, the forces of Hell grew ever bolder.",
-						"Without a Regent, Etgard fell into turmoil.",
-						"Without a Regent, some jealous rival reigned in tyranny.")
+		end_reason = pick("There was no regent of Domotan Island by the end of this story.")
 
 	if(vampire_werewolf() == "vampire")
 		end_reason = "When the Vampires finished sucking the town dry, they moved on to the next one."
