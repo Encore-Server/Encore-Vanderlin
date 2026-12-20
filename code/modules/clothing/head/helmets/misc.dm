@@ -720,24 +720,6 @@
 /obj/item/clothing/head/helmet/blacksteel
 	abstract_type = /obj/item/clothing/head/helmet/blacksteel
 
-/obj/item/clothing/head/helmet/blacksteel/bucket
-	name = "Blacksteel Great Helm"
-	desc = "A bucket helmet forged of durable blacksteel. None shall pass.."
-	body_parts_covered = FULL_HEAD
-	icon = 'icons/roguetown/clothing/special/blkknight.dmi'
-	mob_overlay_icon = 'icons/roguetown/clothing/special/onmob/blkknight.dmi'
-	icon_state = "bkhelm_visor"
-	item_state = "bkhelm_visor"
-	flags_inv = HIDEEARS|HIDEFACE
-	flags_cover = HEADCOVERSEYES | HEADCOVERSMOUTH
-	armor_type = /datum/armor/head/plate/blacksteel
-	prevent_crits = list(BCLASS_CUT, BCLASS_STAB, BCLASS_CHOP, BCLASS_BLUNT, BCLASS_SMASH, BCLASS_TWIST, BCLASS_PICK)
-	block2add = FOV_BEHIND
-	max_integrity = 425
-	anvilrepair = /datum/attribute/skill/craft/blacksmithing
-	smeltresult = /obj/item/ingot/blacksteel
-	item_weight = 4.5 KILOGRAMS
-
 /obj/item/clothing/head/helmet/blacksteel/psythorns
 	name = "crown of katholikon thorns"
 	desc = "Thorns fashioned from pliable yet durable blacksteel - woven and interlinked, fashioned to be worn upon the head."
