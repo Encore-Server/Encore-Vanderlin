@@ -94,3 +94,25 @@
 	prevent_crits = list(BCLASS_CUT, BCLASS_STAB, BCLASS_CHOP, BCLASS_BLUNT, BCLASS_SMASH, BCLASS_TWIST, BCLASS_PICK)
 	resistance_flags = LAVA_PROOF | EXPLOSION_MOVE_PROOF | ACID_PROOF | FREEZE_PROOF | UNACIDABLE
 	allowed_race = list(SPEC_ID_HUMEN, SPEC_ID_HALF_ELF, SPEC_ID_ELF)
+
+/obj/item/clothing/armor/plate/shirleigh/queensguard
+	name = "shirleighan queensguard plate"
+	icon_state = "qg_plate"
+
+/obj/item/clothing/cloak/queen
+	name = "titanscale cloak"
+	desc = "A cloak of a deep blue coloration, ripped from the skin of a mighty beast and given a treatment fit for a queen."
+	icon = 'icons/roguetown/clothing/special/shirleigh.dmi'
+	mob_overlay_icon = 'icons/roguetown/clothing/special/onmob/shirleigh.dmi'
+	sleeved = 'icons/roguetown/clothing/special/onmob/shirleigh.dmi'
+	icon_state = "queencloak"
+	alternate_worn_layer = CLOAK_BEHIND_LAYER
+	slot_flags = ITEM_SLOT_BACK_R|ITEM_SLOT_CLOAK
+	sleevetype = "shirt"
+	nodismemsleeves = TRUE
+	inhand_mod = TRUE
+	sewrepair = /datum/attribute/skill/craft/tanning/patching
+	salvage_amount = 1
+	salvage_result = /obj/item/natural/hide/cured
+	dyeable = TRUE
+	has_storage = TRUE

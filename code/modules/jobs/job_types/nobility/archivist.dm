@@ -186,18 +186,6 @@
 		TRAIT_EMPATH
 	)
 
-/datum/job/advclass/archivist/dreamwatcher/adjust_patron(mob/living/carbon/human/spawned)
-	var/datum/patron/old_patron = spawned.patron
-	if(old_patron?.type == /datum/patron/divine/akan)
-		return
-
-	spawned.set_patron(/datum/patron/divine/akan, TRUE)
-
-	var/datum/patron/new_patron = spawned.patron
-	if(old_patron != new_patron) // If the patron we selected first does not match the patron we end up with, display the message.
-		to_chat(spawned, span_warning("I've followed the word of [old_patron.display_name ? old_patron.display_name : old_patron] in my younger years, \
-		but upon realising the nature of the Blind God's blessing, I now faithfully revere [new_patron.display_name ? new_patron.display_name : new_patron]."))
-
 /datum/job/advclass/archivist/dreamwatcher/after_spawn(mob/living/carbon/human/spawned, client/player_client)
 	. = ..()
 	spawned.apply_status_effect(/datum/status_effect/buff/nocblessed)

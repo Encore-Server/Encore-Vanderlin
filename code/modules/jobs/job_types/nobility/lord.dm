@@ -113,6 +113,17 @@ GLOBAL_LIST_EMPTY(lord_titles)
 		devotion.make_shirleigh_strong()
 		devotion.grant_to(spawned)
 
+/datum/job/lord/adjust_patron(mob/living/carbon/human/spawned)
+	var/datum/patron/old_patron = spawned.patron
+	if(old_patron?.type == /datum/patron/inhumen/envy)
+		return
+
+	spawned.set_patron(/datum/patron/inhumen/envy, TRUE)
+
+	var/datum/patron/new_patron = spawned.patron
+	if(old_patron != new_patron) // If the patron we selected first does not match the patron we end up with, display the message.
+		to_chat(spawned, span_warning("[old_patron.display_name ? old_patron.display_name : old_patron] holds no sway over me. I am a Shirleigh! The Envy's blood coarses through my veins. For better or for worse, [new_patron.display_name ? new_patron.display_name : new_patron] will always be within me."))
+
 /datum/job/lord/New()
 	. = ..()
 	if(SSmapping.config?.monarch_title)

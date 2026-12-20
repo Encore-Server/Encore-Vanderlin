@@ -69,7 +69,7 @@
 			span_notice("[user] begins to add [pack] to [src]..."), \
 			span_notice("I begin to add [pack] to [src]...") \
 		)
-		if(do_after(user, 3 SECONDS, src))
+		if(do_after(user, 1 SECONDS, src))
 			add_dye_pack(pack)
 
 		return
@@ -165,7 +165,7 @@
 				null, \
 				span_hear("I hear something moving in water.") \
 			)
-			if(do_after(user, 5 SECONDS, src))
+			if(do_after(user, 1 SECONDS, src))
 				if(href_list["type"] == "detail" && isitem(inserted))
 					var/obj/item/I = inserted
 					I.detail_color = active_color

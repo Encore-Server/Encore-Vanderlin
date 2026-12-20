@@ -312,3 +312,4 @@
 #define JOB_ADMIN_SHIRLEIGH_QUEEN "Queen of Etgard"
 #define JOB_ADMIN_SHIRLEIGH_KING "King of Etgard"
 #define JOB_ADMIN_SHIRLEIGH_LACKEY "Eternal Hand"
+#define JOB_ADMIN_SHIRLEIGH_QUEENSGUARD "Shirleighan Queensguard"
