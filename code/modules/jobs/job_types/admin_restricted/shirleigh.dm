@@ -131,8 +131,9 @@
 	pants = /obj/item/clothing/pants/trou/formal/shorts
 	shoes = /obj/item/clothing/shoes/courtphysician/female
 	belt = /obj/item/storage/belt/leather/exoticsilkbelt
-	beltl = /obj/item/weapon/sword/sabre/stalker
+	beltl = /obj/item/weapon/sword/short/silver/miserthorn
 	armor = /obj/item/clothing/armor/basiceast/crafteast
+	cloak = /obj/item/clothing/cloak/queen
 
 /datum/attribute_holder/sheet/job/shirleigh_lackey
 	raw_attribute_list = list(
@@ -250,8 +251,8 @@
 	belt = /obj/item/storage/belt/leather/plaquesilver
 	cloak = /obj/item/clothing/cloak/half/duelcape
 	gloves = /obj/item/clothing/gloves/angle/masterwork
-	beltl = /obj/item/weapon/scabbard/cudese
-	beltr = /obj/item/weapon/scabbard/sword/royal
+	beltl = /obj/item/storage/belt/pouch/bullets
+	beltr = /obj/item/weapon/sword/silver
 	backl = /obj/item/gun/ballistic/powder/wheellock/blunderbuss
 	backr = /obj/item/gun/ballistic/powder/musket
 	ring = /obj/item/clothing/ring/dragon_ring
@@ -261,4 +262,22 @@
 	glasses = /obj/item/clothing/face/spectacles/sglasses
 	shirt = /obj/item/clothing/armor/gambeson/heavy/colored
 	suit = /obj/item/clothing/armor/leather/jacket/leathercoat/duelcoat
-	backpack_contents = list(/obj/item/scomstone/bad = 1, /obj/item/reagent_containers/glass/bottle/aflask = 1, /obj/item/ammo_holder/bullet/bullets = 2, /obj/item/needle/blessed = 1)
+	backpack_contents = list(/obj/item/reagent_containers/glass/bottle/aflask = 1, /obj/item/needle/blessed = 1)
+
+/datum/outfit/shirleigh_lackey/queensguard
+	name = JOB_ADMIN_SHIRLEIGH_QUEENSGUARD
+	pants = /obj/item/clothing/pants/platelegs/shirleigh
+	shoes = /obj/item/clothing/shoes/boots/armor/shirleigh
+	belt = /obj/item/storage/belt/leather/plaquesilver
+	cloak = null
+	gloves = /obj/item/clothing/gloves/plate/shirleigh
+	beltr = /obj/item/weapon/sword/silver
+	backr = /obj/item/weapon/sword/long/greatsword/elfgsword
+	l_hand = /obj/item/weapon/polearm/halberd
+	r_hand = /obj/item/weapon/shield/tower/metal
+	head = /obj/item/clothing/head/helmet/visored/shirleigh/queensguard
+	mouth = null
+	mask = /obj/item/clothing/face/facemask/steel
+	glasses = /obj/item/clothing/face/spectacles/sglasses
+	shirt = /obj/item/clothing/armor/gambeson/heavy/colored
+	armor = /obj/item/clothing/armor/plate/shirleigh/queensguard

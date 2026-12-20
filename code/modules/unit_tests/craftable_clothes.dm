@@ -94,6 +94,10 @@ abstract types are automatically excluded.
 		/obj/item/clothing/gloves/plate/shirleigh,// mapped in only
 		/obj/item/clothing/shoes/boots/armor/shirleigh,// mapped in only
 
+		/obj/item/clothing/head/helmet/visored/shirleigh/queensguard,// event only
+		/obj/item/clothing/armor/plate/shirleigh/queensguard,// event only
+		/obj/item/clothing/cloak/queen,//event only
+
 		//stat rings
 		/obj/item/clothing/ring/statgemerald,
 		/obj/item/clothing/ring/statonyx,

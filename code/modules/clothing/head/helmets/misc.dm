@@ -846,3 +846,8 @@
 	resistance_flags = LAVA_PROOF | EXPLOSION_MOVE_PROOF | ACID_PROOF | FREEZE_PROOF | UNACIDABLE
 	max_integrity = ARMOR_INT_HELMET_BLACKSTEEL
 	armor_class = AC_MEDIUM
+
+//................. Shirleighan Helmet .............. //
+/obj/item/clothing/head/helmet/visored/shirleigh/queensguard
+	name = "shirleighan queensguard helm"
+	icon_state = "qg_helm"
