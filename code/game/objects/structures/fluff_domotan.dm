@@ -296,3 +296,101 @@
 /obj/effect/decal/border/rock/inner
 	icon = 'icons/roguetown/misc/domotan/borders.dmi'
 	icon_state = "rock_inner"
+
+/obj/structure/fluff/statue/gani
+	name = "statue of Gani"
+	icon = 'icons/roguetown/misc/domotan/effigy_32x64.dmi'
+	icon_state = "gani_statue"
+
+/obj/structure/fluff/statue/gani/g
+	icon_state = "gani_statue_g"
+
+/obj/structure/fluff/statue/mordsol
+	name = "statue of Mordsol"
+	icon = 'icons/roguetown/misc/domotan/effigy_32x64.dmi'
+	icon_state = "mordsol_statue"
+
+/obj/structure/fluff/statue/mordsol/g
+	icon_state = "mordsol_statue_g"
+
+/obj/structure/fluff/statue/akan
+	name = "statue of Akan"
+	icon = 'icons/roguetown/misc/domotan/effigy_128x128.dmi'
+	icon_state = "akan"
+	bound_width = 128
+	SET_BASE_PIXEL(-48, 0)
+
+/obj/structure/fluff/statue/akan/g
+	icon_state = "akan_g"
+
+/obj/structure/fluff/walldeco/walleye
+	name = "seeing eye"
+	desc = "It gazes with a cerulean glint, knowingly."
+	icon = 'icons/roguetown/misc/domotan/32x64.dmi'
+	icon_state = "walleye_on"
+	SET_BASE_PIXEL(-16, 0)
+
+/obj/structure/fluff/old_machine
+	name = "inoperable silo"
+	desc = "An old, decrepit machine."
+	icon = 'icons/roguetown/misc/domotan/machinery.dmi'
+	icon_state = "silo"
+	anchored = TRUE
+	density = TRUE
+	deconstructible = FALSE
+
+/obj/structure/fluff/old_machine/on
+	name = "ancient silo"
+	icon_state = "silo_on"
+
+/obj/structure/fluff/old_machine/on/Initialize()
+	. = ..()
+	set_light(3, 2, 1, l_color = COLOR_PALE_GREEN_GRAY)
+
+/obj/structure/fluff/old_machine/tanks
+	name = "inoperable gas tanks"
+	icon_state = "tanks"
+
+/obj/structure/fluff/old_machine/tanks/on
+	name = "ancient gas tanks"
+	icon_state = "tanks_on"
+
+/obj/structure/fluff/old_machine/tanks/on/Initialize()
+	. = ..()
+	set_light(3, 2, 1, l_color = COLOR_PALE_GREEN_GRAY)
+
+/obj/structure/fluff/old_machine/batteries
+	name = "inoperable batteries"
+	icon_state = "batteries"
+
+/obj/structure/fluff/old_machine/batteries/on
+	name = "ancient batteries"
+	icon_state = "batteries_on"
+
+/obj/structure/fluff/old_machine/batteries/on/Initialize()
+	. = ..()
+	set_light(3, 2, 1, l_color = COLOR_PALE_GREEN_GRAY)
+
+/obj/structure/fluff/old_machine/hub
+	name = "inoperable hub"
+	icon_state = "hub"
+
+/obj/structure/fluff/old_machine/hub/on
+	name = "ancient hub"
+	icon_state = "hub_on"
+
+/obj/structure/fluff/old_machine/hub/on/Initialize()
+	. = ..()
+	set_light(3, 2, 1, l_color = COLOR_PALE_GREEN_GRAY)
+
+/obj/structure/fluff/old_machine/tank
+	name = "inoperable storage tank"
+	icon_state = "tank"
+
+/obj/structure/fluff/old_machine/tank/on
+	name = "ancient storage tank"
+	icon_state = "tank_on"
+
+/obj/structure/fluff/old_machine/tank/on/Initialize()
+	. = ..()
+	set_light(3, 2, 1, l_color = COLOR_PALE_GREEN_GRAY)
