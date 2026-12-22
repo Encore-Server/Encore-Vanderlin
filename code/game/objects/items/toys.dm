@@ -87,7 +87,6 @@
 /obj/item/toy/cards
 	resistance_flags = FLAMMABLE
 	max_integrity = 50
-	var/parentdeck = null
 	var/deckstyle = "syndicate"
 	var/card_hitsound = null
 	var/card_force = 0
@@ -98,13 +97,31 @@
 	w_class = WEIGHT_CLASS_TINY
 
 /obj/item/toy/cards/suicide_act(mob/living/carbon/user)
-	user.visible_message(span_suicide("[user] is slitting [user.p_their()] wrists with \the [src]! It looks like [user.p_they()] [user.p_have()] a crummy hand!"))
+	user.visible_message(span_suicide("[user] is slitting [user.p_their()] wrists with the [src]! It looks like [user.p_they()] [user.p_have()] a crummy hand!"))
 	playsound(src, 'sound/blank.ogg', 50, TRUE)
 	return BRUTELOSS
 
 /obj/item/toy/cards/proc/apply_card_vars(obj/item/toy/cards/newobj, obj/item/toy/cards/sourceobj) // Applies variables for supporting multiple types of card deck
 	if(!istype(sourceobj))
 		return
+
+/obj/item/toy/cards/MouseDrop(atom/over_object)
+	. = ..()
+	var/mob/living/M = usr
+	if(!istype(M) || !(M.mobility_flags & MOBILITY_PICKUP))
+		return
+	if(Adjacent(usr))
+		if(over_object == M && loc != M)
+			M.put_in_hands(src)
+			to_chat(usr, span_notice("I pick up the [src]."))
+
+		else if(istype(over_object, /atom/movable/screen/inventory/hand))
+			var/atom/movable/screen/inventory/hand/H = over_object
+			if(M.putItemFromInventoryInHandIfPossible(src, H.held_index))
+				to_chat(usr, span_notice("I pick up the [src]."))
+
+	else
+		to_chat(usr, span_warning("I can't reach it from here!"))
 
 /obj/item/toy/cards/deck
 	name = "deck of cards"
@@ -138,22 +155,31 @@
 
 //ATTACK HAND IGNORING PARENT RETURN VALUE
 //ATTACK HAND NOT CALLING PARENT
-/obj/item/toy/cards/deck/attack_hand(mob/user)
+/obj/item/toy/cards/deck/attack_hand(mob/user, list/modifiers)
+	if (HAS_TRAIT(user, TRAIT_BLACKLEG))
+		if LAZYACCESS(modifiers, RIGHT_CLICK)
+			draw_card(user, length(cards))
+			to_chat(user, span_notice("I discreetly draw from the bottom of the deck."))
+			record_featured_stat(FEATURED_STATS_CRIMINALS, user)
+			record_round_statistic(STATS_GAMES_RIGGED)
+			return
 	draw_card(user)
 
-/obj/item/toy/cards/deck/proc/draw_card(mob/user)
+/obj/item/toy/cards/deck/proc/draw_card(mob/user, selection = 1)
 	if(isliving(user))
 		var/mob/living/L = user
 		if(!(L.mobility_flags & MOBILITY_PICKUP))
 			return
 	var/choice = null
-	if(cards.len == 0)
-		to_chat(user, span_warning("There are no more cards to draw!"))
+	if(length(cards) < selection)
+		if (length(cards) < 1)
+			to_chat(user, span_warning("There are no more cards to draw!"))
+		else
+			selection -= 1
 		return
 	var/obj/item/toy/cards/singlecard/H = new/obj/item/toy/cards/singlecard(user.loc)
-	choice = cards[1]
+	choice = cards[selection]
 	H.cardname = choice
-	H.parentdeck = src
 	var/O = src
 	H.apply_card_vars(H,O)
 	cards -= choice
@@ -171,13 +197,21 @@
 		icon_state = "deck_[deckstyle]_half"
 	else if(card_num > 6)
 		icon_state = "deck_[deckstyle]_low"
-	else if(card_num == 0)
-		icon_state = "deck_[deckstyle]_empty"
+	else if(card_num < 1)
+		qdel(src)
 
 /obj/item/toy/cards/deck/attack_self(mob/user, list/modifiers)
 	if(cooldown < world.time - 50)
+		var/outcome = tgui_alert(user, "Shuffle, split, or fan the deck?", src, list("Fan", "Split", "Shuffle"))
+		switch(outcome)
+			if("Fan")
+				fan_deck(user)
+				return
+			if("Split")
+				split_deck(user)
+				return
 		if(HAS_TRAIT(user, TRAIT_BLACKLEG))
-			var/outcome = tgui_alert(user, "How do you want to shuffle the deck?","ILIOPE", list("False Shuffle","Force Top Card","Play fair"))
+			outcome = browser_input_list(user, "How do you want to shuffle the deck?", "ILIOPE", list("False Shuffle","Force Top Card","Faro Shuffle","Reverse the Deck","Play fair"))
 			switch(outcome)
 				if("False Shuffle")
 					record_featured_stat(FEATURED_STATS_CRIMINALS, user)
@@ -187,19 +221,61 @@
 					record_featured_stat(FEATURED_STATS_CRIMINALS, user)
 					record_round_statistic(STATS_GAMES_RIGGED)
 					user.set_machine(src)
-					interact(user)
+					force_card(user)
+				if("Faro Shuffle")
+					record_featured_stat(FEATURED_STATS_CRIMINALS, user)
+					record_round_statistic(STATS_GAMES_RIGGED)
+					faro_shuffle(user)
+					to_chat(user, span_notice("I expertly interleave the cards."))
+				if("Reverse the Deck")
+					record_featured_stat(FEATURED_STATS_CRIMINALS, user)
+					record_round_statistic(STATS_GAMES_RIGGED)
+					reverse_deck()
+					to_chat(user, span_notice("I carefully shuffle the cards to perfectly reverse their order."))
 				if("Play fair")
 					to_chat(user, span_notice("I, in a surprising show of good faith, shuffle the deck fairly."))
-					cards = shuffle(cards)
+					riffle_shuffle()
 		else
 			to_chat(user, span_notice("I shuffle the deck."))
-			cards = shuffle(cards)
+			riffle_shuffle()
 		user.visible_message(span_notice("[user] shuffles the deck."))
 		playsound(src, 'sound/blank.ogg', 50, TRUE)
 		cooldown = world.time
 
-/obj/item/toy/cards/deck/interact(mob/user)
-	. = ..()
+/obj/item/toy/cards/deck/proc/fan_deck(mob/user)
+	var/obj/item/toy/cards/cardhand/new_hand = new /obj/item/toy/cards/cardhand(loc)
+	new_hand.currenthand = new_hand.currenthand.Cut()
+	new_hand.currenthand += cards
+	to_chat(user, span_notice("I fan out the deck into a hand of cards."))
+	qdel(src)
+	if(!user.put_in_active_hand(new_hand))
+		user.dropItemToGround(new_hand)
+	new_hand.update_appearance(UPDATE_ICON_STATE)
+
+/obj/item/toy/cards/deck/proc/split_deck(mob/user)
+	var/obj/item/toy/cards/deck/new_deck = new /obj/item/toy/cards/deck(loc)
+	var/decklen = length(cards)
+	new_deck.cards = new_deck.cards.Cut()
+	new_deck.cards += cards.Copy(floor(decklen / 2) + 1)
+	cards.Cut(floor(decklen / 2) + 1)
+	if(!user.put_in_inactive_hand(new_deck))
+		user.dropItemToGround(new_deck)
+	new_deck.update_appearance(UPDATE_ICON_STATE)
+
+/obj/item/toy/cards/deck/proc/riffle_shuffle()
+	var/list/aux_list = list()
+	for (var/i = 1 to length(cards))
+		aux_list += rand()
+	aux_list = sortList(aux_list)
+	for (var/i = 1 to length(cards))
+		aux_list[i] = (aux_list[i] * 2) %% 1
+	for (var/i = 1 to length(cards))
+		while (i > 1 && aux_list[i - 1] > aux_list[i])
+			aux_list.Swap(i, i - 1)
+			cards.Swap(i, i - 1)
+			i -= 1
+
+/obj/item/toy/cards/deck/proc/force_card(mob/user)
 	var/dat = "The deck has<BR>"
 	for(var/t in cards)
 		dat += "<A href='byond://?src=[REF(src)];pick=[t]'>A [t].</A><BR>"
@@ -207,6 +283,21 @@
 	var/datum/browser/popup = new(user, "deck", "Which card to force?", 400, 240)
 	popup.set_content(dat)
 	popup.open()
+
+/obj/item/toy/cards/deck/proc/faro_shuffle(mob/user)
+	var/outcome = tgui_alert(user, "Shuffle IN or OUT?","ILIOPE", list("OUT", "IN"))
+	var/in_or_out = (outcome == "OUT")
+	var/deck_length = length(cards)
+	var/stack = cards.Copy(ceil((deck_length + 1) / 2), deck_length) //take the latter half of the deck
+	for (var/i = 1 to floor(deck_length / 2)) //perfectly interleaf the cards
+		var/j = floor(deck_length / 2) - i + 1
+		cards[2 * j - in_or_out] = cards[j]
+	for (var/i = 1 to length(stack))
+		cards[2 * i - 1 + in_or_out] = stack[i]
+
+/obj/item/toy/cards/deck/proc/reverse_deck()
+	for (var/i = 1 to floor(length(cards) / 2))
+		cards.Swap(i, length(cards) - i + 1)
 
 /obj/item/toy/cards/deck/Topic(href, href_list)
 	if(..())
@@ -226,52 +317,51 @@
 		return
 
 /obj/item/toy/cards/deck/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
+	if (!istype(tool, /obj/item/toy/cards))
+		return
+	if(!user.temporarilyRemoveItemFromInventory(tool))
+		to_chat(user, span_warning("The [tool] is stuck to your hand, you can't add it to the deck!"))
+		return ITEM_INTERACT_BLOCKING
+
 	if(istype(tool, /obj/item/toy/cards/singlecard))
 		var/obj/item/toy/cards/singlecard/SC = tool
-		if(SC.parentdeck == src)
-			if(!user.temporarilyRemoveItemFromInventory(SC))
-				to_chat(user, span_warning("The card is stuck to your hand, you can't add it to the deck!"))
-				return ITEM_INTERACT_BLOCKING
-			cards += SC.cardname
-			user.visible_message(span_notice("[user] adds a card to the bottom of the deck."), span_notice("I add the card to the bottom of the deck."))
+		if (add_cards(user, modifiers, SC, list(SC.cardname)))
 			qdel(SC)
-		else
-			to_chat(user, span_warning("I can't mix cards from other decks!"))
-		update_appearance(UPDATE_ICON_STATE)
-		return ITEM_INTERACT_SUCCESS
+			update_appearance(UPDATE_ICON_STATE)
+			return ITEM_INTERACT_SUCCESS
 
 	if(istype(tool, /obj/item/toy/cards/cardhand))
 		var/obj/item/toy/cards/cardhand/CH = tool
-		if(CH.parentdeck == src)
-			if(!user.temporarilyRemoveItemFromInventory(CH))
-				to_chat(user, span_warning("The hand of cards is stuck to your hand, you can't add it to the deck!"))
-				return ITEM_INTERACT_BLOCKING
-			cards += CH.currenthand
-			user.visible_message(span_notice("[user] puts [user.p_their()] hand of cards in the deck."), span_notice("I put the hand of cards in the deck."))
+		if (add_cards(user, modifiers, CH, CH.currenthand))
 			qdel(CH)
-		else
-			to_chat(user, span_warning("I can't mix cards from other decks!"))
-		update_appearance(UPDATE_ICON_STATE)
-		return ITEM_INTERACT_SUCCESS
+			update_appearance(UPDATE_ICON_STATE)
+			return ITEM_INTERACT_SUCCESS
 
-/obj/item/toy/cards/deck/MouseDrop(atom/over_object)
-	. = ..()
-	var/mob/living/M = usr
-	if(!istype(M) || !(M.mobility_flags & MOBILITY_PICKUP))
-		return
-	if(Adjacent(usr))
-		if(over_object == M && loc != M)
-			M.put_in_hands(src)
-			to_chat(usr, span_notice("I pick up the deck."))
+	if (istype(tool, /obj/item/toy/cards/deck))
+		var/obj/item/toy/cards/deck/deck2 = tool
+		if (add_cards(user, modifiers, deck2, deck2.cards))
+			qdel(deck2)
+			update_appearance(UPDATE_ICON_STATE)
+			return ITEM_INTERACT_SUCCESS
 
-		else if(istype(over_object, /atom/movable/screen/inventory/hand))
-			var/atom/movable/screen/inventory/hand/H = over_object
-			if(M.putItemFromInventoryInHandIfPossible(src, H.held_index))
-				to_chat(usr, span_notice("I pick up the deck."))
-
-	else
-		to_chat(usr, span_warning("I can't reach it from here!"))
-
+/obj/item/toy/cards/deck/proc/add_cards(mob/user, list/modifiers, obj/item/toy/cards/source, list/new_cards)
+	var/outcome
+	if (length(cards) + length(new_cards) > 52)
+		outcome = tgui_alert(user, "The resulting deck would have too many cards, are you sure?", "Confirm", list("YES", "NO"))
+		if (outcome == "NO")
+			return FALSE
+	for (var/card = 1 to length(cards))
+		if (new_cards.Find(cards[card]))
+			outcome = tgui_alert(user, "The resulting deck would have duplicate cards, are you sure?", "Confirm", list("YES", "NO"))
+			if (outcome == "NO")
+				return FALSE
+			break
+	if LAZYACCESS(modifiers, RIGHT_CLICK)
+		cards.Insert(1, new_cards)
+		user.visible_message(span_notice("[user] adds the [source] to the top of the deck."), span_notice("I add the [source] to the top of the deck."))
+		return TRUE
+	cards += new_cards
+	user.visible_message(span_notice("[user] adds the [source] to the bottom of the deck."), span_notice("I add the [source] to the bottom of the deck."))
 
 
 /obj/item/toy/cards/cardhand
@@ -285,11 +375,33 @@
 
 
 /obj/item/toy/cards/cardhand/attack_self(mob/user, list/modifiers)
+	fan_hand(user)
+
+/obj/item/toy/cards/cardhand/proc/fan_hand(mob/user)
+	var/obj/item/toy/cards/deck/new_deck = new /obj/item/toy/cards/deck(loc)
+	new_deck.cards = new_deck.cards.Cut()
+	new_deck.cards += currenthand
+	to_chat(user, span_notice("I collapse the hand of cards into a stack."))
+	qdel(src)
+	if(!user.put_in_active_hand(new_deck))
+		user.dropItemToGround(new_deck)
+	new_deck.update_appearance(UPDATE_ICON_STATE)
+
+/obj/item/toy/cards/cardhand/examine(mob/user)
+	. = ..()
+	user.set_machine(src)
+	pick_card(user)
+
+/obj/item/toy/cards/cardhand/attack_hand(mob/user, list/modifiers)
 	user.set_machine(src)
 	interact(user)
 
 /obj/item/toy/cards/cardhand/interact(mob/user)
 	. = ..()
+	user.set_machine(src)
+	pick_card(user)
+
+/obj/item/toy/cards/cardhand/proc/pick_card(mob/user)
 	var/dat = "You have:<BR>"
 	for(var/t in currenthand)
 		dat += "<A href='byond://?src=[REF(src)];pick=[t]'>A [t].</A><BR>"
@@ -297,7 +409,6 @@
 	var/datum/browser/popup = new(user, "cardhand", "Hand of Cards", 400, 240)
 	popup.set_content(dat)
 	popup.open()
-
 
 /obj/item/toy/cards/cardhand/Topic(href, href_list)
 	if(..())
@@ -309,27 +420,20 @@
 		return
 	var/O = src
 	if(href_list["pick"])
-		if (cardUser.is_holding(src))
+		if (cardUser.is_holding(src) || isturf(loc) && can_interact(cardUser))
 			var/choice = href_list["pick"]
 			var/obj/item/toy/cards/singlecard/C = new/obj/item/toy/cards/singlecard(cardUser.loc)
 			currenthand -= choice
-			C.parentdeck = parentdeck
 			C.cardname = choice
 			C.apply_card_vars(C,O)
 			C.pickup(cardUser)
 			cardUser.put_in_hands(C)
-			cardUser.visible_message(span_notice("[cardUser] draws a card from [cardUser.p_their()] hand."), span_notice("I take the [C.cardname] from your hand."))
+			cardUser.visible_message(span_notice("[cardUser] draws a card from [cardUser.p_their()] hand."), span_notice("I take the [C.cardname] from my hand."))
 
 			interact(cardUser)
-			if(length(currenthand) < 3)
-				icon_state = "[deckstyle]_hand2"
-			else if(length(currenthand) < 4)
-				icon_state = "[deckstyle]_hand3"
-			else if(length(currenthand) < 5)
-				icon_state = "[deckstyle]_hand4"
+			update_appearance(UPDATE_ICON_STATE)
 			if(length(currenthand) == 1)
 				var/obj/item/toy/cards/singlecard/N = new/obj/item/toy/cards/singlecard(loc)
-				N.parentdeck = parentdeck
 				N.cardname = currenthand[1]
 				N.apply_card_vars(N,O)
 				qdel(src)
@@ -340,27 +444,23 @@
 		return
 
 /obj/item/toy/cards/cardhand/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
-	if(!istype(tool, /obj/item/toy/cards/singlecard))
-		return NONE
+	if (istype(tool, /obj/item/toy/cards/cardhand))
+		var/obj/item/toy/cards/cardhand/hand2 = tool
+		currenthand += hand2.currenthand
+		user.visible_message(span_notice("[user] adds some cards to [user.p_their()] hand."), span_notice("I add some cards to my hand."))
+		qdel(hand2)
+		interact(user)
+		update_appearance(UPDATE_ICON_STATE)
+		return ITEM_INTERACT_SUCCESS
 
-	var/obj/item/toy/cards/singlecard/card = tool
-
-	if(card.parentdeck != parentdeck)
-		to_chat(user, span_warning("I can't mix cards from other decks!"))
-		return ITEM_INTERACT_BLOCKING
-
-	currenthand += card.cardname
-	user.visible_message(span_notice("[user] adds a card to [user.p_their()] hand."), span_notice("I add the [card.cardname] to your hand."))
-	qdel(card)
-	interact(user)
-	if(length(currenthand) > 4)
-		icon_state = "[deckstyle]_hand5"
-	else if(length(currenthand) > 3)
-		icon_state = "[deckstyle]_hand4"
-	else if(length(currenthand) > 2)
-		icon_state = "[deckstyle]_hand3"
-
-	return ITEM_INTERACT_SUCCESS
+	if(istype(tool, /obj/item/toy/cards/singlecard))
+		var/obj/item/toy/cards/singlecard/card = tool
+		currenthand += card.cardname
+		user.visible_message(span_notice("[user] adds a card to [user.p_their()] hand."), span_notice("I add the [card.cardname] to my hand."))
+		qdel(card)
+		interact(user)
+		update_appearance(UPDATE_ICON_STATE)
+		return ITEM_INTERACT_SUCCESS
 
 /obj/item/toy/cards/cardhand/apply_card_vars(obj/item/toy/cards/newobj,obj/item/toy/cards/sourceobj)
 	..()
@@ -373,6 +473,15 @@
 	newobj.card_throw_range = sourceobj.card_throw_range
 	newobj.card_attack_verb = sourceobj.card_attack_verb
 	newobj.resistance_flags = sourceobj.resistance_flags
+
+/obj/item/toy/cards/cardhand/update_icon_state()
+	. = ..()
+	if (length(currenthand) < 1)
+		qdel(src)
+	else if(length(currenthand) < 5)
+		icon_state = "[deckstyle]_hand[length(currenthand)]"
+	else
+		icon_state = "[deckstyle]_hand5"
 
 /obj/item/toy/cards/singlecard
 	name = "card"
@@ -421,36 +530,22 @@
 /obj/item/toy/cards/singlecard/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
 	if(istype(tool, /obj/item/toy/cards/singlecard))
 		var/obj/item/toy/cards/singlecard/C = tool
-		if(C.parentdeck == parentdeck)
-			var/obj/item/toy/cards/cardhand/H = new/obj/item/toy/cards/cardhand(user.loc)
-			H.currenthand += C.cardname
-			H.currenthand += cardname
-			H.parentdeck = C.parentdeck
-			H.apply_card_vars(H,C)
-			to_chat(user, span_notice("I combine the [C.cardname] and the [cardname] into a hand."))
-			qdel(C)
-			qdel(src)
-			H.pickup(user)
-			user.put_in_active_hand(H)
-		else
-			to_chat(user, span_warning("I can't mix cards from other decks!"))
+		var/obj/item/toy/cards/cardhand/H = new/obj/item/toy/cards/cardhand(loc)
+		H.currenthand += C.cardname
+		H.currenthand += cardname
+		H.apply_card_vars(H,C)
+		to_chat(user, span_notice("I combine the [C.cardname] and the [cardname] into a hand."))
+		qdel(C)
+		qdel(src)
 		return ITEM_INTERACT_SUCCESS
 
 	if(istype(tool, /obj/item/toy/cards/cardhand))
 		var/obj/item/toy/cards/cardhand/H = tool
-		if(H.parentdeck == parentdeck)
-			H.currenthand += cardname
-			user.visible_message(span_notice("[user] adds a card to [user.p_their()] hand."), span_notice("I add the [cardname] to your hand."))
-			qdel(src)
-			H.interact(user)
-			if(length(H.currenthand) > 4)
-				H.icon_state = "[deckstyle]_hand5"
-			else if(length(H.currenthand) > 3)
-				H.icon_state = "[deckstyle]_hand4"
-			else if(length(H.currenthand) > 2)
-				H.icon_state = "[deckstyle]_hand3"
-		else
-			to_chat(user, span_warning("I can't mix cards from other decks!"))
+		H.currenthand += cardname
+		user.visible_message(span_notice("[user] adds a card to [user.p_their()] hand."), span_notice("I add the [cardname] to mys hand."))
+		qdel(src)
+		H.interact(user)
+		H.update_appearance(UPDATE_ICON_STATE)
 		return ITEM_INTERACT_SUCCESS
 
 /obj/item/toy/cards/singlecard/attack_self(mob/living/carbon/human/user, list/modifiers)
