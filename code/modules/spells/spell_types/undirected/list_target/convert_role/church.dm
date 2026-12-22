@@ -72,7 +72,7 @@
 		devotion.grant_to(cast_on)
 
 /datum/action/cooldown/spell/undirected/list_target/convert_role/church/churchling
-	name = "Recruit Churchling"
+	name = "Recruit Neophyte"
 	button_icon_state = "recruit_acolyte"
 
 	new_role = JOB_CHURCHLING

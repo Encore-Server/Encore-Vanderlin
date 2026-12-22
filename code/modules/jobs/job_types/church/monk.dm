@@ -101,13 +101,16 @@
 
 /datum/job/monk
 	title = JOB_ACOLYTE
+	alt_titles = list("Cleric", "Deacon", "Shaman", "Ustad", "Kannushi", "Bhikkhu")
 	unique_alt_honororary = TRUE
 	alt_honorary = list("Brother")
 	alt_honorary_female = list("Sister")
-	tutorial = "Chores, exercise, prayer... and more chores. \
-	You are a humble acolyte at the temple on Domotan Island, \
-	not yet a trained guardian or an ordained priest. \
-	But who else would keep the fires lit and the floors clean?"
+	tutorial = "A true member of the Katholikos in good standing, \
+	You are an Acolyte - one of the spiritual shepherds of the Goblet, \
+	tending to the needs of the faithful wherever you may so reside. \
+	Your connection to the Aspects is powerful, and you wield the most potent of \
+	your patron's miracles. Tend to the faithful, tend to the cathedral, \
+	and do as your Bishop asks of you."
 	department_flag = CHURCHMEN
 	job_flags = (JOB_ANNOUNCE_ARRIVAL | JOB_SHOW_IN_CREDITS | JOB_EQUIP_RANK | JOB_NEW_PLAYER_JOINABLE)
 	display_order = JDO_MONK

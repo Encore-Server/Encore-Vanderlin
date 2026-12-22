@@ -248,6 +248,7 @@
 
 
 #define JOB_SQUIRE "Squire"
+#define JOB_CHURCHLING "Neophyte"
 #define JOB_SMITHY_APP "Smithy Apprentice"
 #define JOB_MAGIC_APP "Magician Apprentice"
 #define JOB_SERVANT "Servant"
@@ -281,7 +282,6 @@
 
 #define JOB_INNKEEP_SON "Tavern Assistant"
 #define JOB_ORPHAN "Orphan"
-#define JOB_CHURCHLING "Churchling"
 #define JOB_SOILCHILD "Soilchild"
 
 

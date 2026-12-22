@@ -269,6 +269,7 @@ GLOBAL_PROTECT(peasant_positions_paths)//Direct paths used primarily for housing
 
 GLOBAL_LIST_INIT(apprentices_positions, list(
 	/datum/job/squire::title,
+	/datum/job/churchling::title,
 	/datum/job/bapprentice::title,
 	/datum/job/mageapprentice::title,
 	/datum/job/servant::title,
@@ -281,7 +282,6 @@ GLOBAL_PROTECT(apprentices_positions)
 GLOBAL_LIST_INIT(youngfolk_positions, list(
 	/datum/job/innkeep_son::title,
 	/datum/job/orphan::title,
-	/datum/job/churchling::title,
 	/datum/job/soilchild::title,
 ))
 GLOBAL_PROTECT(youngfolk_positions)

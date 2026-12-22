@@ -14,10 +14,10 @@
 
 /datum/job/churchling
 	title = JOB_CHURCHLING
-	tutorial = "Your family were zealots. \
-	They scolded you with a studded belt and prayed like sinners \
-	every waking hour of the day they weren’t toiling in the fields. \
-	You escaped them by becoming a churchling-- and a guaranteed education isn't so bad."
+	tutorial = "Brand new to the ranks of the Katholikos, you've \
+	taken your first steps towards becoming a true Acolyte, rather than wield a sword as a Templar. \
+	Look toward the Acolytes to guide your steps; for how to dedicate yourself to the Aspects, \
+	how to tend to the needs of the faithful, and how to tend to the grounds of the cathedral."
 	department_flag = YOUNGFOLK
 	job_flags = (JOB_ANNOUNCE_ARRIVAL | JOB_SHOW_IN_CREDITS | JOB_EQUIP_RANK | JOB_NEW_PLAYER_JOINABLE)
 	display_order = JDO_CHURCHLING
