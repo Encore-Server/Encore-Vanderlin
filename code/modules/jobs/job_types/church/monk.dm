@@ -36,10 +36,21 @@
 		/datum/attribute/skill/magic/arcane = 40,
 	)
 
+/datum/attribute_holder/sheet/job/acolyte/patron/visires
+	raw_attribute_list = list(
+		/datum/attribute/skill/labor/butchering = 20,
+		/datum/attribute/skill/craft/cooking = 10,
+		/datum/attribute/skill/misc/athletics = 20,
+		/datum/attribute/skill/misc/climbing = 20,
+		/datum/attribute/skill/craft/bombs = 30
+	)
+
 /datum/attribute_holder/sheet/job/acolyte/patron/pomette
 	raw_attribute_list = list(
 		/datum/attribute/skill/misc/music = 20,
-		/datum/attribute/skill/craft/alchemy = 10
+		/datum/attribute/skill/craft/alchemy = 10,
+		/datum/attribute/skill/labor/farming = 20,
+		/datum/attribute/skill/craft/cooking = 20
 	)
 
 /datum/attribute_holder/sheet/job/acolyte/patron/akan
@@ -106,7 +117,7 @@
 	alt_honorary = list("Brother")
 	alt_honorary_female = list("Sister")
 	tutorial = "A true member of the Katholikos in good standing, \
-	You are an Acolyte - one of the spiritual shepherds of the Goblet, \
+	you are an Acolyte - one of the spiritual shepherds of the Goblet, \
 	tending to the needs of the faithful wherever you may so reside. \
 	Your connection to the Aspects is powerful, and you wield the most potent of \
 	your patron's miracles. Tend to the faithful, tend to the cathedral, \
@@ -152,6 +163,7 @@
 
 	switch(spawned.patron?.type)
 		if(/datum/patron/divine/visires)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/acolyte/patron/visires)
 			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatMonk.ogg'
 		if(/datum/patron/divine/pomette)
 			ADD_TRAIT(spawned, TRAIT_BEAUTIFUL, TRAIT_GENERIC)

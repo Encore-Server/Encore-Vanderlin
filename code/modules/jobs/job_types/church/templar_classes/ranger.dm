@@ -22,7 +22,10 @@
 /datum/attribute_holder/sheet/job/templar/ranger/patron/visires
 	raw_attribute_list = list(
 		/datum/attribute/skill/labor/butchering = 20,
-		/datum/attribute/skill/craft/cooking = 20
+		/datum/attribute/skill/craft/cooking = 20,
+		/datum/attribute/skill/misc/athletics = 10,
+		/datum/attribute/skill/misc/climbing = 10,
+		/datum/attribute/skill/craft/bombs = 20
 	)
 
 /datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword

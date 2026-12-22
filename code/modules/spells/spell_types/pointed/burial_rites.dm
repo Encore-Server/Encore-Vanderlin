@@ -1,6 +1,6 @@
 /datum/action/cooldown/spell/burial_rites
 	name = "Burial Rites"
-	desc = ""
+	desc = "Concecrate a grave after the burial of a living creature, granting it Valdala's blessing; protecting it from graverobbers, and granting undead their final rest."
 	button_icon_state = "consecrateburial"
 	sound = 'sound/magic/churn.ogg'
 	has_visual_effects = FALSE
