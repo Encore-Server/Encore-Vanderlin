@@ -49,9 +49,9 @@
 
 /datum/job/advclass/pilgrim/rare/minermaster
 	title = "Master Miner"
-	tutorial = "Hardy dwarves who dedicated their entire life to a singular purpose: \
+	tutorial = "Hardy laborers who dedicated their entire life to a singular purpose: \
 	the acquisition of ore, precious stones, and anything deep below the mines."
-	allowed_races = RACES_PLAYER_NONDISCRIMINATED
+	allowed_races = RACES_PLAYER_ALL
 	outfit = /datum/outfit/pilgrim/minermaster
 	total_positions = 99
 	spawn_positions = 99
