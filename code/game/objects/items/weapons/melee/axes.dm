@@ -177,6 +177,8 @@
 	desc = "An axe forged of silver with a small amulet attached, a favoured weapon of the Nortic faithful who join the Inquisition."
 	icon = 'icons/roguetown/weapons/32/psydonite.dmi'
 	icon_state = "psyaxe"
+	force = DAMAGE_AXE + 5
+	force_wielded = DAMAGE_HEAVYAXE_WIELD
 	max_blade_int = 240
 	minstr = 6
 
