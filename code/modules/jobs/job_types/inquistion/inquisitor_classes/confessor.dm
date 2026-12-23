@@ -73,11 +73,11 @@
 /datum/job/advclass/sacrestant/confessor/on_roundstart(mob/living/carbon/human/spawned, client/player_client)
 	. = ..()
 
-	var/static/list/weapons = list("Blessed Katholikon Dagger", "Katholikon Handmace", "Katholikon Shortsword")
+	var/static/list/weapons = list("Katholikon Dagger", "Katholikon Handmace", "Katholikon Shortsword")
 	var/weapon_choice = browser_input_list(spawned, "CHOOSE YOUR WEAPON.", "TAKE UP THE KATHOLIKON'S ARMS.", weapons)
 
 	switch(weapon_choice)
-		if("Blessed Katholikon Dagger")
+		if("Katholikon Dagger")
 			spawned.put_in_hands(new /obj/item/weapon/knife/dagger/silver/angros(get_turf(spawned)), TRUE)
 			spawned.equip_to_slot_or_del(new /obj/item/weapon/scabbard/knife, ITEM_SLOT_BACK_R, TRUE)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/confessor/knives)
