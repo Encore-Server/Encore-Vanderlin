@@ -17,7 +17,6 @@
 
 	allowed_ages = list(AGE_ADULT, AGE_MIDDLEAGED, AGE_OLD, AGE_IMMORTAL)
 	allowed_races = RACES_LESS_DISCRIMINATED
-	blacklisted_species = list(SPEC_ID_HALFLING)
 	give_bank_account = 30
 	knows_the_town = TRUE
 	known_by_the_town = TRUE
@@ -91,8 +90,6 @@
 	outfit = /datum/outfit/forestguard/infantry
 	category_tags = list(CTAG_FORGARRISON)
 	allowed_ages = list(AGE_ADULT, AGE_MIDDLEAGED, AGE_OLD, AGE_IMMORTAL)
-	blacklisted_species = list(SPEC_ID_HALFLING, SPEC_ID_KOBOLD, SPEC_ID_KOBOLD_FORMIKRAG)
-
 	attribute_sheet = /datum/attribute_holder/sheet/job/forestguard/infantry
 
 	traits = list(
@@ -145,8 +142,6 @@
 	outfit = /datum/outfit/forestguard/ranger
 	category_tags = list(CTAG_FORGARRISON)
 	allowed_ages = list(AGE_ADULT, AGE_MIDDLEAGED, AGE_OLD, AGE_IMMORTAL)
-	blacklisted_species = list(SPEC_ID_HALFLING, SPEC_ID_KOBOLD, SPEC_ID_KOBOLD_FORMIKRAG)
-
 	attribute_sheet = /datum/attribute_holder/sheet/job/forestguard/ranger
 
 	traits = list(
@@ -198,8 +193,6 @@
 	outfit = /datum/outfit/forestguard/reaver
 	category_tags = list(CTAG_FORGARRISON)
 	allowed_ages = list(AGE_ADULT, AGE_MIDDLEAGED, AGE_OLD, AGE_IMMORTAL)
-	blacklisted_species = list(SPEC_ID_HALFLING, SPEC_ID_KOBOLD, SPEC_ID_KOBOLD_FORMIKRAG)
-
 	attribute_sheet = /datum/attribute_holder/sheet/job/forestguard/reaver
 
 	traits = list(
@@ -260,7 +253,6 @@
 	outfit = /datum/outfit/forestguard/ruffian
 	category_tags = list(CTAG_FORGARRISON)
 	allowed_races = list(SPEC_ID_KOBOLD, SPEC_ID_KOBOLD_FORMIKRAG)
-
 	attribute_sheet = /datum/attribute_holder/sheet/job/forestguard/rat
 
 	traits = list(
