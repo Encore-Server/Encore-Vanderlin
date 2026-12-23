@@ -387,6 +387,10 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 	name = JOB_CHURCHLING
 	jobs_to_spawn = list(JOB_CHURCHLING)
 
+/obj/effect/landmark/start/initiate
+	name = JOB_INITIATE
+	jobs_to_spawn = list(JOB_INITIATE)
+
 /obj/effect/landmark/start/orphan
 	name = JOB_ORPHAN
 	jobs_to_spawn = list(JOB_ORPHAN)

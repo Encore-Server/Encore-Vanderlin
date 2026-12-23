@@ -6,6 +6,7 @@
 		STAT_INTELLIGENCE = -1,
 		/datum/attribute/skill/combat/wrestling = 30,
 		/datum/attribute/skill/combat/unarmed = 30,
+		/datum/attribute/skill/combat/polearms = 20,
 		/datum/attribute/skill/misc/swimming = 30,
 		/datum/attribute/skill/misc/climbing = 30,
 		/datum/attribute/skill/misc/athletics = 30,
@@ -31,7 +32,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/akan
@@ -46,7 +47,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/gani
@@ -61,7 +62,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/valdala
@@ -76,7 +77,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/erdl
@@ -95,7 +96,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/mordsol
@@ -109,7 +110,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/golerkanh
@@ -123,7 +124,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(30, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/iliope
@@ -140,7 +141,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/pomette
@@ -155,7 +156,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/attribute_holder/sheet/job/templar/pugilist/patron/mjallidhorn
@@ -168,7 +169,7 @@
 		STAT_PERCEPTION = 1,
 	)
 	clamped_adjustment = list(
-		/datum/attribute/skill/combat/polearms = list(30, 30)
+		/datum/attribute/skill/combat/polearms = list(20, 40)
 	)
 
 /datum/job/advclass/templar/pugilist
@@ -218,7 +219,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/visires/quarterstaff)
 		if(/datum/patron/divine/akan)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/akan)
@@ -249,7 +250,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/akan/quarterstaff)
 
 			var/static/list/selectable_books = list(
@@ -294,7 +295,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/gani/quarterstaff)
 		if(/datum/patron/divine/valdala)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/valdala)
@@ -326,7 +327,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/valdala/quarterstaff)
 		if(/datum/patron/divine/erdl)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/erdl)
@@ -358,10 +359,10 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/erdl/quarterstaff)
 				if("Plaguebearer Sickles (Knives)")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/erdl/knives)
 					ADD_TRAIT(spawned, TRAIT_DUALWIELDER, TRAIT_GENERIC)
 		if(/datum/patron/divine/pomette)
@@ -393,7 +394,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/pomette/quarterstaff)
 				if("Close Caress (Knuckles)")
 					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
@@ -428,7 +429,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/mordsol/quarterstaff)
 		if(/datum/patron/divine/golerkanh)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/golerkanh)
@@ -459,7 +460,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/golerkanh/quarterstaff)
 		if(/datum/patron/divine/mjallidhorn)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/mjallidhorn)
@@ -490,7 +491,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/mjallidhorn/quarterstaff)
 				if("Barotrauma (Katars)")
 					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
@@ -524,7 +525,7 @@
 					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/unarmed, 10, 40)
 					ADD_TRAIT(spawned, TRAIT_CRITICAL_RESISTANCE, JOB_TRAIT)
 				if("Silver Quarterstaff")
-					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages, ITEM_SLOT_GLOVES, TRUE)
+					spawned.equip_to_slot_or_del(new /obj/item/clothing/gloves/bandages/weighted, ITEM_SLOT_GLOVES, TRUE)
 					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/pugilist/patron/iliope/quarterstaff)
 
 /datum/outfit/templar/pugilist
@@ -532,8 +533,8 @@
 	head = /obj/item/clothing/head/headband/monk
 	cloak = /obj/item/clothing/cloak/tabard/crusader/tief
 	armor = /obj/item/clothing/shirt/robe/monk
-	shirt = /obj/item/clothing/shirt/tunic/colored/black
-	pants = /obj/item/clothing/pants/tights/colored/black
+	shirt =/obj/item/clothing/armor/gambeson
+	pants = /obj/item/clothing/pants/trou/leather/advanced
 	shoes = /obj/item/clothing/shoes/gladiator
 
 /datum/outfit/templar/pugilist/pre_equip(mob/living/carbon/human/equipped_human, visuals_only)

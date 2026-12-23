@@ -80,9 +80,9 @@
 		return
 	switch(choice)
 		if("Moonlight Khopesh")
-			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/holyknight/patron/akan/sword)
+			spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 		if("Lunar Flail")
-			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/holyknight/patron/akan/flail)
+			spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
 
 /datum/outfit/lunar_sentinel
 	name = JOB_ADMIN_LUNAR_SENTINEL

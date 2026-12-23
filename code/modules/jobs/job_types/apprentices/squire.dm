@@ -47,23 +47,6 @@
 
 /datum/attribute_holder/sheet/job/squire/lancer
 	raw_attribute_list = list(
-		/datum/attribute/skill/combat/axesmaces = 10,
-		/datum/attribute/skill/combat/crossbows = 10,
-		/datum/attribute/skill/combat/wrestling = 20,
-		/datum/attribute/skill/combat/unarmed = 20,
-		/datum/attribute/skill/combat/polearms = 20,
-		/datum/attribute/skill/combat/knives = 10,
-		/datum/attribute/skill/misc/swimming = 20,
-		/datum/attribute/skill/misc/climbing = 20,
-		/datum/attribute/skill/misc/athletics = 20,
-		/datum/attribute/skill/misc/reading = 10,
-		/datum/attribute/skill/misc/riding = 20,
-		/datum/attribute/skill/craft/weaponsmithing = 10,
-		/datum/attribute/skill/craft/armorsmithing = 10
-	)
-
-/datum/attribute_holder/sheet/job/squire/lancer/adult
-	raw_attribute_list = list(
 		STAT_ENDURANCE = 1,
 		/datum/attribute/skill/combat/axesmaces = 10,
 		/datum/attribute/skill/combat/crossbows = 10,
@@ -87,7 +70,6 @@
 	category_tags = list(CTAG_SQUIRE)
 
 	attribute_sheet = /datum/attribute_holder/sheet/job/squire/lancer
-	attribute_sheet_adult = /datum/attribute_holder/sheet/job/squire/lancer/adult
 
 	traits = list(
 		TRAIT_MEDIUMARMOR
@@ -115,22 +97,6 @@
 
 /datum/attribute_holder/sheet/job/squire/footman
 	raw_attribute_list = list(
-		/datum/attribute/skill/combat/axesmaces = 20,
-		/datum/attribute/skill/combat/crossbows = 20,
-		/datum/attribute/skill/combat/wrestling = 20,
-		/datum/attribute/skill/combat/unarmed = 20,
-		/datum/attribute/skill/combat/swords = 20,
-		/datum/attribute/skill/combat/knives = 10,
-		/datum/attribute/skill/misc/swimming = 20,
-		/datum/attribute/skill/misc/climbing = 20,
-		/datum/attribute/skill/misc/athletics = 20,
-		/datum/attribute/skill/misc/reading = 10,
-		/datum/attribute/skill/craft/weaponsmithing = 10,
-		/datum/attribute/skill/craft/armorsmithing = 10
-	)
-
-/datum/attribute_holder/sheet/job/squire/footman/adult
-	raw_attribute_list = list(
 		STAT_CONSTITUTION = 1,
 		/datum/attribute/skill/combat/axesmaces = 20,
 		/datum/attribute/skill/combat/crossbows = 20,
@@ -153,7 +119,6 @@
 	category_tags = list(CTAG_SQUIRE)
 
 	attribute_sheet = /datum/attribute_holder/sheet/job/squire/footman
-	attribute_sheet_adult = /datum/attribute_holder/sheet/job/squire/footman/adult
 
 	traits = list(
 		TRAIT_MEDIUMARMOR
@@ -180,23 +145,6 @@
 
 /datum/attribute_holder/sheet/job/squire/skirmisher
 	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 20,
-		/datum/attribute/skill/combat/crossbows = 10,
-		/datum/attribute/skill/combat/wrestling = 10,
-		/datum/attribute/skill/combat/unarmed = 10,
-		/datum/attribute/skill/combat/swords = 20,
-		/datum/attribute/skill/combat/knives = 20,
-		/datum/attribute/skill/misc/swimming = 20,
-		/datum/attribute/skill/misc/climbing = 30,
-		/datum/attribute/skill/misc/athletics = 20,
-		/datum/attribute/skill/misc/reading = 10,
-		/datum/attribute/skill/misc/riding = 10,
-		/datum/attribute/skill/craft/weaponsmithing = 10,
-		/datum/attribute/skill/craft/armorsmithing = 10
-	)
-
-/datum/attribute_holder/sheet/job/squire/skirmisher/adult
-	raw_attribute_list = list(
 		STAT_PERCEPTION = 1,
 		/datum/attribute/skill/combat/bows = 20,
 		/datum/attribute/skill/combat/crossbows = 10,
@@ -220,7 +168,6 @@
 	category_tags = list(CTAG_SQUIRE)
 
 	attribute_sheet = /datum/attribute_holder/sheet/job/squire/skirmisher
-	attribute_sheet_adult = /datum/attribute_holder/sheet/job/squire/skirmisher/adult
 
 	traits = list(
 		TRAIT_DODGEEXPERT

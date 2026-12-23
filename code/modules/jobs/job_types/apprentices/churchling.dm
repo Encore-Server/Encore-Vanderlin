@@ -97,10 +97,10 @@
 	taken your first steps towards becoming a true Acolyte, rather than wield a sword as a Templar. \
 	Look toward the Acolytes to guide your steps; for how to dedicate yourself to the Aspects, \
 	how to tend to the needs of the faithful, and how to tend to the grounds of the cathedral."
-	department_flag = YOUNGFOLK
+	department_flag = APPRENTICES
 	job_flags = (JOB_ANNOUNCE_ARRIVAL | JOB_SHOW_IN_CREDITS | JOB_EQUIP_RANK | JOB_NEW_PLAYER_JOINABLE)
 	display_order = JDO_CHURCHLING
-	factions = list(FACTION_TOWN)
+	factions = list(FACTION_TOWN, FACTION_CHURCH)
 	total_positions = 99
 	spawn_positions = 99
 	bypass_lastclass = TRUE

@@ -4,6 +4,11 @@
 		STAT_INTELLIGENCE = 2,
 		STAT_ENDURANCE = 2,
 		STAT_CONSTITUTION = -1,
+		/datum/attribute/skill/combat/swords = 30,
+		/datum/attribute/skill/combat/knives = 30,
+		/datum/attribute/skill/combat/whipsflails = 30,
+		/datum/attribute/skill/combat/bows = 30,
+		/datum/attribute/skill/combat/crossbows = 30,
 		/datum/attribute/skill/combat/wrestling = 20,
 		/datum/attribute/skill/combat/unarmed = 20,
 		/datum/attribute/skill/craft/tanning = 20,
@@ -28,59 +33,11 @@
 		/datum/attribute/skill/craft/bombs = 20
 	)
 
-/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
 /datum/attribute_holder/sheet/job/templar/ranger/patron/akan
 	raw_attribute_list = list(
 		/datum/attribute/skill/labor/mathematics = 20,
 		/datum/attribute/skill/misc/reading = 20,
 		/datum/attribute/skill/craft/alchemy = 20
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/akan/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/akan/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/akan/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/akan/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
 	)
 
 /datum/attribute_holder/sheet/job/templar/ranger/patron/gani
@@ -90,59 +47,11 @@
 		/datum/attribute/skill/craft/alchemy = 10
 	)
 
-/datum/attribute_holder/sheet/job/templar/ranger/patron/gani/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/gani/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/gani/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/gani/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
 /datum/attribute_holder/sheet/job/templar/ranger/patron/valdala
 	raw_attribute_list = list(
 		/datum/attribute/skill/misc/medicine = 20,
 		/datum/attribute/skill/craft/alchemy = 20,
 		/datum/attribute/skill/craft/masonry = 20
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/valdala/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/valdala/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/valdala/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/valdala/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
 	)
 
 /datum/attribute_holder/sheet/job/templar/ranger/patron/erdl
@@ -151,58 +60,10 @@
 		/datum/attribute/skill/craft/alchemy = 20
 	)
 
-/datum/attribute_holder/sheet/job/templar/ranger/patron/erdl/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/erdl/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/erdl/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/erdl/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
 /datum/attribute_holder/sheet/job/templar/ranger/patron/mordsol
 	raw_attribute_list = list(
 		/datum/attribute/skill/labor/fishing = 30,
 		/datum/attribute/skill/craft/cooking = 20
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mordsol/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mordsol/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mordsol/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mordsol/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
 	)
 
 /datum/attribute_holder/sheet/job/templar/ranger/patron/golerkanh
@@ -211,61 +72,12 @@
 		/datum/attribute/skill/craft/weaponsmithing = 10
 	)
 
-/datum/attribute_holder/sheet/job/templar/ranger/patron/golerkanh/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/golerkanh/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/golerkanh/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/golerkanh/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
 /datum/attribute_holder/sheet/job/templar/ranger/patron/iliope
 	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
 		/datum/attribute/skill/misc/sneaking = 30,
 		/datum/attribute/skill/misc/stealing = 30,
 		/datum/attribute/skill/misc/lockpicking = 30,
 		/datum/attribute/skill/craft/alchemy = 20
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/iliope/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/iliope/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/iliope/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/iliope/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
 	)
 
 /datum/attribute_holder/sheet/job/templar/ranger/patron/pomette
@@ -275,57 +87,9 @@
 		/datum/attribute/skill/craft/alchemy = 10
 	)
 
-/datum/attribute_holder/sheet/job/templar/ranger/patron/pomette/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/pomette/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/pomette/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/pomette/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
 /datum/attribute_holder/sheet/job/templar/ranger/patron/mjallidhorn
 	raw_attribute_list = list(
 		/datum/attribute/skill/labor/fishing = 20
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mjallidhorn/sword
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/swords = 40,
-		/datum/attribute/skill/combat/knives = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mjallidhorn/bow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/bows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mjallidhorn/crossbow
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/crossbows = 40,
-		/datum/attribute/skill/combat/swords = 30,
-	)
-
-/datum/attribute_holder/sheet/job/templar/ranger/patron/mjallidhorn/whip
-	raw_attribute_list = list(
-		/datum/attribute/skill/combat/whipsflails = 40,
-		/datum/attribute/skill/combat/knives = 30,
 	)
 
 /datum/job/advclass/templar/ranger
@@ -353,45 +117,53 @@
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatAstrata.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/akan)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/akan)
 			ADD_TRAIT(spawned, TRAIT_DUALWIELDER, TRAIT_GENERIC)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatNoc.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 
 			var/static/list/selectable_books = list(
 				"Storm-Charged Tome (Lightning)" = /obj/item/spellbook/mid/starter/lightning,
@@ -412,178 +184,214 @@
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/gani)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatDendor.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/valdala)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/valdala)
 			ADD_TRAIT(spawned, TRAIT_DEADNOSE, TRAIT_GENERIC)
 			ADD_TRAIT(spawned, TRAIT_GRAVEROBBER, TRAIT_GENERIC)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatGravekeeper.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/erdl)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/erdl)
 			ADD_TRAIT(spawned, TRAIT_DUALWIELDER, TRAIT_GENERIC)
 			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatMonk.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Plaguebearer Sickle (Knife)" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/erdlsickle, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Plaguebearer Sickle (Knife)" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/erdlsickle, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
-				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
-				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+				if("Silver Sword & Plaguebearer Sickle (Knife)")
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
+				if("Silver Whip & Plaguebearer Sickle (Knife)")
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/pomette)
 			ADD_TRAIT(spawned, TRAIT_BEAUTIFUL, TRAIT_GENERIC)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatEora.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/mordsol)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/mordsol)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatRavox.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/golerkanh)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/golerkanh)
 			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatOutlander2.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/mjallidhorn)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/mjallidhorn)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatAbyssor.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 		if(/datum/patron/divine/iliope)
 			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/iliope)
 			spawned.cmode_music = 'sound/music/cmode/church/CombatXylix.ogg'
 			var/static/list/selectable = list(
-				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver),
-				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver),
-				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee),
-				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee),
+				"Longbow & Shortsword" = list(/obj/item/gun/ballistic/bow/long, /obj/item/ammo_holder/quiver/arrows, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Crossbow & Shortsword" = list(/obj/item/gun/ballistic/bow/cross, /obj/item/ammo_holder/quiver/bolts, /obj/item/weapon/sword/short/silver, /obj/item/weapon/scabbard/sword/noble),
+				"Silver Sword & Dagger" = list(/obj/item/weapon/sword/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/sword/noble, /obj/item/weapon/scabbard/knife/noble),
+				"Silver Whip & Dagger" = list(/obj/item/weapon/whip/silver, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
+				"Cackle Lash (Whip) & Dagger" = list(/obj/item/weapon/whip/iliope, /obj/item/weapon/knife/dagger/steel/holysee, /obj/item/weapon/scabbard/knife/noble),
 			)
 			var/choice = spawned.select_equippable(player_client, selectable, message = "Choose Your Specialisation", title = "TEMPLAR")
 			if(!choice)
 				return
 			switch(choice)
 				if("Longbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/bow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/bows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Crossbow & Shortsword")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/crossbow)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/crossbows, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
 				if("Silver Sword & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/sword)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/swords, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 				if("Silver Whip & Dagger")
-					spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/templar/ranger/patron/visires/whip)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
+				if("Cackle Lash (Whip) & Dagger")
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/whipsflails, 10, 40)
+					spawned.clamped_adjust_skill_level(/datum/attribute/skill/combat/knives, 10, 40)
 
 /datum/outfit/templar/ranger
 	name = JOB_TEMPLAR
 	head = /obj/item/clothing/head/helmet/heavy/necked
-	cloak = /obj/item/clothing/cloak/tabard/crusader/tief
+	neck = /obj/item/clothing/neck/coif
 	shirt = /obj/item/clothing/armor/gambeson/heavy
 	pants = /obj/item/clothing/pants/chainlegs/splint
 	shoes = /obj/item/clothing/shoes/boots/leather/advanced

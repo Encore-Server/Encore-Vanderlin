@@ -257,7 +257,8 @@
 	backr = /obj/item/storage/backpack/satchel
 	backpack_contents = list(
 		/obj/item/needle = 1,
-		/obj/item/weapon/knife/dagger/steel/holysee = 1
+		/obj/item/weapon/knife/dagger/steel/holysee = 1,
+		/obj/item/weapon/scabbard/knife/noble = 1
 	)
 
 /datum/outfit/monk/pre_equip(mob/living/carbon/human/equipped_human, visuals_only)
