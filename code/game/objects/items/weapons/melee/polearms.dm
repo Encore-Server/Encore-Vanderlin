@@ -116,7 +116,6 @@
 	force = DAMAGE_STAFF + 6
 	force_wielded =  DAMAGE_STAFF_WIELD + 7
 	gripped_intents = list(POLEARM_BASH, MACE_SMASH)
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 7
 	item_weight = 2.2 KILOGRAMS
 	smeltresult = null
@@ -206,7 +205,6 @@
 	force = DAMAGE_SPEARPLUS
 	force_wielded = DAMAGE_SPEAR_WIELD
 	wbalance = GREAT_PARRY
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	max_blade_int = 200
 	smeltresult = /obj/item/ingot/silver
 	sellprice = 60
@@ -449,7 +447,6 @@
 	melt_amount = 75
 	throwforce = DAMAGE_SPEAR_WIELD + 8
 	max_blade_int = 100
-	max_integrity = INTEGRITY_STANDARD * 0.8
 	throw_speed = 4
 	embedding = list("embedded_pain_multiplier" = 5, "embed_chance" = 70, "embedded_fall_chance" = 0, "embedded_ignore_throwspeed_threshold" = 1)
 
@@ -539,7 +536,6 @@
 	force = DAMAGE_SPEAR
 	force_wielded = DAMAGE_HALBERD_WIELD
 	wbalance = EASY_TO_DODGE
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	max_blade_int = 300
 	smeltresult = /obj/item/ingot/silver
 	melting_material = /datum/material/silver

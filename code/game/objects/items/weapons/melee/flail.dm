@@ -98,8 +98,7 @@
 	name = "silver flail"
 	desc = "A shining silver flail, bane of all who lurk in the night. Crush the skull of the nitebeast."
 	icon_state = "silverflail"
-	force = DAMAGE_GOOD_FLAIL - 1
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	force = DAMAGE_GOOD_FLAIL
 	minstr = 4
 	smeltresult = null
 	smeltresult = /obj/item/ingot/silver
@@ -113,7 +112,7 @@
 //................ Angros Flail ............... //
 /obj/item/weapon/flail/angros
 	name = "katholikon flail"
-	desc = "A flail fashioned with divine iconography, and crafted entirely out of silver."
+	desc = "A flail fashioned with divine iconography, and crafted entirely out of silver and steel."
 	icon = 'icons/roguetown/weapons/32/psydonite.dmi'
 	icon_state = "psyflail"
 	force = DAMAGE_GOOD_FLAIL

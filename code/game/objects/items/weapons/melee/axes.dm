@@ -178,7 +178,6 @@
 	icon = 'icons/roguetown/weapons/32/psydonite.dmi'
 	icon_state = "psyaxe"
 	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 6
 
 	resistance_flags = FIRE_PROOF //So the blessing doesn't fuck up
@@ -276,10 +275,11 @@
 //------------------ Silver Axe ---------------//
 /obj/item/weapon/axe/silver
 	name = "silver axe"
-	desc = "A silver axe, not as strong as steel but more effective against supernatural foes."
+	desc = "A silver axe, as strong as steel but more effective against supernatural foes."
 	icon_state = "silveraxe"
+	force = DAMAGE_AXE + 5
+	force_wielded = DAMAGE_HEAVYAXE_WIELD
 	max_blade_int = 200
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 6
 	smeltresult = /obj/item/ingot/silver
 	resistance_flags = FIRE_PROOF
