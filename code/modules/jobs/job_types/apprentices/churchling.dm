@@ -195,38 +195,53 @@
 /datum/outfit/churchling
 	name = JOB_CHURCHLING
 	neck = /obj/item/clothing/neck/psycross/silver/divine
-	armor = /obj/item/clothing/shirt/robe
-	shirt = /obj/item/clothing/shirt/undershirt
-	pants = /obj/item/clothing/pants/tights
+	pants = /obj/item/clothing/pants/tights/colored/black
 	belt = /obj/item/storage/belt/leather/rope
+	ring = /obj/item/scomstone/bad
 	shoes = /obj/item/clothing/shoes/simpleshoes
 	beltl = /obj/item/key/church
 
 /datum/outfit/churchling/pre_equip(mob/living/carbon/human/equipped_human, visuals_only)
 	. = ..()
-	if(equipped_human.gender == FEMALE)
-		head = /obj/item/clothing/head/armingcap
-		armor = /obj/item/clothing/shirt/dress/gen/colored/random
-		shirt = /obj/item/clothing/shirt/undershirt
 
 	switch(equipped_human.patron?.type)
 		if(/datum/patron/divine/visires)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/visires
+			armor = /obj/item/clothing/shirt/robe/colored/red
+			shirt = /obj/item/clothing/shirt/undershirt/colored/red
 		if(/datum/patron/divine/valdala)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/valdala
+			armor = /obj/item/clothing/shirt/robe/colored/black
+			shirt = /obj/item/clothing/shirt/undershirt/colored/blue
 		if(/datum/patron/divine/pomette)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/pomette
+			armor = /obj/item/clothing/shirt/robe/colored/linen
+			shirt = /obj/item/clothing/shirt/undershirt/colored/green
 		if(/datum/patron/divine/akan)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/akan
+			armor = /obj/item/clothing/shirt/robe/colored/purple
+			shirt = /obj/item/clothing/shirt/undershirt/colored/purple
 		if(/datum/patron/divine/erdl)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/erdl
+			armor = /obj/item/clothing/shirt/robe/colored/purple
+			shirt = /obj/item/clothing/shirt/undershirt/colored/purple
 		if(/datum/patron/divine/gani)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/gani
+			armor = /obj/item/clothing/shirt/robe/colored/linen
+			shirt = /obj/item/clothing/shirt/undershirt/colored/green
 		if(/datum/patron/divine/mjallidhorn)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/mjallidhorn
+			armor = /obj/item/clothing/shirt/robe/colored/black
+			shirt = /obj/item/clothing/shirt/undershirt/colored/blue
 		if(/datum/patron/divine/mordsol)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/mordsol
+			armor = /obj/item/clothing/shirt/robe/colored/black
+			shirt = /obj/item/clothing/shirt/undershirt/colored/blue
 		if(/datum/patron/divine/iliope)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/iliope
+			armor = /obj/item/clothing/shirt/robe/colored/purple
+			shirt = /obj/item/clothing/shirt/undershirt/colored/purple
 		if(/datum/patron/divine/golerkanh)
 			neck = /obj/item/clothing/neck/psycross/silver/divine/golerkanh
+			armor = /obj/item/clothing/shirt/robe/colored/linen
+			shirt = /obj/item/clothing/shirt/undershirt/colored/green
