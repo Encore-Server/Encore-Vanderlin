@@ -118,6 +118,7 @@ GLOBAL_LIST_EMPTY(job_respawn_delays)
 #define CTAG_CHALLENGE "CAT_CHALLENGE" // Challenge class - Meant to be free for everyone
 #define CTAG_MERCENARY "CAT_MERCENARY"
 #define CTAG_TEMPLAR "CAT_TEMPLAR" // Used for Templar class selection
+#define CTAG_INITIATE "CAT_INITIATE" // Used for Templar class selection
 #define CTAG_GARRISON "CAT_GARRISON"
 #define CTAG_FORGARRISON "CAT_FORGARRISON"
 #define CTAG_ADEPT "CAT_ADEPT" // Used for Adept class selection

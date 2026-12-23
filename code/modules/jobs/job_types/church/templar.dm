@@ -38,7 +38,7 @@
 	ring = /obj/item/clothing/ring/silver
 	belt = /obj/item/storage/belt/leather/black
 	backl = /obj/item/storage/backpack/satchel/otavan
-	backpack_contents = list(/obj/item/storage/keyring/priest = 1,  /obj/item/storage/belt/pouch/coins/mid = 1)
+	backpack_contents = list(/obj/item/storage/keyring/priest = 1, /obj/item/storage/belt/pouch/coins/mid = 1)
 
 /datum/outfit/templar/pre_equip(mob/living/carbon/human/equipped_human, visuals_only)
 	. = ..()

@@ -36,10 +36,21 @@
 		/datum/attribute/skill/magic/arcane = 40,
 	)
 
+/datum/attribute_holder/sheet/job/acolyte/patron/visires
+	raw_attribute_list = list(
+		/datum/attribute/skill/labor/butchering = 20,
+		/datum/attribute/skill/craft/cooking = 10,
+		/datum/attribute/skill/misc/athletics = 20,
+		/datum/attribute/skill/misc/climbing = 20,
+		/datum/attribute/skill/craft/bombs = 30
+	)
+
 /datum/attribute_holder/sheet/job/acolyte/patron/pomette
 	raw_attribute_list = list(
 		/datum/attribute/skill/misc/music = 20,
-		/datum/attribute/skill/craft/alchemy = 10
+		/datum/attribute/skill/craft/alchemy = 10,
+		/datum/attribute/skill/labor/farming = 20,
+		/datum/attribute/skill/craft/cooking = 20
 	)
 
 /datum/attribute_holder/sheet/job/acolyte/patron/akan
@@ -101,13 +112,16 @@
 
 /datum/job/monk
 	title = JOB_ACOLYTE
+	alt_titles = list("Cleric", "Deacon", "Shaman", "Ustad", "Kannushi", "Bhikkhu")
 	unique_alt_honororary = TRUE
 	alt_honorary = list("Brother")
 	alt_honorary_female = list("Sister")
-	tutorial = "Chores, exercise, prayer... and more chores. \
-	You are a humble acolyte at the temple on Domotan Island, \
-	not yet a trained guardian or an ordained priest. \
-	But who else would keep the fires lit and the floors clean?"
+	tutorial = "A true member of the Katholikos in good standing, \
+	you are an Acolyte - one of the spiritual shepherds of the Goblet, \
+	tending to the needs of the faithful wherever you may so reside. \
+	Your connection to the Aspects is powerful, and you wield the most potent of \
+	your patron's miracles. Tend to the faithful, tend to the cathedral, \
+	and do as your Bishop asks of you."
 	department_flag = CHURCHMEN
 	job_flags = (JOB_ANNOUNCE_ARRIVAL | JOB_SHOW_IN_CREDITS | JOB_EQUIP_RANK | JOB_NEW_PLAYER_JOINABLE)
 	display_order = JDO_MONK
@@ -149,6 +163,7 @@
 
 	switch(spawned.patron?.type)
 		if(/datum/patron/divine/visires)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/acolyte/patron/visires)
 			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatMonk.ogg'
 		if(/datum/patron/divine/pomette)
 			ADD_TRAIT(spawned, TRAIT_BEAUTIFUL, TRAIT_GENERIC)
@@ -242,7 +257,8 @@
 	backr = /obj/item/storage/backpack/satchel
 	backpack_contents = list(
 		/obj/item/needle = 1,
-		/obj/item/weapon/knife/dagger/steel/holysee = 1
+		/obj/item/weapon/knife/dagger/steel/holysee = 1,
+		/obj/item/weapon/scabbard/knife/noble = 1
 	)
 
 /datum/outfit/monk/pre_equip(mob/living/carbon/human/equipped_human, visuals_only)

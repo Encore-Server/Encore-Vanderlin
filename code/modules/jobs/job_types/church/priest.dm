@@ -1,28 +1,7 @@
 /datum/attribute_holder/sheet/job/priest
 	raw_attribute_list = list(
 		STAT_STRENGTH = 1,
-		STAT_INTELLIGENCE = 2,
-		STAT_ENDURANCE = 2,
-		STAT_SPEED = 1,
-		/datum/attribute/skill/misc/reading = 50,
-		/datum/attribute/skill/magic/holy = 40,
-		/datum/attribute/skill/combat/unarmed = 30,
-		/datum/attribute/skill/combat/wrestling = 10,
-		/datum/attribute/skill/combat/polearms = 30,
-		/datum/attribute/skill/combat/axesmaces = 20,
-		/datum/attribute/skill/misc/athletics = 30,
-		/datum/attribute/skill/misc/sewing = 30,
-		/datum/attribute/skill/misc/medicine = 40,
-		/datum/attribute/skill/craft/cooking = 10,
-		/datum/attribute/skill/labor/mathematics = 30,
-		/datum/attribute/skill/magic/arcane = 40,
-		/datum/attribute/skill/craft/alchemy = 40,
-	)
-
-/datum/attribute_holder/sheet/job/priest/old
-	raw_attribute_list = list(
-		STAT_STRENGTH = 1,
-		STAT_INTELLIGENCE = 2,
+		STAT_INTELLIGENCE = 3,
 		STAT_ENDURANCE = 2,
 		STAT_SPEED = 1,
 		/datum/attribute/skill/misc/reading = 50,
@@ -34,11 +13,125 @@
 		/datum/attribute/skill/misc/athletics = 30,
 		/datum/attribute/skill/misc/sewing = 30,
 		/datum/attribute/skill/misc/medicine = 40,
-		/datum/attribute/skill/craft/cooking = 10,
+		/datum/attribute/skill/craft/cooking = 20,
 		/datum/attribute/skill/labor/mathematics = 30,
 		/datum/attribute/skill/magic/arcane = 50,
 		/datum/attribute/skill/craft/alchemy = 40,
 	)
+
+/datum/attribute_holder/sheet/job/priest/old
+	raw_attribute_list = list(
+		STAT_STRENGTH = 1,
+		STAT_INTELLIGENCE = 2,
+		STAT_ENDURANCE = 2,
+		STAT_SPEED = 1,
+		/datum/attribute/skill/misc/reading = 50,
+		/datum/attribute/skill/magic/holy = 60,
+		/datum/attribute/skill/combat/unarmed = 30,
+		/datum/attribute/skill/combat/wrestling = 10,
+		/datum/attribute/skill/combat/polearms = 40,
+		/datum/attribute/skill/combat/axesmaces = 20,
+		/datum/attribute/skill/misc/athletics = 30,
+		/datum/attribute/skill/misc/sewing = 30,
+		/datum/attribute/skill/misc/medicine = 40,
+		/datum/attribute/skill/craft/cooking = 20,
+		/datum/attribute/skill/labor/mathematics = 30,
+		/datum/attribute/skill/magic/arcane = 60,
+		/datum/attribute/skill/craft/alchemy = 40,
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/visires
+	raw_attribute_list = list(
+		/datum/attribute/skill/labor/butchering = 30,
+		/datum/attribute/skill/craft/cooking = 20,
+		/datum/attribute/skill/misc/athletics = 20,
+		/datum/attribute/skill/misc/climbing = 20,
+		/datum/attribute/skill/craft/bombs = 40
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/pomette
+	raw_attribute_list = list(
+		/datum/attribute/skill/misc/music = 30,
+		/datum/attribute/skill/craft/alchemy = 20,
+		/datum/attribute/skill/labor/farming = 30,
+		/datum/attribute/skill/craft/cooking = 30
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/akan
+	raw_attribute_list = list(
+		/datum/attribute/skill/labor/mathematics = 30,
+		/datum/attribute/skill/craft/alchemy = 20
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/erdl
+	raw_attribute_list = list(
+		/datum/attribute/skill/misc/medicine = 20,
+		/datum/attribute/skill/craft/alchemy = 20
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/gani
+	raw_attribute_list = list(
+		/datum/attribute/skill/labor/farming = 30,
+		/datum/attribute/skill/misc/medicine = 20,
+		/datum/attribute/skill/labor/taming = 20,
+		/datum/attribute/skill/craft/alchemy = 20
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/mjallidhorn
+	raw_attribute_list = list(
+		/datum/attribute/skill/combat/axesmaces = 50,
+		/datum/attribute/skill/labor/fishing = 30,
+		/datum/attribute/skill/misc/swimming = 30
+	)
+	attribute_variance = list(
+		/datum/attribute/skill/combat/swords = list(20, 30),
+		/datum/attribute/skill/combat/whipsflails = list(20, 30),
+		/datum/attribute/skill/combat/polearms = list(10, 20)
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/mordsol
+	raw_attribute_list = list(
+		/datum/attribute/skill/combat/polearms = 10,
+		/datum/attribute/skill/labor/fishing = 30,
+		/datum/attribute/skill/misc/swimming = 30
+	)
+	attribute_variance = list(
+		/datum/attribute/skill/combat/swords = list(20, 30),
+		/datum/attribute/skill/combat/whipsflails = list(20, 30),
+		/datum/attribute/skill/combat/axesmaces = list(10, 20)
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/valdala
+	raw_attribute_list = list(
+		/datum/attribute/skill/craft/masonry = 40,
+		/datum/attribute/skill/combat/wrestling = 20,
+		/datum/attribute/skill/combat/axesmaces = 20,
+		/datum/attribute/skill/combat/polearms = 10,
+		/datum/attribute/skill/misc/sewing = 20,
+		/datum/attribute/skill/craft/alchemy = 20
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/iliope
+	raw_attribute_list = list(
+		/datum/attribute/skill/misc/stealing = 50,
+		/datum/attribute/skill/misc/lockpicking = 50,
+		/datum/attribute/skill/misc/sneaking = 50,
+		/datum/attribute/skill/misc/music = 40,
+		/datum/attribute/skill/craft/alchemy = 20
+	)
+
+/datum/attribute_holder/sheet/job/priest/patron/golerkanh
+	raw_attribute_list = list(
+		/datum/attribute/skill/craft/blacksmithing = 30,
+		/datum/attribute/skill/craft/smelting = 30,
+		/datum/attribute/skill/craft/armorsmithing = 30,
+		/datum/attribute/skill/craft/weaponsmithing = 30,
+		/datum/attribute/skill/craft/engineering = 20,
+		/datum/attribute/skill/craft/carpentry = 20,
+		/datum/attribute/skill/craft/masonry = 20,
+		/datum/attribute/skill/craft/crafting = 20
+	)
+
 #define PRIEST_ADD_PENANCE "Assign Penance"
 #define PRIEST_REMOVE_PENANCE "Absolve Penance"
 #define PRIEST_EXCOMMUNICATE "Excommunicate"
@@ -77,6 +170,7 @@
 		/datum/action/cooldown/spell/undirected/list_target/convert_role/church/acolyte,
 		/datum/action/cooldown/spell/undirected/list_target/convert_role/church/churchling,
 		/datum/action/cooldown/spell/undirected/call_bird/priest,
+		/datum/action/cooldown/spell/burial_rites,
 	)
 	honorary = "Bishop"
 
@@ -96,6 +190,67 @@
 /datum/job/priest/after_spawn(mob/living/carbon/human/spawned, client/player_client)
 	. = ..()
 	spawned.give_priest_verbs()
+
+	switch(spawned.patron?.type)
+		if(/datum/patron/divine/visires)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/visires)
+			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatMonk.ogg'
+		if(/datum/patron/divine/pomette)
+			ADD_TRAIT(spawned, TRAIT_BEAUTIFUL, TRAIT_GENERIC)
+			ADD_TRAIT(spawned, TRAIT_EMPATH, TRAIT_GENERIC)
+			REMOVE_TRAIT(spawned, TRAIT_VIRGIN, JOB_TRAIT)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/pomette)
+			spawned.cmode_music = 'sound/music/cmode/church/CombatEora.ogg'
+		if(/datum/patron/divine/akan)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/akan)
+			var/language = pickweight(list("Dwarvish" = 1, "Elvish" = 1, "Hellspeak" = 1, "Qadirid" = 1, "Orcish" = 1,))
+			switch(language)
+				if("Dwarvish")
+					spawned.grant_language(/datum/language/dwarvish)
+					to_chat(spawned,span_info("\
+					I learned the tongue of the mountain dwellers.")
+					)
+				if("Elvish")
+					spawned.grant_language(/datum/language/elvish)
+					to_chat(spawned,span_info("\
+					I learned the tongue of the primordial species.")
+					)
+				if("Hellspeak")
+					spawned.grant_language(/datum/language/hellspeak)
+					to_chat(spawned,span_info("\
+					I learned the tongue of the hellspawn.")
+					)
+				if("Qadirid")
+					spawned.grant_language(/datum/language/qadirid)
+					to_chat(spawned,span_info("\
+					I learned the tongue of the Sultanate.")
+					)
+				if("Orcish")
+					spawned.grant_language(/datum/language/orcish)
+					to_chat(spawned,span_info("\
+					I learned the tongue of the savages in my time.")
+					)
+			spawned.cmode_music = 'sound/music/cmode/church/CombatNoc.ogg'
+		if(/datum/patron/divine/erdl)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/erdl)
+			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatMonk.ogg'
+		if(/datum/patron/divine/gani)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/gani)
+			ADD_TRAIT(spawned, TRAIT_SEEDKNOW, TRAIT_GENERIC)
+			spawned.cmode_music = 'sound/music/cmode/church/CombatDendor.ogg'
+		if(/datum/patron/divine/mjallidhorn)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/mjallidhorn)
+			spawned.cmode_music = 'sound/music/cmode/church/CombatAbyssor.ogg'
+		if(/datum/patron/divine/mordsol)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/mordsol)
+			spawned.cmode_music = 'sound/music/cmode/church/CombatRavox.ogg'
+		if(/datum/patron/divine/iliope)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/iliope)
+			spawned.cmode_music = 'sound/music/cmode/church/CombatXylix.ogg'
+		if(/datum/patron/divine/golerkanh)
+			spawned.attributes?.add_sheet(/datum/attribute_holder/sheet/job/priest/patron/golerkanh)
+			ADD_TRAIT(spawned, TRAIT_GOLERKANHFIRE, TRAIT_GENERIC)
+			spawned.cmode_music = 'sound/music/cmode/adventurer/CombatMonk.ogg'
 
 	var/holder = spawned.patron?.devotion_holder
 	if(holder)
@@ -136,7 +291,8 @@
 	backl = /obj/item/storage/backpack/satchel
 	backpack_contents = list(
 		/obj/item/needle = 1,
-		/obj/item/storage/belt/pouch/coins/rich = 1
+		/obj/item/storage/belt/pouch/coins/rich = 1,
+		/obj/item/weapon/scabbard/knife/royal = 1
 	)
 	l_hand = /obj/item/weapon/polearm/woodstaff/aries
 

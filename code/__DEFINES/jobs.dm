@@ -127,6 +127,7 @@
 #define JDO_MONK 14
 #define JDO_GRAVETENDER 15
 #define JDO_CHURCHLING 15.1
+#define JDO_INITIATE 15.2
 
 #define JDO_SHEPHERD 17
 #define JDO_TEMPLAR 17.1
@@ -248,6 +249,8 @@
 
 
 #define JOB_SQUIRE "Squire"
+#define JOB_INITIATE "Initiate"
+#define JOB_CHURCHLING "Neophyte"
 #define JOB_SMITHY_APP "Smithy Apprentice"
 #define JOB_MAGIC_APP "Magician Apprentice"
 #define JOB_SERVANT "Servant"
@@ -281,7 +284,6 @@
 
 #define JOB_INNKEEP_SON "Tavern Assistant"
 #define JOB_ORPHAN "Orphan"
-#define JOB_CHURCHLING "Churchling"
 #define JOB_SOILCHILD "Soilchild"
 
 
