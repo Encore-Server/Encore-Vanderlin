@@ -97,11 +97,36 @@
 	//need a mind
 	if(!cast_on.mind)
 		return FALSE
-	//only orphans who aren't apprentices
-	if(istype(cast_on.mind.assigned_role, /datum/job/orphan) && cast_on.is_apprentice())
-		to_chat(owner, span_info("You cannot recruit a child already in an apprenticeship."))
+	//need to see their damn face
+	if(!cast_on.get_face_name(null))
 		return FALSE
-	if(cast_on.age != AGE_CHILD)
+	return TRUE
+
+/datum/action/cooldown/spell/undirected/list_target/convert_role/church/initiate
+	name = "Recruit Initiate"
+	button_icon_state = "recruit_acolyte"
+
+	new_role = JOB_INITIATE
+	recruitment_faction = "Church"
+	recruitment_message = "Serve the Aspects, %RECRUIT!"
+	accept_message = "FOR THE BALANCE!"
+	refuse_message = "I refuse."
+
+	allow_centrist = TRUE
+
+/datum/action/cooldown/spell/undirected/list_target/convert_role/church/initiate/on_conversion(mob/living/carbon/human/cast_on)
+	. = ..()
+	var/holder = cast_on.patron?.devotion_holder
+	if(holder)
+		var/datum/devotion/devotion = new holder()
+		devotion.make_churchling()
+		devotion.grant_to(cast_on)
+
+/datum/action/cooldown/spell/undirected/list_target/convert_role/church/initiate/can_convert(mob/living/carbon/human/cast_on)
+	if(QDELETED(cast_on))
+		return FALSE
+	//need a mind
+	if(!cast_on.mind)
 		return FALSE
 	//need to see their damn face
 	if(!cast_on.get_face_name(null))
