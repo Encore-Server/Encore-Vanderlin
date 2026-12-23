@@ -177,8 +177,9 @@
 	desc = "An axe forged of silver with a small amulet attached, a favoured weapon of the Nortic faithful who join the Inquisition."
 	icon = 'icons/roguetown/weapons/32/psydonite.dmi'
 	icon_state = "psyaxe"
+	force = DAMAGE_AXE + 5
+	force_wielded = DAMAGE_HEAVYAXE_WIELD
 	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 6
 
 	resistance_flags = FIRE_PROOF //So the blessing doesn't fuck up
@@ -276,10 +277,11 @@
 //------------------ Silver Axe ---------------//
 /obj/item/weapon/axe/silver
 	name = "silver axe"
-	desc = "A silver axe, not as strong as steel but more effective against supernatural foes."
+	desc = "A silver axe, as strong as steel but more effective against supernatural foes."
 	icon_state = "silveraxe"
+	force = DAMAGE_AXE + 5
+	force_wielded = DAMAGE_HEAVYAXE_WIELD
 	max_blade_int = 200
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 6
 	smeltresult = /obj/item/ingot/silver
 	resistance_flags = FIRE_PROOF
@@ -503,7 +505,6 @@
 	possible_item_intents = list(AXE_CUT, AXE_CHOP, MACE_STRIKE) //When possible, add the longsword's 'alternate grip' mechanic to let people flip this around into a Mace-scaling weapon with swapped damage.
 	gripped_intents = list(GREATAXE_CUT, GREATAXE_CHOP, MACE_STRIKE) //Axe-equivalent to the Godendag or Grand Mace.
 	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 11
 	smeltresult = /obj/item/ingot/silverblessed
 	item_weight = 3.8 KILOGRAMS

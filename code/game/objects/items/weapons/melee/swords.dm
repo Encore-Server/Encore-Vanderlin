@@ -106,8 +106,7 @@
 	icon_state = "silverswordshort"
 	force = DAMAGE_SHORTSWORD + 2
 	wdefense = GOOD_PARRY
-	max_blade_int = 250
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_blade_int = 200
 	smeltresult = /obj/item/ingot/silver
 	sellprice = 60
 	item_weight = 650 GRAMS
@@ -197,8 +196,7 @@
 	name = "silver sword"
 	desc = "A simple silver sword with an edge that gleams in moonlight."
 	icon_state = "silversword"
-	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_integrity = INTEGRITY_STRONGEST
 	smeltresult = /obj/item/ingot/silver
 	sellprice = 45
 	last_used = 0
@@ -499,8 +497,7 @@
 	name = "silver sengese"
 	icon = 'icons/roguetown/weapons/32/lakkari.dmi'
 	icon_state = "sengese_silver"
-	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_blade_int = 200
 	minstr = 7
 	smeltresult = /obj/item/ingot/silver
 	sellprice = 30
@@ -730,10 +727,9 @@
 	name = "silver rapier"
 	desc = "An elegant silver rapier. Popular with lords and ladies in Aelonda."
 	icon_state = "rapier_s"
-	force = DAMAGE_SWORD - 2
+	max_blade_int = 200
 	melt_amount = 100
-	max_blade_int = 240 // .8 of base steel
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_integrity = INTEGRITY_STRONGEST
 	smeltresult = /obj/item/ingot/silver
 	sellprice = 45
 	last_used = 0
@@ -1155,8 +1151,8 @@
 	desc = "A finely crafted silver longsword with a decorated golden hilt."
 	icon = 'icons/roguetown/weapons/64/swords.dmi'
 	icon_state = "declongsword"
-	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_integrity = INTEGRITY_STRONGEST
+	max_blade_int = 200
 
 	last_used = 0
 	smeltresult = /obj/item/ingot/silver
@@ -1167,8 +1163,8 @@
 	desc = "A finely crafted silver longsword"
 	icon = 'icons/roguetown/weapons/64/swords.dmi'
 	icon_state = "silverlongsword"
-	max_blade_int = 240
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_integrity = INTEGRITY_STRONGEST
+	max_blade_int = 200
 
 	last_used = 0
 	smeltresult = /obj/item/ingot/silver
@@ -1218,7 +1214,7 @@
 //................ Angrosian Greatsword ............... //
 /obj/item/weapon/sword/long/greatsword/angros
 	name = "katholikon greatsword"
-	desc = "A mighty silver greatsword made to strike fear into the heart of even Archdevils."
+	desc = "A mighty silver greatsword made to strike fear into the heart of even Archdevils, forged of a silver and steel alloy for the Inquisition's forces."
 	icon = 'icons/roguetown/weapons/64/psydonite.dmi'
 	icon_state = "psygsword"
 	force_wielded = DAMAGE_LONGSWORD_WIELD
@@ -1441,7 +1437,8 @@
 	name = "silver broadsword"
 	desc = " A silver broadsword, wide and heavy, for dicing up the hordes of the undead."
 	icon_state = "silverbroadsword"
-	max_integrity = INTEGRITY_STRONGEST * 0.8
+	max_integrity = INTEGRITY_STRONGEST
+	max_blade_int = 200
 	alt_intents = null
 	smeltresult = /obj/item/ingot/silver
 	melt_amount = 200

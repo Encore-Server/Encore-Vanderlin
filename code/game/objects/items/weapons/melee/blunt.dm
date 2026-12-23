@@ -526,7 +526,6 @@
 	icon = 'icons/roguetown/weapons/64/psydonite.dmi'
 	icon_state = "psymace"
 	wbalance = DODGE_CHANCE_NORMAL
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	minstr = 11
 
 	resistance_flags = FIRE_PROOF
@@ -538,7 +537,7 @@
 
 /obj/item/weapon/mace/goden/angros/Initialize(mapload)
 	. = ..()
-	enchant(/datum/enchantment/silver)
+	AddComponent(/datum/component/psyblessed, FALSE, 3, FALSE, 50, 1, TRUE)
 
 /obj/item/weapon/mace/goden/angros/getonmobprop(tag)
 	. = ..()
@@ -662,7 +661,6 @@
 	force = DAMAGE_MACE_WIELD
 	wdefense = GOOD_PARRY
 	possible_item_intents = list(MACE_STRIKE, MACE_SMASH, WARHM_IMPALE, WARHM_THRUST)
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	smeltresult = /obj/item/ingot/silver
 	melting_material = /datum/material/silver
 	melt_amount = 150
@@ -722,8 +720,6 @@
 	force_wielded = DAMAGE_MACE_WIELD
 	wdefense = GOOD_PARRY
 	wbalance = DODGE_CHANCE_NORMAL
-	max_blade_int = 200
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	item_weight = 1.4 KILOGRAMS
 	smeltresult = /obj/item/ingot/silver
 	melting_material = /datum/material/silver
@@ -743,7 +739,6 @@
 	icon = 'icons/roguetown/weapons/32/lakkari.dmi'
 	wdefense = GOOD_PARRY
 	wbalance = DODGE_CHANCE_NORMAL
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	smeltresult = /obj/item/ingot/silver
 	melting_material = /datum/material/silver
 	melt_amount = 150
@@ -760,7 +755,6 @@
 	desc = "A luxurious silver mace that's been reinforced and embellished with gold. It's considerably heavier compared to other maces."
 	force = DAMAGE_MACE + 2
 	wbalance = DODGE_CHANCE_NORMAL
-	max_integrity = INTEGRITY_STRONGEST * 0.8
 	melting_material = /datum/material/silver
 	minstr = 8
 	sellprice = 150 // It's silver and gold.

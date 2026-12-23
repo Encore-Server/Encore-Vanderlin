@@ -372,8 +372,7 @@
 	name = "silver dagger"
 	desc = "A dagger made of fine silver, the bane of the undead."
 	icon_state = "sildagger"
-	max_blade_int = 160
-	max_integrity = INTEGRITY_STRONG * 0.8
+	max_blade_int = 200
 	melting_material = /datum/material/silver
 	sellprice = 45
 	last_used = 0
@@ -386,11 +385,17 @@
 //................ Angrosian Dagger ............... //
 /obj/item/weapon/knife/dagger/silver/angros
 	name = "katholikon dagger"
-	desc = "A silver dagger favored by close range fighters of the Inquisition."
+	desc = "A silver and steel alloy dagger favored by close range fighters of the Inquisition."
+	wdefense = AVERAGE_PARRY
+	wbalance = VERY_HARD_TO_DODGE
 	icon = 'icons/roguetown/weapons/32/psydonite.dmi'
 	icon_state = "psydagger"
 	sellprice = 60
 	item_weight = 210 GRAMS
+
+/obj/item/weapon/knife/dagger/silver/angros/Initialize(mapload)
+	. = ..()
+	AddComponent(/datum/component/psyblessed, FALSE, 3, FALSE, 50, 1, TRUE)
 
 //................ Profane Dagger ............... //
 /obj/item/weapon/knife/dagger/steel/profane
@@ -679,7 +684,7 @@
 /obj/item/weapon/knife/throwingknife/angros
 	name = "katholikon tossblade"
 	desc = "An unconventional method of delivering silver to a heretic; but one the Four and One smile at, all the same. Doubles as an 'actual' knife in a pinch."
-	icon_state = "throw_knifes"
+	icon_state = "throw_knifep"
 	item_state = "bone_dagger"
 	wdefense = GOOD_PARRY
 	throw_speed = 4
@@ -691,7 +696,7 @@
 
 /obj/item/weapon/knife/throwingknife/angros/Initialize(mapload)
 	. = ..()
-	enchant(/datum/enchantment/silver)
+	AddComponent(/datum/component/psyblessed, FALSE, 3, FALSE, 50, 1, TRUE)
 
 /obj/item/weapon/knife/throwingknife/rous //Rousman exclusive item, can stay a bit better
 	name = "rous kunai"

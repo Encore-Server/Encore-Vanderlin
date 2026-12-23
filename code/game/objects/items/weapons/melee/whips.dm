@@ -65,7 +65,6 @@
 	force = DAMAGE_WHIP + 2
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/silver
-	max_integrity = INTEGRITY_STRONG * 0.8
 	last_used = 0
 	item_weight = 550 GRAMS
 
@@ -82,7 +81,6 @@
 	force = DAMAGE_WHIP + 2
 	resistance_flags = FIRE_PROOF
 	smeltresult = /obj/item/ingot/silverblessed
-	max_integrity = INTEGRITY_STRONG * 0.8
 	last_used = 0
 	item_weight = 550 GRAMS
 
