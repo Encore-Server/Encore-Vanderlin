@@ -45,6 +45,7 @@
 
 	armor_class = AC_MEDIUM
 	prevent_crits = ALL_CRITICAL_HITS_VAMP
+	flags_inv = HIDEEARS|HIDEFACE|HIDEHAIR
 	max_integrity = INTEGRITY_STRONGEST + 150
 //................ Face ............... //
 
