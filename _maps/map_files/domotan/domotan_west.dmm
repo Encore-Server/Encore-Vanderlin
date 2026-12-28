@@ -2109,17 +2109,6 @@
 /obj/effect/decal/remains/bigrat,
 /turf/open/floor/concrete,
 /area/under/cave/oldtown)
-"pb" = (
-/obj/item/clothing/gloves/plate/ancient,
-/obj/item/clothing/head/helmet/ancient,
-/obj/item/clothing/pants/platelegs/ancient,
-/obj/item/clothing/neck/gorget/ancient,
-/obj/item/clothing/shoes/boots/armor/ancient,
-/obj/item/clothing/wrists/bracers/ancient,
-/obj/item/clothing/armor/plate/ancient,
-/obj/structure/closet/crate/crafted_closet/dark,
-/turf/open/floor/church/purple,
-/area/indoors/vampire_manor)
 "pc" = (
 /obj/structure/table/wood{
 	icon_state = "largetable";
@@ -6533,6 +6522,15 @@
 	dir = 8
 	},
 /obj/structure/fluff/walldeco/church/line,
+/obj/structure/closet/crate/crafted_closet/dark,
+/obj/item/clothing/armor/chainmail/hauberk/ancient/vampire,
+/obj/item/clothing/armor/plate/ancient/vampire,
+/obj/item/clothing/gloves/plate/ancient/vampire,
+/obj/item/clothing/head/helmet/ancient/vampire,
+/obj/item/clothing/neck/gorget/ancient/vampire,
+/obj/item/clothing/pants/platelegs/ancient/vampire,
+/obj/item/clothing/shoes/boots/armor/ancient/vampire,
+/obj/item/clothing/wrists/bracers/ancient/vampire,
 /turf/open/floor/churchmarble/violet,
 /area/indoors/vampire_manor)
 "Ui" = (
@@ -23920,7 +23918,7 @@ EB
 gv
 By
 SW
-pb
+rc
 Nq
 By
 BT
