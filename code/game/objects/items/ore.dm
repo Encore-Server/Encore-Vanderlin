@@ -379,6 +379,15 @@
 	. = ..()
 	add_filter(FORCE_FILTER, 2, list("type" = "outline", "color" = "#FF4500", "alpha" = 50, "size" = 1))
 
+/obj/item/ingot/vampire
+	name = "ancient ceremonial alloy"
+	desc = "An ingot of enchanted gilbranze, radiating with ceremonial authority. Chiseled into the surface is an intricate golden matrix; forbidden knowledge, long lost in the wake of Zizo's ascension."
+	icon_state = "ingotvampire"
+	smeltresult = /obj/item/ingot/purifiedaalloy
+	sellprice = 200
+
+
+
 //Anomalous Smeltings
 /obj/item/ingot/weeping
 	name = "enduring ingot"

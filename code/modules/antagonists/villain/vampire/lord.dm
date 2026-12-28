@@ -37,9 +37,6 @@
 	var/mob/living/carbon/human/vampire = owner?.current
 	remove_job()
 	vampire.delete_equipment()
-	vampire.reset_and_reroll_stats()
-	vampire.purge_combat_knowledge()
-	vampire.remove_all_traits()
 	vampire.grant_undead_eyes()
 	. = ..()
 	if(!forced)
