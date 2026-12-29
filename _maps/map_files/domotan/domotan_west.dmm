@@ -2109,10 +2109,6 @@
 /obj/effect/decal/remains/bigrat,
 /turf/open/floor/concrete,
 /area/under/cave/oldtown)
-"pb" = (
-/obj/structure/flora/grass/water,
-/turf/closed/mineral/moss,
-/area/indoors/vampire_manor)
 "pc" = (
 /obj/structure/table/wood{
 	icon_state = "largetable";
@@ -5562,11 +5558,6 @@
 /obj/item/key/vampire,
 /obj/item/key/vampire,
 /obj/item/key/vampire,
-/obj/item/key/vampire,
-/obj/item/key/vampire,
-/obj/item/key/vampire,
-/obj/item/key/vampire,
-/obj/item/key/vampire,
 /turf/open/floor/church/purple,
 /area/indoors/vampire_manor)
 "Nr" = (
@@ -6359,13 +6350,9 @@
 /obj/item/clothing/face/facemask/yoruku_oni,
 /obj/item/clothing/face/jademask,
 /obj/item/clothing/face/coralmask,
-/obj/item/clothing/armor/plate/blkknight,
 /obj/item/clothing/cloak/cape/blkknight,
 /obj/item/reagent_containers/glass/bottle/stronghealthpot,
 /obj/item/reagent_containers/glass/bottle/stronghealthpot,
-/obj/item/clothing/shoes/boots/armor/ancient,
-/obj/item/clothing/gloves/plate,
-/obj/item/clothing/pants/platelegs/ancient,
 /obj/item/clothing/shirt/vampire,
 /obj/structure/closet/crate/crafted_closet/dark,
 /obj/item/clothing/face/onyxamask,
@@ -6373,7 +6360,6 @@
 /obj/item/clothing/face/opalmask,
 /obj/item/clothing/face/turqmask,
 /obj/item/clothing/face/ambermask,
-/obj/item/clothing/neck/bevor,
 /obj/machinery/light/fueled/wallfire/candle/skull/l,
 /turf/open/floor/church/purple,
 /area/indoors/vampire_manor)
@@ -6460,7 +6446,7 @@
 /area/under/cavewet)
 "TF" = (
 /obj/effect/landmark/mapGenerator/domotan/cave{
-	endTurfX = 128;
+	endTurfX = 128
 	},
 /turf/closed/mineral/bedrock,
 /area)
@@ -6536,6 +6522,15 @@
 	dir = 8
 	},
 /obj/structure/fluff/walldeco/church/line,
+/obj/structure/closet/crate/crafted_closet/dark,
+/obj/item/clothing/armor/chainmail/hauberk/ancient/vampire,
+/obj/item/clothing/armor/plate/ancient/vampire,
+/obj/item/clothing/gloves/plate/ancient/vampire,
+/obj/item/clothing/head/helmet/ancient/vampire,
+/obj/item/clothing/neck/gorget/ancient/vampire,
+/obj/item/clothing/pants/platelegs/ancient/vampire,
+/obj/item/clothing/shoes/boots/armor/ancient/vampire,
+/obj/item/clothing/wrists/bracers/ancient/vampire,
 /turf/open/floor/churchmarble/violet,
 /area/indoors/vampire_manor)
 "Ui" = (
@@ -22405,7 +22400,7 @@ BT
 BT
 BT
 EB
-pb
+zz
 zz
 zz
 zz
@@ -22662,7 +22657,7 @@ BT
 BT
 BT
 EB
-pb
+zz
 zz
 zz
 zz
@@ -23923,7 +23918,7 @@ EB
 gv
 By
 SW
-BT
+rc
 Nq
 By
 BT
