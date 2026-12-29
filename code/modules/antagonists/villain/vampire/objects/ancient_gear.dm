@@ -95,7 +95,6 @@
 	name = "ancient ceremonial gorget"
 	desc = "A neckguard of enchanted gilbranze. Though a vampyre needn't air to lyve, they most certainly need a spine."
 	icon_state = "vgorget"
-
 	smeltresult = /obj/item/ingot/vampire
 	armor_class = AC_MEDIUM
 	prevent_crits = ALL_CRITICAL_HITS_VAMP
@@ -130,7 +129,6 @@
 	name = "ancient ceremonial plate"
 	desc = "A ornate, ceremonial enchanted gilbranze plate suit of considerable age."
 	icon_state = "vplate"
-
 	smeltresult = /obj/item/ingot/vampire
 	armor_class = AC_MEDIUM
 	prevent_crits = ALL_CRITICAL_HITS_VAMP
@@ -170,7 +168,6 @@
 	name = "ancient ceremonial vestments"
 	desc = "An ornate aketon, woven from crimson silk and worn beneath a layer of enchanted gilbranze maille."
 	icon_state = "vhauberk"
-
 	smeltresult = /obj/item/ingot/vampire
 	armor_class = AC_MEDIUM
 	prevent_crits = ALL_CRITICAL_HITS_VAMP
