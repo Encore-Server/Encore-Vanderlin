@@ -42,7 +42,6 @@
 	icon_state = "vhelmet"
 	armor_type = /datum/armor/head/plate/good
 	smeltresult = /obj/item/ingot/vampire
-
 	armor_class = AC_MEDIUM
 	prevent_crits = ALL_CRITICAL_HITS_VAMP
 	flags_inv = HIDEEARS|HIDEFACE|HIDEHAIR
