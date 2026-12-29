@@ -330,3 +330,4 @@
 	sellprice = VALUE_SILVER_ITEM * 2
 	max_integrity = INTEGRITY_STRONGEST + 150
 	smeltresult = /obj/item/ingot/vampire
+
