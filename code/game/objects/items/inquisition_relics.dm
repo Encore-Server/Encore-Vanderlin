@@ -89,8 +89,8 @@
 /obj/item/angrosmusicbox/attack_self(mob/living/user)
 	. = ..()
 	if(!HAS_TRAIT(user, TRAIT_INQUISITION))
-		user.add_stress(/datum/stress_event/soulchurnerhorror)
-		to_chat(user, (span_cultsmall("I feel an unnatural stillness forming in the air, what is this device?!")))
+		to_chat(user, span_warning("I don't know how to use this."))
+		return ITEM_INTERACT_BLOCKING
 	cranking = !cranking
 	update_appearance(UPDATE_ICON_STATE)
 	if(cranking)

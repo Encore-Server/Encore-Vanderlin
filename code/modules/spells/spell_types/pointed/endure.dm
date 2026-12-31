@@ -29,77 +29,18 @@
 	associated_skill = /datum/attribute/skill/magic/holy
 	cooldown_time = 30 SECONDS
 
-/datum/action/cooldown/spell/angrosendure/cast(mob/living/target)
+/datum/action/cooldown/spell/angrosendure/cast(atom/cast_on)
 	. = ..()
-	var/mob/living/user = owner
-	if(isliving(target))
-		var/brute = target.getBruteLoss()
-		var/burn = target.getFireLoss()
-		var/list/wAmount = target.get_wounds()
-		var/conditional_buff = FALSE
-		var/situational_bonus = 0
-		var/psicross_bonus = 0
-		var/pp = 0
-		var/damtotal = brute + burn
-		var/zcross_trigger = FALSE
-
-		// Bonuses! Flavour! SOVL!
-		for(var/obj/item/clothing/neck/current_item in target.get_equipped_items(INCLUDE_POCKETS))
-			if(istype(current_item, /obj/item/clothing/neck/psycross))
-				pp += 1
-				if(pp >= 12 & target == user) // A harmless easter-egg. Only applies on self-cast. You'd have to be pretty deliberate to wear 12 of them.
-					target.visible_message(span_danger("[target]'s many psycrosses reverberate with a strange, ephemeral sound..."), span_userdanger("HE must be waking up! I can hear it! I'm ENDURING so much!"))
-					playsound(user, 'sound/magic/PSYDONE.ogg', 100, FALSE)
-					sleep(60)
-					user.psydo_nyte()
-					user.playsound_local(user, 'sound/misc/psydong.ogg', 100, FALSE)
-					sleep(20)
-					user.psydo_nyte()
-					user.playsound_local(user, 'sound/misc/psydong.ogg', 100, FALSE)
-					sleep(15)
-					user.psydo_nyte()
-					user.playsound_local(user, 'sound/misc/psydong.ogg', 100, FALSE)
-					sleep(10)
-					user.gib()
-					return FALSE
-
-				switch(current_item.type) // Target-based worn Psicross Piety bonus. For fun.
-					if(/obj/item/clothing/neck/psycross)
-						psicross_bonus = 0.3
-					if(/obj/item/clothing/neck/psycross/silver)
-						psicross_bonus = 0.4
-					if(/obj/item/clothing/neck/psycross/gold) // PURITY AFLOAT.
-						psicross_bonus = 0.4
-		if(damtotal >= 300) // ARE THEY ENDURING MUCH, IN ONE WAY OR ANOTHER?
-			situational_bonus += 0.3
-
-		if(wAmount.len > 5)
-			situational_bonus += 0.3
-
-		if (situational_bonus > 0)
-			conditional_buff = TRUE
-
-		target.visible_message(span_info("A strange stirring feeling pours from [target]!"), span_info("Sentimental thoughts drive away my pain..."))
-		var/psyhealing = 3
-		psyhealing += psicross_bonus
-		if (conditional_buff & !zcross_trigger)
-			to_chat(user, "In <b>ENDURING</b> so much, become <b>EMBOLDENED</b>!")
-			psyhealing += situational_bonus
-
-		if (zcross_trigger)
-			user.visible_message(span_warning("[user] shuddered. Something's very wrong."), span_userdanger("Cold shoots through my spine. Something laughs at me for trying."))
-			user.playsound_local(user, 'sound/misc/zizo.ogg', 25, FALSE)
-			user.adjustBruteLoss(25, damage_type = WOUND_DIVINE)
-			return FALSE
-
-		target.apply_status_effect(/datum/status_effect/buff/psyhealing, psyhealing)
-		return TRUE
-
-	return FALSE
+	if(!isliving(cast_on))
+		to_chat(owner, span_warning("That is not a valid target!"))
+		return FALSE
+	var/mob/living/target = cast_on
+	target.apply_status_effect(/datum/status_effect/buff/psyhealing)
+	return TRUE
 
 /atom/movable/screen/alert/status_effect/buff/psyhealing
 	name = "Enduring"
-	desc = "I am awash with sentimentality."
+	desc = "Something wants me to carry on."
 	icon_state = "buff"
 
 #define ANGROS_HEALING_FILTER "angros_heal_glow"
@@ -107,40 +48,36 @@
 /datum/status_effect/buff/psyhealing
 	id = "psyhealing"
 	alert_type = /atom/movable/screen/alert/status_effect/buff/psyhealing
-	duration = 15 SECONDS
-	var/healing_on_tick = 1
+	duration = 30 SECONDS
 	var/outline_colour = "#d3d3d3"
 
 /datum/status_effect/buff/psyhealing/on_creation(mob/living/new_owner, new_healing_on_tick)
-	healing_on_tick = new_healing_on_tick
+
 	return ..()
 
 /datum/status_effect/buff/psyhealing/on_apply()
 	. = ..()
+	owner.SetUnconscious(0)
+	owner.SetStun(0)
+	owner.adjust_stamina(-10, internal_regen=FALSE)
+	owner.fully_heal(HEAL_PAIN_SHOCK|HEAL_OXY)
+	ADD_TRAIT(owner, TRAIT_NOHARDCRIT, TRAIT_STATUS_EFFECT(id))
+	ADD_TRAIT(owner, TRAIT_NOSOFTCRIT, TRAIT_STATUS_EFFECT(id))
 	var/filter = owner.get_filter(ANGROS_HEALING_FILTER)
 	if (!filter)
 		owner.add_filter(ANGROS_HEALING_FILTER, 2, list("type" = "outline", "color" = outline_colour, "alpha" = 60, "size" = 1))
 	return TRUE
 
 /datum/status_effect/buff/psyhealing/get_examine_text()
-	return "They stir with a sense of ENDURING!"
-
-/datum/status_effect/buff/psyhealing/tick()
-	var/obj/effect/temp_visual/heal/H = new /obj/effect/temp_visual/psyheal_rogue(get_turf(owner))
-	H.color = "#d3d3d3"
-	var/list/wCount = owner.get_wounds()
-	if(wCount.len > 0)
-		owner.heal_wounds(healing_on_tick * 1.75)
-		owner.update_damage_overlays()
-	owner.adjustOxyLoss(-healing_on_tick, 0)
-	owner.adjustToxLoss(-healing_on_tick, 0, forced = TRUE)
-	owner.adjustOrganLoss(ORGAN_SLOT_BRAIN, -healing_on_tick)
-	owner.adjustCloneLoss(-healing_on_tick, 0)
+	return "They stir with a stubborn endurance."
 
 /datum/status_effect/buff/psyhealing/on_remove()
 	. = ..()
+	REMOVE_TRAIT(owner, TRAIT_NOHARDCRIT, TRAIT_STATUS_EFFECT(id))
+	REMOVE_TRAIT(owner, TRAIT_NOSOFTCRIT, TRAIT_STATUS_EFFECT(id))
 	owner.remove_filter(ANGROS_HEALING_FILTER)
 	owner.update_damage_hud()
+
 
 /atom/movable/screen/alert/status_effect/buff/psyvived
 	name = "Absolved"
