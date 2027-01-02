@@ -173,7 +173,7 @@
 					H.add_stress(/datum/stress_event/soulchurnerhorror)
 					H.apply_status_effect(/datum/status_effect/buff/churnernegative)
 			else
-				return()
+				return
 
 /atom/movable/screen/alert/status_effect/buff/censerbuff
 	name = "Inspired by the Aspects."
